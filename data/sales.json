@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:35:10+08:00",
+  "updated_at": "2026-12-03T02:03:59+08:00",
   "mode": "live",
   "items": [
     {
@@ -77,7 +77,7 @@
         ]
       },
       "deal_score": 97.8,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": false,
       "best_rank": 1
     },
@@ -156,7 +156,7 @@
         ]
       },
       "deal_score": 97.8,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": false,
       "best_rank": 2
     },
@@ -235,7 +235,7 @@
         ]
       },
       "deal_score": 94.4,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": false,
       "best_rank": 5
     },
@@ -314,7 +314,7 @@
         ]
       },
       "deal_score": 87.9,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": false,
       "best_rank": 9
     },
@@ -393,7 +393,7 @@
         ]
       },
       "deal_score": 87.6,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": false,
       "best_rank": 10
     },
@@ -472,7 +472,85 @@
         ]
       },
       "deal_score": 86.2,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "sale-live-c4049241b13d",
+      "category": "sale",
+      "subcategory": "travel_luggage",
+      "name": "Winter Time Expo Sale Singapore – Up to 80% Off Winter Wear, Parkas, Boots & Luggage at Singapore Expo Hall 3B (10.30am-9.30pm)",
+      "location": "Singapore EXPO / Singapore",
+      "description": "Discovery listing advertising up to 80% savings. Listed as valid through 2026-12-06. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "Winter Time Expo Sale Singapore – Up to 80% Off Winter Wear, Parkas, Boots & Luggage at Singapore Expo Hall 3B (10.30am-9.30pm)",
+      "discount_percent": 80,
+      "quality_score": 7.2,
+      "relevance_score": 8.6,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Sports, Leisure & Travel",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/3-6-december-2026-winter-time-expo-sale-singapore-up-to-80-off-winter-wear-parkas-boots-luggage-at-singapore-expo-hall-3b-10-30am-9-30pm/",
+      "valid_from": "2026-12-03",
+      "valid_until": "2026-12-06",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 85.7,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 80% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 10.8,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 7.2/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 12.9,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.6/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Discovery source; verify with merchant"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 2.0,
+            "max_points": 5,
+            "detail": "Discovery listing"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 85.7,
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": true
     },
     {
@@ -550,85 +628,7 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2026-12-01T19:35:10+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "sale-live-7aea803d02d8",
-      "category": "sale",
-      "subcategory": "travel_luggage",
-      "name": "Allianz Travel Insurance Promotion – Enjoy 61% Off Single Trip & Annual Travel Insurance Plans in Singapore",
-      "location": "Singapore",
-      "description": "Discovery listing advertising up to 61% savings. Listed from 2026-11-18 onwards. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "Allianz Travel Insurance Promotion – Enjoy 61% Off Single Trip & Annual Travel Insurance Plans in Singapore",
-      "discount_percent": 61,
-      "quality_score": 7.2,
-      "relevance_score": 8.6,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Sports, Leisure & Travel",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/18-november-2026-onwards-allianz-travel-insurance-promotion-enjoy-61-off-single-trip-annual-travel-insurance-plans-in-singapore/",
-      "valid_from": "2026-11-18",
-      "valid_until": null,
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "promotion_lead",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 85.7,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 61% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 10.8,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 7.2/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.9,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.6/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 85.7,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": true
     },
     {
@@ -706,7 +706,7 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": true
     },
     {
@@ -784,319 +784,7 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2026-12-01T19:35:10+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "sale-live-b60f5a7683a7",
-      "category": "sale",
-      "subcategory": "electronics",
-      "name": "OG Singapore Black Friday Online Exclusive Sale – Up to 55% Off Philips Appliances, Kukeri Knives From $39 & La Gourmet Cookware From $50",
-      "location": "Singapore",
-      "description": "Discovery listing advertising up to 55% savings. Listed as valid through 2026-12-01. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "OG Singapore Black Friday Online Exclusive Sale – Up to 55% Off Philips Appliances, Kukeri Knives From $39 & La Gourmet Cookware From $50",
-      "discount_percent": 55,
-      "quality_score": 7.2,
-      "relevance_score": 8.4,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Computers & Electronics",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/now-till-1-december-2026-og-singapore-black-friday-online-exclusive-sale-up-to-55-off-philips-appliances-kukeri-knives-from-39-la-gourmet-cookware-from-50/",
-      "valid_from": null,
-      "valid_until": "2026-12-01",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 85.4,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 55% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 10.8,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 7.2/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.6,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.4/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 85.4,
-      "observed_at": "2026-12-01T19:35:10+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "sale-live-83e726c37692",
-      "category": "sale",
-      "subcategory": "electronics",
-      "name": "Audio House Singapore Black Friday Sale – Extra 15% Off Storewide, 50% eCashback, Free Mattress Upsize & Up to $500 Savings at 23 Ubi Road 4 (12.30pm-9pm)",
-      "location": "Singapore",
-      "description": "Discovery listing advertising up to 50% savings. Listed as valid through 2026-12-02. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "Audio House Singapore Black Friday Sale – Extra 15% Off Storewide, 50% eCashback, Free Mattress Upsize & Up to $500 Savings at 23 Ubi Road 4 (12.30pm-9pm)",
-      "discount_percent": 50,
-      "quality_score": 7.2,
-      "relevance_score": 8.4,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Computers & Electronics",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/27-november-2-december-2026-audio-house-singapore-black-friday-sale-extra-15-off-storewide-50-ecashback-free-mattress-upsize-up-to-500-savings-at-23-ubi-road-4-12-30pm-9pm/",
-      "valid_from": "2026-11-27",
-      "valid_until": "2026-12-02",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 85.4,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 10.8,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 7.2/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.6,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.4/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 85.4,
-      "observed_at": "2026-12-01T19:35:10+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "sale-live-721f691e6748",
-      "category": "sale",
-      "subcategory": "electronics",
-      "name": "Audio House Singapore Black Friday Sale – Pay Super Single Price, Get Queen Size & Pay Queen Price, Get King Size, Plus 15% Off Storewide, 50% eCashback & More at Ubi (12.30pm-9pm)",
-      "location": "Singapore",
-      "description": "Discovery listing advertising up to 50% savings. Listed as valid through 2026-12-02. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "Audio House Singapore Black Friday Sale – Pay Super Single Price, Get Queen Size & Pay Queen Price, Get King Size, Plus 15% Off Storewide, 50% eCashback & More at Ubi (12.30pm-9pm)",
-      "discount_percent": 50,
-      "quality_score": 7.2,
-      "relevance_score": 8.4,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Computers & Electronics",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/27-november-2-december-2026-audio-house-singapore-black-friday-sale-pay-super-single-price-get-queen-size-pay-queen-price-get-king-size-plus-15-off-storewide-50-ecashback-mo/",
-      "valid_from": "2026-11-27",
-      "valid_until": "2026-12-02",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 85.4,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 10.8,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 7.2/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.6,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.4/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 85.4,
-      "observed_at": "2026-12-01T19:35:10+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "sale-live-621f280dc3bc",
-      "category": "sale",
-      "subcategory": "electronics",
-      "name": "Audio House Singapore Black Friday Sale – Extra 15% Off Storewide, 50% eCashback, Free Mattress Upsize & More at Ubi Road 4 (12.30pm-9pm)",
-      "location": "Singapore",
-      "description": "Discovery listing advertising up to 50% savings. Listed as valid through 2026-12-02. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "Audio House Singapore Black Friday Sale – Extra 15% Off Storewide, 50% eCashback, Free Mattress Upsize & More at Ubi Road 4 (12.30pm-9pm)",
-      "discount_percent": 50,
-      "quality_score": 7.2,
-      "relevance_score": 8.4,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Computers & Electronics",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/27-november-2-december-2026-audio-house-singapore-black-friday-sale-extra-15-off-storewide-50-ecashback-free-mattress-upsize-more-at-ubi-road-4-12-30pm-9pm/",
-      "valid_from": "2026-11-27",
-      "valid_until": "2026-12-02",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 85.4,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 10.8,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 7.2/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.6,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.4/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 85.4,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": true
     },
     {
@@ -1174,7 +862,319 @@
         ]
       },
       "deal_score": 85.4,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "sale-live-b9c97adad1e8",
+      "category": "sale",
+      "subcategory": "electronics",
+      "name": "Challenger Singapore Gaming Gear Promotion – Enjoy Up to 46% Off Gaming Keyboards, Mice, Headsets & Accessories",
+      "location": "Singapore",
+      "description": "Discovery listing advertising up to 46% savings. Listed from 2026-11-13 onwards. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "Challenger Singapore Gaming Gear Promotion – Enjoy Up to 46% Off Gaming Keyboards, Mice, Headsets & Accessories",
+      "discount_percent": 46,
+      "quality_score": 8.2,
+      "relevance_score": 8.6,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Computers & Electronics",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/13-november-2026-onwards-challenger-singapore-gaming-gear-promotion-enjoy-up-to-46-off-gaming-keyboards-mice-headsets-accessories/",
+      "valid_from": "2026-11-13",
+      "valid_until": null,
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
+      "discount_qualifier": "up_to",
+      "offer_kind": "promotion_lead",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 82.8,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 50.6,
+            "max_points": 55,
+            "detail": "Up to 46% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 12.3,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.2/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 12.9,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.6/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Discovery source; verify with merchant"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 2.0,
+            "max_points": 5,
+            "detail": "Discovery listing"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 82.8,
+      "observed_at": "2026-12-03T02:03:59+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "sale-live-6d31c4bc2457",
+      "category": "sale",
+      "subcategory": "outlet_clearance",
+      "name": "Under Armour Singapore: IMM Outlet Clearance Sale – Enjoy Up to 40% Extra Discount When You Buy 6 Items at IMM Singapore",
+      "location": "IMM / Singapore",
+      "description": "Discovery listing advertising up to 40% savings. Listed from 2026-11-18 onwards. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "Under Armour Singapore: IMM Outlet Clearance Sale – Enjoy Up to 40% Extra Discount When You Buy 6 Items at IMM Singapore",
+      "discount_percent": 40,
+      "quality_score": 9.0,
+      "relevance_score": 8.5,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Fashion Accessories",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/18-november-2026-onwards-under-armour-singapore-imm-outlet-clearance-sale-enjoy-up-to-40-extra-discount-when-you-buy-6-items-at-imm-singapore/",
+      "valid_from": "2026-11-18",
+      "valid_until": null,
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
+      "discount_qualifier": "up_to",
+      "offer_kind": "promotion_lead",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 77.3,
+        "scale_max": 100,
+        "band": "Worth a look",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 44.0,
+            "max_points": 55,
+            "detail": "Up to 40% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 13.5,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 9.0/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 12.8,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.5/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Discovery source; verify with merchant"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 2.0,
+            "max_points": 5,
+            "detail": "Discovery listing"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 77.3,
+      "observed_at": "2026-12-03T02:03:59+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "sale-live-53ddeb140320",
+      "category": "sale",
+      "subcategory": "travel_luggage",
+      "name": "Adventure Cove Waterpark Singapore Buy 2 Get 1 Free & Buy 3 Get 1 Free Ticket Promotion – Enjoy One Last Splash Before 2027 Closure, Plus $20 Dining & Retail Vouchers",
+      "location": "Singapore",
+      "description": "Discovery listing advertising up to 33% savings. Listed as valid through 2026-12-31. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "Adventure Cove Waterpark Singapore Buy 2 Get 1 Free & Buy 3 Get 1 Free Ticket Promotion – Enjoy One Last Splash Before 2027 Closure, Plus $20 Dining & Retail Vouchers",
+      "discount_percent": 33,
+      "quality_score": 7.2,
+      "relevance_score": 7.8,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Sports, Leisure & Travel",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/16-november-31-december-2026-adventure-cove-waterpark-singapore-buy-2-get-1-free-buy-3-get-1-free-ticket-promotion-enjoy-one-last-splash-before-2027-closure-plus-20-dining/",
+      "valid_from": "2026-11-16",
+      "valid_until": "2026-12-31",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 65.8,
+        "scale_max": 100,
+        "band": "Moderate",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 36.3,
+            "max_points": 55,
+            "detail": "Up to 33% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 10.8,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 7.2/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 11.7,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 7.8/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Discovery source; verify with merchant"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 2.0,
+            "max_points": 5,
+            "detail": "Discovery listing"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 65.8,
+      "observed_at": "2026-12-03T02:03:59+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "sale-live-fd759a743262",
+      "category": "sale",
+      "subcategory": "fashion_clearance",
+      "name": "Timberland Singapore Birthday Month Promotion – Enjoy Up to 30% Off for Green and Gold Members",
+      "location": "Singapore",
+      "description": "Discovery listing advertising up to 30% savings. Listed as valid through 2026-12-31. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "Timberland Singapore Birthday Month Promotion – Enjoy Up to 30% Off for Green and Gold Members",
+      "discount_percent": 30,
+      "quality_score": 8.2,
+      "relevance_score": 7.5,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Fashion Accessories",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/now-till-31-december-2026-timberland-singapore-birthday-month-promotion-enjoy-up-to-30-off-for-green-and-gold-members/",
+      "valid_from": null,
+      "valid_until": "2026-12-31",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 63.5,
+        "scale_max": 100,
+        "band": "Moderate",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 33.0,
+            "max_points": 55,
+            "detail": "Up to 30% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 12.3,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.2/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 11.2,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 7.5/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Discovery source; verify with merchant"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 2.0,
+            "max_points": 5,
+            "detail": "Discovery listing"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 63.5,
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": true
     },
     {
@@ -1252,7 +1252,7 @@
         ]
       },
       "deal_score": 62.5,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": true
     },
     {
@@ -1328,7 +1328,7 @@
         ]
       },
       "deal_score": 58.1,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": true
     },
     {
@@ -1406,7 +1406,7 @@
         ]
       },
       "deal_score": 58.1,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": true
     },
     {
@@ -1482,7 +1482,7 @@
         ]
       },
       "deal_score": 54.2,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": true
     },
     {
@@ -1558,7 +1558,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": true
     },
     {
@@ -1634,7 +1634,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": true
     },
     {
@@ -1712,7 +1712,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-01T19:35:10+08:00",
+      "observed_at": "2026-12-03T02:03:59+08:00",
       "exclude_from_best": true
     }
   ]
