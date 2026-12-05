@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-04T19:28:40+08:00",
-  "nonhotel_updated_at": "2026-12-04T19:28:40+08:00",
+  "updated_at": "2026-12-05T12:08:51+08:00",
+  "nonhotel_updated_at": "2026-12-05T12:08:51+08:00",
   "refresh_scope": "full",
   "source_updated_at": {
-    "hotels": "2026-12-04T19:28:40+08:00",
-    "food": "2026-12-04T19:28:40+08:00",
-    "sales": "2026-12-04T19:28:40+08:00"
+    "hotels": "2026-12-05T12:08:51+08:00",
+    "food": "2026-12-05T12:08:51+08:00",
+    "sales": "2026-12-05T12:08:51+08:00"
   },
   "demo_mode": false,
   "status": {
@@ -21,10 +21,10 @@
     "sales_results": 22,
     "food_source_types": 3,
     "sales_source_types": 4,
-    "indian_food_deals": 6,
+    "indian_food_deals": 5,
     "live_promos": 52,
-    "history_ready": 79,
-    "peer_comparison": 4,
+    "history_ready": 75,
+    "peer_comparison": 8,
     "best_deals": 12,
     "best_deal_limit": 14
   },
@@ -104,7 +104,7 @@
         ]
       },
       "deal_score": 97.8,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": false,
       "best_rank": 1
     },
@@ -183,7 +183,7 @@
         ]
       },
       "deal_score": 97.8,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": false,
       "best_rank": 2
     },
@@ -266,7 +266,7 @@
         ]
       },
       "deal_score": 94.7,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": false,
       "best_rank": 3
     },
@@ -349,7 +349,7 @@
         ]
       },
       "deal_score": 94.7,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": false,
       "best_rank": 4
     },
@@ -428,7 +428,7 @@
         ]
       },
       "deal_score": 94.4,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": false,
       "best_rank": 5
     },
@@ -511,7 +511,7 @@
         ]
       },
       "deal_score": 93.9,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": false,
       "best_rank": 6
     },
@@ -594,7 +594,7 @@
         ]
       },
       "deal_score": 93.9,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -676,7 +676,7 @@
         ]
       },
       "deal_score": 93.9,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -758,7 +758,7 @@
         ]
       },
       "deal_score": 93.9,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -840,7 +840,7 @@
         ]
       },
       "deal_score": 93.9,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -933,9 +933,96 @@
         ]
       },
       "deal_score": 93.4,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": false,
       "best_rank": 7
+    },
+    {
+      "id": "food-eatigo-34830c52a6d7",
+      "category": "food",
+      "name": "Luce, Frasers House, a Luxury Collection Hotel Singapore — Lunch",
+      "restaurant_name": "Luce, Frasers House, a Luxury Collection Hotel Singapore",
+      "location": "Singapore",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.8/5. Best observed slot(s): 13:30, 14:00. Verify the live slot and conditions before booking.",
+      "discount_percent": 50,
+      "quality_score": 9.6,
+      "relevance_score": 8.7,
+      "rating": 4.8,
+      "reservation_count": 4600,
+      "meal_period": "lunch",
+      "food_category": "hotel_dining",
+      "food_category_inferred": true,
+      "best_discount_times": [
+        "13:30",
+        "14:00"
+      ],
+      "deal_type": "app_deal",
+      "source": "Eatigo Singapore",
+      "source_detail": "Eatigo Singapore - Lunch",
+      "source_type": "official_promotion_page",
+      "source_confidence": "app_live",
+      "access_requirement": "Eatigo booking required",
+      "reference_source": "eatigo_live_page",
+      "url": "https://eatigo.com/en/regions/27/themes/15505",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "time_slot_discount",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 93.4,
+        "scale_max": 100,
+        "band": "Exceptional",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 14.4,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 9.6/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 13.0,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.7/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 8.0,
+            "max_points": 10,
+            "detail": "Live app source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 3.0,
+            "max_points": 5,
+            "detail": "App deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 93.4,
+      "observed_at": "2026-12-05T12:08:28+08:00",
+      "exclude_from_best": false,
+      "best_rank": 8
     },
     {
       "id": "food-eatigo-8246ae2aa065",
@@ -943,21 +1030,21 @@
       "name": "Blue Bay Seafood Hotpot蓝湾海鲜火锅@Jalan Besar — Lunch",
       "restaurant_name": "Blue Bay Seafood Hotpot蓝湾海鲜火锅@Jalan Besar",
       "location": "Singapore",
-      "description": "Up to 50% off lunch time slots on Eatigo. Rating 5.0/5. Best observed slot(s): 11:00, 11:30, 12:00, 12:30. Verify the live slot and conditions before booking.",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 5.0/5. Best observed slot(s): 12:30, 13:00, 13:30, 14:00. Verify the live slot and conditions before booking.",
       "discount_percent": 50,
       "quality_score": 10.0,
       "relevance_score": 8.2,
       "rating": 5.0,
-      "reservation_count": 412,
+      "reservation_count": 416,
       "meal_period": "lunch",
       "food_category": "chinese_hotpot",
       "food_category_inferred": true,
       "best_discount_times": [
-        "11:00",
-        "11:30",
-        "12:00",
         "12:30",
-        "13:00"
+        "13:00",
+        "13:30",
+        "14:00",
+        "14:30"
       ],
       "deal_type": "app_deal",
       "source": "Eatigo Singapore",
@@ -1023,9 +1110,8 @@
         ]
       },
       "deal_score": 93.3,
-      "observed_at": "2026-12-04T19:28:02+08:00",
-      "exclude_from_best": false,
-      "best_rank": 8
+      "observed_at": "2026-12-05T12:08:28+08:00",
+      "exclude_from_best": true
     },
     {
       "id": "food-eatigo-160eb6d788fa",
@@ -1047,6 +1133,7 @@
         "18:30",
         "19:00",
         "20:00",
+        "20:30",
         "21:00",
         "21:30"
       ],
@@ -1114,7 +1201,7 @@
         ]
       },
       "deal_score": 92.7,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -1202,7 +1289,7 @@
         ]
       },
       "deal_score": 92.7,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -1211,7 +1298,7 @@
       "name": "Lobby Lounge @ Singapore Marriott Tang Plaza Hotel — Dinner",
       "restaurant_name": "Lobby Lounge @ Singapore Marriott Tang Plaza Hotel",
       "location": "Singapore",
-      "description": "Up to 50% off dinner time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 18:30. Verify the live slot and conditions before booking.",
+      "description": "Up to 50% off dinner time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 18:30, 19:00. Verify the live slot and conditions before booking.",
       "discount_percent": 50,
       "quality_score": 9.0,
       "relevance_score": 8.7,
@@ -1221,7 +1308,8 @@
       "food_category": "hotel_dining",
       "food_category_inferred": true,
       "best_discount_times": [
-        "18:30"
+        "18:30",
+        "19:00"
       ],
       "deal_type": "app_deal",
       "source": "Eatigo Singapore",
@@ -1287,26 +1375,25 @@
         ]
       },
       "deal_score": 92.5,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
-      "id": "food-eatigo-aed3dc7564ba",
+      "id": "food-eatigo-036686e0a50c",
       "category": "food",
-      "name": "PALETTE @ Hotel Royal Queens Singapore — Lunch",
-      "restaurant_name": "PALETTE @ Hotel Royal Queens Singapore",
+      "name": "J65 @ JEN Singapore Tanglin by Shangri-La — Lunch",
+      "restaurant_name": "J65 @ JEN Singapore Tanglin by Shangri-La",
       "location": "Singapore",
-      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 12:00, 12:30, 13:00, 13:30. Verify the live slot and conditions before booking.",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 12:30, 13:00, 13:30, 14:00. Verify the live slot and conditions before booking.",
       "discount_percent": 50,
       "quality_score": 9.0,
       "relevance_score": 8.7,
       "rating": 4.5,
-      "reservation_count": 813,
+      "reservation_count": 24700,
       "meal_period": "lunch",
       "food_category": "hotel_dining",
       "food_category_inferred": true,
       "best_discount_times": [
-        "12:00",
         "12:30",
         "13:00",
         "13:30",
@@ -1376,7 +1463,180 @@
         ]
       },
       "deal_score": 92.5,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "food-eatigo-edb49e90a3c3",
+      "category": "food",
+      "name": "Town Restaurant @ The Fullerton Hotel Singapore — Lunch",
+      "restaurant_name": "Town Restaurant @ The Fullerton Hotel Singapore",
+      "location": "Singapore",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 13:30. Verify the live slot and conditions before booking.",
+      "discount_percent": 50,
+      "quality_score": 9.0,
+      "relevance_score": 8.7,
+      "rating": 4.5,
+      "reservation_count": 20500,
+      "meal_period": "lunch",
+      "food_category": "hotel_dining",
+      "food_category_inferred": true,
+      "best_discount_times": [
+        "13:30"
+      ],
+      "deal_type": "app_deal",
+      "source": "Eatigo Singapore",
+      "source_detail": "Eatigo Singapore - Lunch",
+      "source_type": "official_promotion_page",
+      "source_confidence": "app_live",
+      "access_requirement": "Eatigo booking required",
+      "reference_source": "eatigo_live_page",
+      "url": "https://eatigo.com/en/regions/27/themes/15505",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "time_slot_discount",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 92.5,
+        "scale_max": 100,
+        "band": "Exceptional",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 13.5,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 9.0/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 13.0,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.7/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 8.0,
+            "max_points": 10,
+            "detail": "Live app source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 3.0,
+            "max_points": 5,
+            "detail": "App deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 92.5,
+      "observed_at": "2026-12-05T12:08:28+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "food-eatigo-aed3dc7564ba",
+      "category": "food",
+      "name": "PALETTE @ Hotel Royal Queens Singapore — Lunch",
+      "restaurant_name": "PALETTE @ Hotel Royal Queens Singapore",
+      "location": "Singapore",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 12:30, 13:00, 13:30, 14:00. Verify the live slot and conditions before booking.",
+      "discount_percent": 50,
+      "quality_score": 9.0,
+      "relevance_score": 8.7,
+      "rating": 4.5,
+      "reservation_count": 818,
+      "meal_period": "lunch",
+      "food_category": "hotel_dining",
+      "food_category_inferred": true,
+      "best_discount_times": [
+        "12:30",
+        "13:00",
+        "13:30",
+        "14:00"
+      ],
+      "deal_type": "app_deal",
+      "source": "Eatigo Singapore",
+      "source_detail": "Eatigo Singapore - Lunch",
+      "source_type": "official_promotion_page",
+      "source_confidence": "app_live",
+      "access_requirement": "Eatigo booking required",
+      "reference_source": "eatigo_live_page",
+      "url": "https://eatigo.com/en/regions/27/themes/15505",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "time_slot_discount",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 92.5,
+        "scale_max": 100,
+        "band": "Exceptional",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 13.5,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 9.0/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 13.0,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.7/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 8.0,
+            "max_points": 10,
+            "detail": "Live app source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 3.0,
+            "max_points": 5,
+            "detail": "App deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 92.5,
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -1465,7 +1725,7 @@
         ]
       },
       "deal_score": 92.4,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -1552,7 +1812,7 @@
         ]
       },
       "deal_score": 92.4,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -1561,7 +1821,7 @@
       "name": "Q-WA Bar & Yakitori @ Boat Quay — Lunch",
       "restaurant_name": "Q-WA Bar & Yakitori @ Boat Quay",
       "location": "Singapore",
-      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.7/5. Best observed slot(s): 12:00, 12:30, 13:00, 13:30. Verify the live slot and conditions before booking.",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.7/5. Best observed slot(s): 12:30, 13:00, 13:30, 14:00. Verify the live slot and conditions before booking.",
       "discount_percent": 50,
       "quality_score": 9.4,
       "relevance_score": 8.2,
@@ -1571,7 +1831,6 @@
       "food_category": "japanese",
       "food_category_inferred": true,
       "best_discount_times": [
-        "12:00",
         "12:30",
         "13:00",
         "13:30",
@@ -1641,7 +1900,7 @@
         ]
       },
       "deal_score": 92.4,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -1726,7 +1985,7 @@
         ]
       },
       "deal_score": 91.8,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -1735,12 +1994,12 @@
       "name": "Maharani Table @ Boat Quay — Dinner",
       "restaurant_name": "Maharani Table @ Boat Quay",
       "location": "Singapore",
-      "description": "Up to 50% off dinner time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 17:30, 18:00, 18:30, 20:00. Verify the live slot and conditions before booking.",
+      "description": "Up to 50% off dinner time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 17:30, 18:00, 18:30, 19:00. Verify the live slot and conditions before booking.",
       "discount_percent": 50,
       "quality_score": 9.0,
       "relevance_score": 8.2,
       "rating": 4.5,
-      "reservation_count": 767,
+      "reservation_count": 770,
       "meal_period": "dinner",
       "food_category": "other_dining",
       "food_category_inferred": true,
@@ -1748,9 +2007,11 @@
         "17:30",
         "18:00",
         "18:30",
+        "19:00",
+        "19:30",
         "20:00",
-        "21:00",
-        "21:30"
+        "20:30",
+        "21:00"
       ],
       "deal_type": "app_deal",
       "source": "Eatigo Singapore",
@@ -1816,7 +2077,7 @@
         ]
       },
       "deal_score": 91.8,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -1901,178 +2162,7 @@
         ]
       },
       "deal_score": 91.8,
-      "observed_at": "2026-12-04T19:28:02+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "food-eatigo-e08e8d0d705d",
-      "category": "food",
-      "name": "Seorae Korean Charcoal BBQ @ NEX — Lunch",
-      "restaurant_name": "Seorae Korean Charcoal BBQ @ NEX",
-      "location": "Singapore",
-      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 11:30. Verify the live slot and conditions before booking.",
-      "discount_percent": 50,
-      "quality_score": 9.0,
-      "relevance_score": 8.2,
-      "rating": 4.5,
-      "reservation_count": 7900,
-      "meal_period": "lunch",
-      "food_category": "korean",
-      "food_category_inferred": true,
-      "best_discount_times": [
-        "11:30"
-      ],
-      "deal_type": "app_deal",
-      "source": "Eatigo Singapore",
-      "source_detail": "Eatigo Singapore - Lunch",
-      "source_type": "official_promotion_page",
-      "source_confidence": "app_live",
-      "access_requirement": "Eatigo booking required",
-      "reference_source": "eatigo_live_page",
-      "url": "https://eatigo.com/en/regions/27/themes/15505",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "time_slot_discount",
-      "preferred_cuisine": false,
-      "preference_priority": 0,
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 91.8,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 13.5,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 9.0/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.3,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.2/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 8.0,
-            "max_points": 10,
-            "detail": "Live app source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 3.0,
-            "max_points": 5,
-            "detail": "App deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 91.8,
-      "observed_at": "2026-12-04T19:28:02+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "food-eatigo-4a6b11062fa0",
-      "category": "food",
-      "name": "Seorae Korean Charcoal BBQ @ Tampines Mall — Lunch",
-      "restaurant_name": "Seorae Korean Charcoal BBQ @ Tampines Mall",
-      "location": "Singapore",
-      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 13:30, 14:00. Verify the live slot and conditions before booking.",
-      "discount_percent": 50,
-      "quality_score": 9.0,
-      "relevance_score": 8.2,
-      "rating": 4.5,
-      "reservation_count": 8200,
-      "meal_period": "lunch",
-      "food_category": "korean",
-      "food_category_inferred": true,
-      "best_discount_times": [
-        "13:30",
-        "14:00"
-      ],
-      "deal_type": "app_deal",
-      "source": "Eatigo Singapore",
-      "source_detail": "Eatigo Singapore - Lunch",
-      "source_type": "official_promotion_page",
-      "source_confidence": "app_live",
-      "access_requirement": "Eatigo booking required",
-      "reference_source": "eatigo_live_page",
-      "url": "https://eatigo.com/en/regions/27/themes/15505",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "time_slot_discount",
-      "preferred_cuisine": false,
-      "preference_priority": 0,
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 91.8,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 13.5,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 9.0/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.3,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.2/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 8.0,
-            "max_points": 10,
-            "detail": "Live app source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 3.0,
-            "max_points": 5,
-            "detail": "App deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 91.8,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -2162,27 +2252,28 @@
         ]
       },
       "deal_score": 91.5,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
-      "id": "food-eatigo-bf5295a0a4b7",
+      "id": "food-eatigo-68cec427d533",
       "category": "food",
-      "name": "Food Capital @ Grand Copthorne Waterfront Hotel — Lunch",
-      "restaurant_name": "Food Capital @ Grand Copthorne Waterfront Hotel",
+      "name": "The Orchard Cafe @ Orchard Hotel — Lunch",
+      "restaurant_name": "The Orchard Cafe @ Orchard Hotel",
       "location": "Singapore",
-      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.3/5. Best observed slot(s): 12:00, 12:30. Verify the live slot and conditions before booking.",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.3/5. Best observed slot(s): 12:00, 12:30, 13:00. Verify the live slot and conditions before booking.",
       "discount_percent": 50,
       "quality_score": 8.6,
       "relevance_score": 8.4,
       "rating": 4.3,
-      "reservation_count": 50300,
+      "reservation_count": 22300,
       "meal_period": "lunch",
-      "food_category": "hotel_dining",
+      "food_category": "cafe_casual",
       "food_category_inferred": true,
       "best_discount_times": [
         "12:00",
-        "12:30"
+        "12:30",
+        "13:00"
       ],
       "deal_type": "app_deal",
       "source": "Eatigo Singapore",
@@ -2248,93 +2339,243 @@
         ]
       },
       "deal_score": 91.5,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
-      "id": "food-eatigo-b21ae6d67eb6",
-      "category": "food",
-      "name": "Sun's Cafe @ Hotel Grand Pacific — Lunch",
-      "restaurant_name": "Sun's Cafe @ Hotel Grand Pacific",
+      "id": "sale-live-85c180159ce4",
+      "category": "sale",
+      "subcategory": "sportswear_footwear",
+      "name": "Link Outlet Singapore Warehouse Sale – Up to 80% OFF Adidas, Puma, Under Armour, 2XU Sportswear, Sneakers & More at Mohamed Sultan Road",
       "location": "Singapore",
-      "description": "Up to 55% off lunch time slots on Eatigo. Rating 4.3/5. Best observed slot(s): 13:00, 13:30. Verify the live slot and conditions before booking.",
-      "discount_percent": 55,
-      "quality_score": 8.6,
-      "relevance_score": 8.4,
-      "rating": 4.3,
-      "reservation_count": 16600,
-      "meal_period": "lunch",
-      "food_category": "cafe_casual",
-      "food_category_inferred": true,
-      "best_discount_times": [
-        "13:00",
-        "13:30"
-      ],
-      "deal_type": "app_deal",
-      "source": "Eatigo Singapore",
-      "source_detail": "Eatigo Singapore - Lunch",
-      "source_type": "official_promotion_page",
-      "source_confidence": "app_live",
-      "access_requirement": "Eatigo booking required",
-      "reference_source": "eatigo_live_page",
-      "url": "https://eatigo.com/en/regions/27/themes/15505",
+      "description": "Discovery listing advertising up to 80% savings. Listed as valid through 2026-12-06. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "Link Outlet Singapore Warehouse Sale – Up to 80% OFF Adidas, Puma, Under Armour, 2XU Sportswear, Sneakers & More at Mohamed Sultan Road",
+      "discount_percent": 80,
+      "quality_score": 9.0,
+      "relevance_score": 9.5,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Fashion Accessories",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/4-6-december-2026-link-outlet-singapore-warehouse-sale-up-to-80-off-adidas-puma-under-armour-2xu-sportswear-sneakers-more-at-mohamed-sultan-road/",
+      "valid_from": "2026-12-04",
+      "valid_until": "2026-12-06",
       "verification_required": true,
       "is_demo": false,
       "is_live": true,
-      "price_type": "time_slot_discount",
-      "preferred_cuisine": false,
-      "preference_priority": 0,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
       "discount_qualifier": "up_to",
       "offer_kind": "specific_offer",
       "verification_level": "source_observed_terms_unconfirmed",
       "score_breakdown": {
         "model": "promotion_v4",
-        "total": 91.5,
+        "total": 89.7,
         "scale_max": 100,
-        "band": "Exceptional",
+        "band": "Strong",
         "components": [
           {
             "key": "discount",
             "label": "Discount strength",
             "points": 55,
             "max_points": 55,
-            "detail": "Up to 55% saving; conditions apply; 50%+ earns the full 55 points"
+            "detail": "Up to 80% saving; conditions apply; 50%+ earns the full 55 points"
           },
           {
             "key": "quality",
             "label": "Venue / brand quality",
-            "points": 12.9,
+            "points": 13.5,
             "max_points": 15,
-            "detail": "Scanner quality estimate 8.6/10"
+            "detail": "Scanner quality estimate 9.0/10"
           },
           {
             "key": "relevance",
             "label": "Relevance / usefulness",
-            "points": 12.6,
+            "points": 14.2,
             "max_points": 15,
-            "detail": "Scanner relevance estimate 8.4/10"
+            "detail": "Scanner relevance estimate 9.5/10"
           },
           {
             "key": "confidence",
             "label": "Source confidence",
-            "points": 8.0,
+            "points": 5.0,
             "max_points": 10,
-            "detail": "Live app source"
+            "detail": "Discovery source; verify with merchant"
           },
           {
             "key": "convenience",
             "label": "Convenience / restrictions",
-            "points": 3.0,
+            "points": 2.0,
             "max_points": 5,
-            "detail": "App deal"
+            "detail": "Discovery listing"
           }
         ],
         "notes": [
           "The score is a ranking aid, not a guarantee of final value or availability."
         ]
       },
-      "deal_score": 91.5,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "deal_score": 89.7,
+      "observed_at": "2026-12-05T12:08:51+08:00",
+      "exclude_from_best": false,
+      "best_rank": 9
+    },
+    {
+      "id": "sale-live-e53220b7d74e",
+      "category": "sale",
+      "subcategory": "electronics",
+      "name": "BEST Denki Singapore: Christmas Shopping Sale – Up to 74% OFF Selected Gifts, Up to $600 OFF Laptops & Win 1,000,000 BEST Denki Points, 10G Gold Bars and Shopping Vouchers",
+      "location": "Singapore",
+      "description": "Discovery listing advertising up to 74% savings. Listed as valid through 2026-12-11. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "BEST Denki Singapore: Christmas Shopping Sale – Up to 74% OFF Selected Gifts, Up to $600 OFF Laptops & Win 1,000,000 BEST Denki Points, 10G Gold Bars and Shopping Vouchers",
+      "discount_percent": 74,
+      "quality_score": 8.2,
+      "relevance_score": 9.1,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Computers & Electronics",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/5-11-december-2026-best-denki-singapore-christmas-shopping-sale-up-to-74-off-selected-gifts-up-to-600-off-laptops-win-1000000-best-denki-points-10g-gold-bars-and-shoppin/",
+      "valid_from": "2026-12-05",
+      "valid_until": "2026-12-11",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 87.9,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 74% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 12.3,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.2/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 13.6,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 9.1/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Discovery source; verify with merchant"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 2.0,
+            "max_points": 5,
+            "detail": "Discovery listing"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 87.9,
+      "observed_at": "2026-12-05T12:08:51+08:00",
+      "exclude_from_best": false,
+      "best_rank": 10
+    },
+    {
+      "id": "sale-live-9ce14d56ca06",
+      "category": "sale",
+      "subcategory": "electronics",
+      "name": "BEST Denki Singapore 12.12 Mega Deals – Enjoy Up to 70% Off Plus Extra 12% Off Selected Products Online Exclusive Promotion",
+      "location": "Singapore",
+      "description": "Discovery listing advertising up to 70% savings. Listed from 2026-12-04 onwards. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "BEST Denki Singapore 12.12 Mega Deals – Enjoy Up to 70% Off Plus Extra 12% Off Selected Products Online Exclusive Promotion",
+      "discount_percent": 70,
+      "quality_score": 8.2,
+      "relevance_score": 9.1,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Computers & Electronics",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/4-december-2026-onwards-best-denki-singapore-12-12-mega-deals-enjoy-up-to-70-off-plus-extra-12-off-selected-products-online-exclusive-promotion/",
+      "valid_from": "2026-12-04",
+      "valid_until": null,
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
+      "discount_qualifier": "up_to",
+      "offer_kind": "promotion_lead",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 87.9,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 70% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 12.3,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.2/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 13.6,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 9.1/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Discovery source; verify with merchant"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 2.0,
+            "max_points": 5,
+            "detail": "Discovery listing"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 87.9,
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -2412,9 +2653,8 @@
         ]
       },
       "deal_score": 87.9,
-      "observed_at": "2026-12-04T19:28:40+08:00",
-      "exclude_from_best": false,
-      "best_rank": 9
+      "observed_at": "2026-12-05T12:08:51+08:00",
+      "exclude_from_best": true
     },
     {
       "id": "sale-live-82f511bbcf8a",
@@ -2491,9 +2731,8 @@
         ]
       },
       "deal_score": 87.6,
-      "observed_at": "2026-12-04T19:28:40+08:00",
-      "exclude_from_best": false,
-      "best_rank": 10
+      "observed_at": "2026-12-05T12:08:51+08:00",
+      "exclude_from_best": true
     },
     {
       "id": "sale-live-1c931661124e",
@@ -2570,7 +2809,7 @@
         ]
       },
       "deal_score": 86.2,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -2648,7 +2887,7 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -2726,85 +2965,7 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2026-12-04T19:28:40+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "sale-live-70032dbd7361",
-      "category": "sale",
-      "subcategory": "outlet_clearance",
-      "name": "Popular Bookstore Singapore: Up to 70% OFF Books, Stationery and More at SingPost Centre Level 1 Atrium Sale",
-      "location": "Singapore",
-      "description": "Discovery listing advertising up to 70% savings. Listed as valid through 2026-12-06. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "Popular Bookstore Singapore: Up to 70% OFF Books, Stationery and More at SingPost Centre Level 1 Atrium Sale",
-      "discount_percent": 70,
-      "quality_score": 7.6,
-      "relevance_score": 8.2,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Happening Now",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/2-6-december-2026-popular-bookstore-singapore-up-to-70-off-books-stationery-and-more-at-singpost-centre-level-1-atrium-sale/",
-      "valid_from": "2026-12-02",
-      "valid_until": "2026-12-06",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 85.7,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 70% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 11.4,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 7.6/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.3,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.2/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 85.7,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -2882,7 +3043,7 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -2960,7 +3121,85 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "sale-live-db243b9c4cf0",
+      "category": "sale",
+      "subcategory": "electronics",
+      "name": "Audio House Singapore Black Friday Sale: Extra 15% Off Storewide, 50% eCashback, Free Mattress Upsize & Up to $500 Savings on Home Appliances",
+      "location": "Singapore",
+      "description": "Discovery listing advertising up to 50% savings. Listed as valid through 2026-12-06. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "Audio House Singapore Black Friday Sale: Extra 15% Off Storewide, 50% eCashback, Free Mattress Upsize & Up to $500 Savings on Home Appliances",
+      "discount_percent": 50,
+      "quality_score": 7.2,
+      "relevance_score": 8.4,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Computers & Electronics",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/now-till-6-december-2026-audio-house-singapore-black-friday-sale-extra-15-off-storewide-50-ecashback-free-mattress-upsize-up-to-500-savings-on-home-appliances/",
+      "valid_from": null,
+      "valid_until": "2026-12-06",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 85.4,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 10.8,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 7.2/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 12.6,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.4/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Discovery source; verify with merchant"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 2.0,
+            "max_points": 5,
+            "detail": "Discovery listing"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 85.4,
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -3038,163 +3277,7 @@
         ]
       },
       "deal_score": 85.4,
-      "observed_at": "2026-12-04T19:28:40+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "sale-live-b9c97adad1e8",
-      "category": "sale",
-      "subcategory": "electronics",
-      "name": "Challenger Singapore Gaming Gear Promotion – Enjoy Up to 46% Off Gaming Keyboards, Mice, Headsets & Accessories",
-      "location": "Singapore",
-      "description": "Discovery listing advertising up to 46% savings. Listed from 2026-11-13 onwards. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "Challenger Singapore Gaming Gear Promotion – Enjoy Up to 46% Off Gaming Keyboards, Mice, Headsets & Accessories",
-      "discount_percent": 46,
-      "quality_score": 8.2,
-      "relevance_score": 8.6,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Computers & Electronics",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/13-november-2026-onwards-challenger-singapore-gaming-gear-promotion-enjoy-up-to-46-off-gaming-keyboards-mice-headsets-accessories/",
-      "valid_from": "2026-11-13",
-      "valid_until": null,
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "promotion_lead",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 82.8,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 50.6,
-            "max_points": 55,
-            "detail": "Up to 46% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 12.3,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.2/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.9,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.6/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 82.8,
-      "observed_at": "2026-12-04T19:28:40+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "sale-live-6d31c4bc2457",
-      "category": "sale",
-      "subcategory": "outlet_clearance",
-      "name": "Under Armour Singapore: IMM Outlet Clearance Sale – Enjoy Up to 40% Extra Discount When You Buy 6 Items at IMM Singapore",
-      "location": "IMM / Singapore",
-      "description": "Discovery listing advertising up to 40% savings. Listed from 2026-11-18 onwards. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "Under Armour Singapore: IMM Outlet Clearance Sale – Enjoy Up to 40% Extra Discount When You Buy 6 Items at IMM Singapore",
-      "discount_percent": 40,
-      "quality_score": 9.0,
-      "relevance_score": 8.5,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Fashion Accessories",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/18-november-2026-onwards-under-armour-singapore-imm-outlet-clearance-sale-enjoy-up-to-40-extra-discount-when-you-buy-6-items-at-imm-singapore/",
-      "valid_from": "2026-11-18",
-      "valid_until": null,
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "promotion_lead",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 77.3,
-        "scale_max": 100,
-        "band": "Worth a look",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 44.0,
-            "max_points": 55,
-            "detail": "Up to 40% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 13.5,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 9.0/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.8,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.5/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 77.3,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -3276,7 +3359,7 @@
         ]
       },
       "deal_score": 72.3,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -3311,8 +3394,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:47+08:00",
-      "history_observations": 1,
+      "observed_at": "2026-12-05T12:07:54+08:00",
+      "history_observations": 2,
       "historical_median": 145.96,
       "peer_median": 233.56,
       "reference_source": "same-date peer comparison",
@@ -3437,8 +3520,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:47+08:00",
-      "history_observations": 1,
+      "observed_at": "2026-12-05T12:07:54+08:00",
+      "history_observations": 2,
       "historical_median": 145.96,
       "peer_median": 233.56,
       "reference_source": "same-date peer comparison",
@@ -3539,6 +3622,213 @@
       "best_rank": 12
     },
     {
+      "id": "food-multi-7989f1253f63",
+      "category": "food",
+      "name": "Cook & Brew",
+      "restaurant_name": "Cook & Brew",
+      "location": "Singapore",
+      "description": "Enjoy 30% off à la carte menu.. Source: American Express Dining. Eligible American Express card required. Verify current dates, blackout periods and booking conditions before dining.",
+      "offer_text": "Enjoy 30% off à la carte menu.",
+      "valid_from": null,
+      "valid_until": null,
+      "discount_percent": 30,
+      "quality_score": 8.8,
+      "relevance_score": 7.6,
+      "food_category": "other_dining",
+      "food_category_inferred": true,
+      "deal_type": "card_deal",
+      "source": "American Express Dining",
+      "source_detail": "American Express Dining",
+      "source_type": "official_promotion_page",
+      "source_confidence": "verified",
+      "access_requirement": "Eligible American Express card required",
+      "reference_source": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "url": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_promotion",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "advertised",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 71.6,
+        "scale_max": 100,
+        "band": "Worth a look",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 33.0,
+            "max_points": 55,
+            "detail": "Advertised 30% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 13.2,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.8/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 11.4,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 7.6/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 10,
+            "max_points": 10,
+            "detail": "Verified official/direct source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 4.0,
+            "max_points": 5,
+            "detail": "Card-linked deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 71.6,
+      "observed_at": "2026-12-05T12:08:28+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-745684-2027-01-30",
+      "category": "hotel",
+      "sub_category": "staycation",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 745684,
+      "name": "Dusit Thani Laguna Singapore",
+      "destination": "Singapore",
+      "destination_code": "SIN",
+      "check_in": "2027-01-30",
+      "check_out": "2027-01-31",
+      "nights": 1,
+      "stars": 5,
+      "current_price": 148.39,
+      "total_price": 148.39,
+      "currency": "SGD",
+      "room_name": "DELUXE LAGUNA KING",
+      "board_name": "ROOM ONLY",
+      "breakfast": false,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": false,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-05T12:07:43+08:00",
+      "history_observations": 0,
+      "historical_median": 148.39,
+      "peer_median": 305.62,
+      "reference_source": "same-date peer comparison",
+      "score_basis": "peer_comparison",
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 67.0,
+        "scale_max": 100,
+        "band": "Moderate",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 0.0,
+            "max_points": 40,
+            "detail": "0.0% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 0.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 1.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 42.0,
+        "bonus": 25,
+        "cap": 84,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 25
+          },
+          {
+            "label": "Score cap (84)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 67.0,
+      "exclude_from_best": true
+    },
+    {
       "id": "hotelbeds-552121-2027-01-29",
       "category": "hotel",
       "sub_category": "regional",
@@ -3570,8 +3860,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:47+08:00",
-      "history_observations": 1,
+      "observed_at": "2026-12-05T12:07:54+08:00",
+      "history_observations": 2,
       "historical_median": 225.29,
       "peer_median": 371.2,
       "reference_source": "same-date peer comparison",
@@ -3695,8 +3985,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:40+08:00",
-      "history_observations": 34,
+      "observed_at": "2026-12-05T12:07:45+08:00",
+      "history_observations": 35,
       "historical_median": 456.15,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -3789,84 +4079,6 @@
       "exclude_from_best": true
     },
     {
-      "id": "sale-live-53ddeb140320",
-      "category": "sale",
-      "subcategory": "travel_luggage",
-      "name": "Adventure Cove Waterpark Singapore Buy 2 Get 1 Free & Buy 3 Get 1 Free Ticket Promotion – Enjoy One Last Splash Before 2027 Closure, Plus $20 Dining & Retail Vouchers",
-      "location": "Singapore",
-      "description": "Discovery listing advertising up to 33% savings. Listed as valid through 2026-12-31. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "Adventure Cove Waterpark Singapore Buy 2 Get 1 Free & Buy 3 Get 1 Free Ticket Promotion – Enjoy One Last Splash Before 2027 Closure, Plus $20 Dining & Retail Vouchers",
-      "discount_percent": 33,
-      "quality_score": 7.2,
-      "relevance_score": 7.8,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Sports, Leisure & Travel",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/16-november-31-december-2026-adventure-cove-waterpark-singapore-buy-2-get-1-free-buy-3-get-1-free-ticket-promotion-enjoy-one-last-splash-before-2027-closure-plus-20-dining/",
-      "valid_from": "2026-11-16",
-      "valid_until": "2026-12-31",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 65.8,
-        "scale_max": 100,
-        "band": "Moderate",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 36.3,
-            "max_points": 55,
-            "detail": "Up to 33% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 10.8,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 7.2/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 11.7,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 7.8/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 65.8,
-      "observed_at": "2026-12-04T19:28:40+08:00",
-      "exclude_from_best": true
-    },
-    {
       "id": "food-multi-77b5b6da8d93",
       "category": "food",
       "name": "Maharani Heritage",
@@ -3946,7 +4158,7 @@
         ]
       },
       "deal_score": 64.3,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -3981,8 +4193,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:37+08:00",
-      "history_observations": 13,
+      "observed_at": "2026-12-05T12:07:41+08:00",
+      "history_observations": 14,
       "historical_median": 336.32,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -4075,214 +4287,6 @@
       "exclude_from_best": true
     },
     {
-      "id": "hotelbeds-74304-2026-12-05",
-      "category": "hotel",
-      "sub_category": "staycation",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 74304,
-      "name": "PARKROYAL COLLECTION Marina Bay, Singapore",
-      "destination": "Singapore",
-      "destination_code": "SIN",
-      "check_in": "2026-12-05",
-      "check_out": "2026-12-06",
-      "nights": 1,
-      "stars": 5,
-      "current_price": 439.15,
-      "total_price": 439.15,
-      "currency": "SGD",
-      "room_name": "LIFESTYLE PREMIER",
-      "board_name": "ROOM ONLY",
-      "breakfast": false,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:34+08:00",
-      "history_observations": 49,
-      "historical_median": 517.42,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 382.22,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 63.3,
-        "scale_max": 100,
-        "band": "Moderate",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 17.3,
-            "max_points": 40,
-            "detail": "15.1% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 0.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 63.3,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 63.3,
-      "exclude_from_best": true
-    },
-    {
-      "id": "food-multi-3d57b0508beb",
-      "category": "food",
-      "name": "Maharani Table",
-      "restaurant_name": "Maharani Table",
-      "location": "Boat Quay",
-      "description": "20% off food bill. Source: Visa Dine & Save. Eligible Visa card required; quote Dine and Save with Visa. Verify current dates, blackout periods and booking conditions before dining.",
-      "offer_text": "20% off food bill",
-      "valid_from": null,
-      "valid_until": null,
-      "discount_percent": 20,
-      "quality_score": 8.8,
-      "relevance_score": 9.2,
-      "food_category": "indian",
-      "food_category_inferred": false,
-      "deal_type": "card_deal",
-      "source": "Visa Dine & Save",
-      "source_detail": "Maharani Table - Visa Dine & Save",
-      "source_type": "official_promotion_page",
-      "source_confidence": "verified",
-      "access_requirement": "Eligible Visa card required; quote Dine and Save with Visa",
-      "reference_source": "https://dineandsave.visa.com/outlets/maharani-table/",
-      "url": "https://dineandsave.visa.com/outlets/maharani-table/",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_promotion",
-      "preferred_cuisine": true,
-      "preference_priority": 1,
-      "discount_qualifier": "advertised",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 63.0,
-        "scale_max": 100,
-        "band": "Moderate",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 22.0,
-            "max_points": 55,
-            "detail": "Advertised 20% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 13.2,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.8/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 13.8,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 9.2/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 10,
-            "max_points": 10,
-            "detail": "Verified official/direct source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 4.0,
-            "max_points": 5,
-            "detail": "Card-linked deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability.",
-          "Indian cuisine is prioritised in the Best shortlist, but no extra points are added to the /100 score."
-        ]
-      },
-      "deal_score": 63.0,
-      "observed_at": "2026-12-04T19:28:02+08:00",
-      "exclude_from_best": true
-    },
-    {
       "id": "food-multi-180ad9636081",
       "category": "food",
       "name": "Our Village Curry Hut",
@@ -4362,7 +4366,7 @@
         ]
       },
       "deal_score": 63.0,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -4445,7 +4449,7 @@
         ]
       },
       "deal_score": 63.0,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
       "exclude_from_best": true
     },
     {
@@ -4523,7 +4527,7 @@
         ]
       },
       "deal_score": 62.5,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -4558,8 +4562,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:43+08:00",
-      "history_observations": 8,
+      "observed_at": "2026-12-05T12:07:49+08:00",
+      "history_observations": 9,
       "historical_median": 160.87,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -4683,8 +4687,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:34+08:00",
-      "history_observations": 47,
+      "observed_at": "2026-12-05T12:07:37+08:00",
+      "history_observations": 48,
       "historical_median": 316.91,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -4808,8 +4812,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:36+08:00",
-      "history_observations": 26,
+      "observed_at": "2026-12-05T12:07:40+08:00",
+      "history_observations": 27,
       "historical_median": 413.93,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -4933,8 +4937,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:35+08:00",
-      "history_observations": 33,
+      "observed_at": "2026-12-05T12:07:39+08:00",
+      "history_observations": 34,
       "historical_median": 361.93,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5099,7 +5103,7 @@
         ]
       },
       "deal_score": 58.1,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -5177,7 +5181,7 @@
         ]
       },
       "deal_score": 58.1,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -5212,8 +5216,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:34+08:00",
-      "history_observations": 47,
+      "observed_at": "2026-12-05T12:07:37+08:00",
+      "history_observations": 48,
       "historical_median": 308.22,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5337,8 +5341,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:35+08:00",
-      "history_observations": 33,
+      "observed_at": "2026-12-05T12:07:39+08:00",
+      "history_observations": 34,
       "historical_median": 426.86,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5462,8 +5466,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:34+08:00",
-      "history_observations": 47,
+      "observed_at": "2026-12-05T12:07:37+08:00",
+      "history_observations": 48,
       "historical_median": 318.49,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5628,7 +5632,7 @@
         ]
       },
       "deal_score": 54.2,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -5663,8 +5667,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:37+08:00",
-      "history_observations": 13,
+      "observed_at": "2026-12-05T12:07:41+08:00",
+      "history_observations": 14,
       "historical_median": 332.97,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5788,8 +5792,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:35+08:00",
-      "history_observations": 35,
+      "observed_at": "2026-12-05T12:07:38+08:00",
+      "history_observations": 36,
       "historical_median": 459.21,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5954,7 +5958,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -6030,7 +6034,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -6108,7 +6112,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-04T19:28:40+08:00",
+      "observed_at": "2026-12-05T12:08:51+08:00",
       "exclude_from_best": true
     },
     {
@@ -6191,7 +6195,132 @@
         ]
       },
       "deal_score": 52.0,
-      "observed_at": "2026-12-04T19:28:02+08:00",
+      "observed_at": "2026-12-05T12:08:28+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-74304-2027-01-30",
+      "category": "hotel",
+      "sub_category": "staycation",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 74304,
+      "name": "PARKROYAL COLLECTION Marina Bay, Singapore",
+      "destination": "Singapore",
+      "destination_code": "SIN",
+      "check_in": "2027-01-30",
+      "check_out": "2027-01-31",
+      "nights": 1,
+      "stars": 5,
+      "current_price": 284.45,
+      "total_price": 284.45,
+      "currency": "SGD",
+      "room_name": "URBAN DELUXE",
+      "board_name": "ROOM ONLY",
+      "breakfast": false,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-05T12:07:43+08:00",
+      "history_observations": 0,
+      "historical_median": 284.45,
+      "peer_median": 305.62,
+      "reference_source": "same-date peer comparison",
+      "score_basis": "peer_comparison",
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 51.8,
+        "scale_max": 100,
+        "band": "Low priority",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 0.0,
+            "max_points": 40,
+            "detail": "0.0% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 0.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 46.0,
+        "bonus": 5.8,
+        "cap": 84,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 5.8
+          },
+          {
+            "label": "Score cap (84)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 51.8,
       "exclude_from_best": true
     },
     {
@@ -6226,8 +6355,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:46+08:00",
-      "history_observations": 20,
+      "observed_at": "2026-12-05T12:07:52+08:00",
+      "history_observations": 21,
       "historical_median": 225.8,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6351,8 +6480,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:46+08:00",
-      "history_observations": 20,
+      "observed_at": "2026-12-05T12:07:52+08:00",
+      "history_observations": 21,
       "historical_median": 238.65,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6476,8 +6605,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:46+08:00",
-      "history_observations": 14,
+      "observed_at": "2026-12-05T12:07:53+08:00",
+      "history_observations": 15,
       "historical_median": 228.48,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6601,9 +6730,9 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:47+08:00",
-      "history_observations": 7,
-      "historical_median": 237.86,
+      "observed_at": "2026-12-05T12:07:54+08:00",
+      "history_observations": 8,
+      "historical_median": 259.09,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 207.11,
@@ -6726,8 +6855,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:43+08:00",
-      "history_observations": 48,
+      "observed_at": "2026-12-05T12:07:49+08:00",
+      "history_observations": 49,
       "historical_median": 257.21,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6812,131 +6941,6 @@
           },
           {
             "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 51.0,
-      "exclude_from_best": true
-    },
-    {
-      "id": "hotelbeds-636394-2027-01-29",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 636394,
-      "name": "The Apurva Kempinski Bali",
-      "destination": "Bali",
-      "destination_code": "BAI",
-      "check_in": "2027-01-29",
-      "check_out": "2027-02-01",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 285.13,
-      "total_price": 855.39,
-      "currency": "SGD",
-      "room_name": "Lagoon Deluxe Grand Room, Garden view (1x King bed or 2x Twin bed)",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-04T19:27:47+08:00",
-      "history_observations": 1,
-      "historical_median": 285.13,
-      "peer_median": null,
-      "reference_source": "current observation only",
-      "score_basis": "current_only",
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 51.0,
-        "scale_max": 100,
-        "band": "Low priority",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 0.0,
-            "max_points": 40,
-            "detail": "0.0% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 51.0,
-        "bonus": 0.0,
-        "cap": 69,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (69)",
             "points": 0.0
           }
         ]
