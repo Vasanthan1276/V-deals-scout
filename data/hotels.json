@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T20:13:41+08:00",
+  "updated_at": "2026-12-13T17:55:58+08:00",
   "provider": "hotelbeds",
   "environment": "evaluation",
   "availability_results": 87,
@@ -36,8 +36,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:13:01+08:00",
-      "history_observations": 1,
+      "observed_at": "2026-12-13T17:55:23+08:00",
+      "history_observations": 2,
       "historical_median": 98.77,
       "peer_median": 177.09,
       "reference_source": "same-date peer comparison",
@@ -162,8 +162,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:51+08:00",
-      "history_observations": 0,
+      "observed_at": "2026-12-13T17:55:11+08:00",
+      "history_observations": 1,
       "historical_median": 164.88,
       "peer_median": 387.39,
       "reference_source": "same-date peer comparison",
@@ -287,8 +287,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:13:01+08:00",
-      "history_observations": 1,
+      "observed_at": "2026-12-13T17:55:23+08:00",
+      "history_observations": 2,
       "historical_median": 246.44,
       "peer_median": 387.14,
       "reference_source": "same-date peer comparison",
@@ -412,8 +412,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:51+08:00",
-      "history_observations": 0,
+      "observed_at": "2026-12-13T17:55:11+08:00",
+      "history_observations": 1,
       "historical_median": 340.08,
       "peer_median": 387.39,
       "reference_source": "same-date peer comparison",
@@ -537,24 +537,24 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:13:00+08:00",
-      "history_observations": 9,
-      "historical_median": 285.13,
+      "observed_at": "2026-12-13T17:55:22+08:00",
+      "history_observations": 10,
+      "historical_median": 280.7,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": null,
       "score_breakdown": {
         "model": "hotel_v2",
-        "total": 54.6,
+        "total": 52.8,
         "scale_max": 100,
         "band": "Low priority",
         "components": [
           {
             "key": "price",
             "label": "Price saving",
-            "points": 3.6,
+            "points": 1.8,
             "max_points": 40,
-            "detail": "3.1% below the available reference price"
+            "detail": "1.6% below the available reference price"
           },
           {
             "key": "quality",
@@ -612,7 +612,7 @@
           "Hotel attributes include configured suitability assumptions, not verified room amenities.",
           "A high score does not make an evaluation/net rate consumer-bookable."
         ],
-        "base_total": 54.6,
+        "base_total": 52.8,
         "bonus": 0.0,
         "cap": 100,
         "cap_adjustment": 0.0,
@@ -627,7 +627,7 @@
           }
         ]
       },
-      "deal_score": 54.6,
+      "deal_score": 52.8,
       "exclude_from_best": true
     },
     {
@@ -662,139 +662,14 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:57+08:00",
-      "history_observations": 49,
-      "historical_median": 437.52,
+      "observed_at": "2026-12-13T17:55:18+08:00",
+      "history_observations": 50,
+      "historical_median": 433.78,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 349.74,
       "score_breakdown": {
         "model": "hotel_v2",
-        "total": 53.0,
-        "scale_max": 100,
-        "band": "Low priority",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 2.0,
-            "max_points": 40,
-            "detail": "1.7% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 53.0,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 53.0,
-      "exclude_from_best": true
-    },
-    {
-      "id": "hotelbeds-76449-2026-12-25",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 76449,
-      "name": "Banyan Tree Bintan",
-      "destination": "Bintan",
-      "destination_code": "BIN",
-      "check_in": "2026-12-25",
-      "check_out": "2026-12-27",
-      "nights": 2,
-      "stars": 5,
-      "current_price": 363.05,
-      "total_price": 726.1,
-      "currency": "SGD",
-      "room_name": "RAINFOREST SEAVIEW VILLA",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": false,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:53+08:00",
-      "history_observations": 42,
-      "historical_median": 379.83,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": null,
-      "score_breakdown": {
-        "model": "hotel_v2",
         "total": 52.0,
         "scale_max": 100,
         "band": "Low priority",
@@ -802,9 +677,9 @@
           {
             "key": "price",
             "label": "Price saving",
-            "points": 5.0,
+            "points": 1.0,
             "max_points": 40,
-            "detail": "4.4% below the available reference price"
+            "detail": "0.9% below the available reference price"
           },
           {
             "key": "quality",
@@ -844,132 +719,7 @@
           {
             "key": "cancellation",
             "label": "Cancellation flexibility",
-            "points": 1.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
             "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 52.0,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 52.0,
-      "exclude_from_best": true
-    },
-    {
-      "id": "hotelbeds-76449-2026-12-18",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 76449,
-      "name": "Banyan Tree Bintan",
-      "destination": "Bintan",
-      "destination_code": "BIN",
-      "check_in": "2026-12-18",
-      "check_out": "2026-12-20",
-      "nights": 2,
-      "stars": 5,
-      "current_price": 369.25,
-      "total_price": 738.49,
-      "currency": "SGD",
-      "room_name": "RAINFOREST SEAVIEW VILLA",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": false,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:52+08:00",
-      "history_observations": 49,
-      "historical_median": 386.31,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": null,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 52.0,
-        "scale_max": 100,
-        "band": "Low priority",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 5.0,
-            "max_points": 40,
-            "detail": "4.4% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 1.0,
             "max_points": 5,
             "detail": "Flexibility of cancellation terms"
           },
@@ -1037,8 +787,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:58+08:00",
-      "history_observations": 28,
+      "observed_at": "2026-12-13T17:55:20+08:00",
+      "history_observations": 29,
       "historical_median": 255.42,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -1162,8 +912,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:13:01+08:00",
-      "history_observations": 1,
+      "observed_at": "2026-12-13T17:55:23+08:00",
+      "history_observations": 2,
       "historical_median": 255.42,
       "peer_median": 177.09,
       "reference_source": "same-date peer comparison",
@@ -1287,8 +1037,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:58+08:00",
-      "history_observations": 28,
+      "observed_at": "2026-12-13T17:55:20+08:00",
+      "history_observations": 29,
       "historical_median": 261.96,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -1412,8 +1162,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:59+08:00",
-      "history_observations": 22,
+      "observed_at": "2026-12-13T17:55:21+08:00",
+      "history_observations": 23,
       "historical_median": 275.56,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -1537,8 +1287,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:59+08:00",
-      "history_observations": 15,
+      "observed_at": "2026-12-13T17:55:21+08:00",
+      "history_observations": 16,
       "historical_median": 280.32,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -1662,8 +1412,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:13:00+08:00",
-      "history_observations": 9,
+      "observed_at": "2026-12-13T17:55:22+08:00",
+      "history_observations": 10,
       "historical_median": 321.15,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -1787,8 +1537,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:56+08:00",
-      "history_observations": 1,
+      "observed_at": "2026-12-13T17:55:17+08:00",
+      "history_observations": 2,
       "historical_median": 423.44,
       "peer_median": null,
       "reference_source": "current observation only",
@@ -1912,8 +1662,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:59+08:00",
-      "history_observations": 22,
+      "observed_at": "2026-12-13T17:55:21+08:00",
+      "history_observations": 23,
       "historical_median": 440.48,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -2037,8 +1787,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:59+08:00",
-      "history_observations": 15,
+      "observed_at": "2026-12-13T17:55:21+08:00",
+      "history_observations": 16,
       "historical_median": 440.48,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -2131,7 +1881,7 @@
       "exclude_from_best": true
     },
     {
-      "id": "hotelbeds-76449-2027-01-29",
+      "id": "hotelbeds-76449-2026-12-25",
       "category": "hotel",
       "sub_category": "regional",
       "provider": "hotelbeds",
@@ -2140,12 +1890,12 @@
       "name": "Banyan Tree Bintan",
       "destination": "Bintan",
       "destination_code": "BIN",
-      "check_in": "2027-01-29",
-      "check_out": "2027-01-31",
+      "check_in": "2026-12-25",
+      "check_out": "2026-12-27",
       "nights": 2,
       "stars": 5,
-      "current_price": 383.39,
-      "total_price": 766.78,
+      "current_price": 363.05,
+      "total_price": 726.1,
       "currency": "SGD",
       "room_name": "RAINFOREST SEAVIEW VILLA",
       "board_name": "BED AND BREAKFAST",
@@ -2162,24 +1912,24 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:55+08:00",
-      "history_observations": 9,
-      "historical_median": 396.99,
+      "observed_at": "2026-12-13T17:55:13+08:00",
+      "history_observations": 43,
+      "historical_median": 373.32,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": null,
       "score_breakdown": {
         "model": "hotel_v2",
-        "total": 50.9,
+        "total": 50.1,
         "scale_max": 100,
         "band": "Low priority",
         "components": [
           {
             "key": "price",
             "label": "Price saving",
-            "points": 3.9,
+            "points": 3.1,
             "max_points": 40,
-            "detail": "3.4% below the available reference price"
+            "detail": "2.8% below the available reference price"
           },
           {
             "key": "quality",
@@ -2237,7 +1987,7 @@
           "Hotel attributes include configured suitability assumptions, not verified room amenities.",
           "A high score does not make an evaluation/net rate consumer-bookable."
         ],
-        "base_total": 50.9,
+        "base_total": 50.1,
         "bonus": 0.0,
         "cap": 100,
         "cap_adjustment": 0.0,
@@ -2252,261 +2002,11 @@
           }
         ]
       },
-      "deal_score": 50.9,
+      "deal_score": 50.1,
       "exclude_from_best": true
     },
     {
-      "id": "hotelbeds-737423-2027-01-29",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 737423,
-      "name": "Angsana Teluk Bahang, Penang",
-      "destination": "Penang",
-      "destination_code": "PEN",
-      "check_in": "2027-01-29",
-      "check_out": "2027-02-01",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 141.4,
-      "total_price": 424.19,
-      "currency": "SGD",
-      "room_name": "Superior Seaview Room",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": false,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-12T20:13:00+08:00",
-      "history_observations": 9,
-      "historical_median": 145.96,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 231.27,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 50.6,
-        "scale_max": 100,
-        "band": "Low priority",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 3.6,
-            "max_points": 40,
-            "detail": "3.1% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 1.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 50.6,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 50.6,
-      "exclude_from_best": true
-    },
-    {
-      "id": "hotelbeds-623303-2027-01-29",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 623303,
-      "name": "Banyan Tree Kuala Lumpur",
-      "destination": "Kuala Lumpur",
-      "destination_code": "KUL",
-      "check_in": "2027-01-29",
-      "check_out": "2027-01-31",
-      "nights": 2,
-      "stars": 5,
-      "current_price": 269.47,
-      "total_price": 538.94,
-      "currency": "SGD",
-      "room_name": "Banyan Retreat King",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": false,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:55+08:00",
-      "history_observations": 9,
-      "historical_median": 278.16,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": null,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 50.6,
-        "scale_max": 100,
-        "band": "Low priority",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 3.6,
-            "max_points": 40,
-            "detail": "3.1% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 1.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 50.6,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 50.6,
-      "exclude_from_best": true
-    },
-    {
-      "id": "hotelbeds-76449-2027-01-22",
+      "id": "hotelbeds-76449-2026-12-18",
       "category": "hotel",
       "sub_category": "regional",
       "provider": "hotelbeds",
@@ -2515,12 +2015,12 @@
       "name": "Banyan Tree Bintan",
       "destination": "Bintan",
       "destination_code": "BIN",
-      "check_in": "2027-01-22",
-      "check_out": "2027-01-24",
+      "check_in": "2026-12-18",
+      "check_out": "2026-12-20",
       "nights": 2,
       "stars": 5,
-      "current_price": 384.96,
-      "total_price": 769.93,
+      "current_price": 369.25,
+      "total_price": 738.49,
       "currency": "SGD",
       "room_name": "RAINFOREST SEAVIEW VILLA",
       "board_name": "BED AND BREAKFAST",
@@ -2537,24 +2037,24 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:55+08:00",
-      "history_observations": 15,
-      "historical_median": 393.42,
+      "observed_at": "2026-12-13T17:55:12+08:00",
+      "history_observations": 50,
+      "historical_median": 377.78,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": null,
       "score_breakdown": {
         "model": "hotel_v2",
-        "total": 49.5,
+        "total": 49.6,
         "scale_max": 100,
         "band": "Low priority",
         "components": [
           {
             "key": "price",
             "label": "Price saving",
-            "points": 2.5,
+            "points": 2.6,
             "max_points": 40,
-            "detail": "2.2% below the available reference price"
+            "detail": "2.3% below the available reference price"
           },
           {
             "key": "quality",
@@ -2612,7 +2112,7 @@
           "Hotel attributes include configured suitability assumptions, not verified room amenities.",
           "A high score does not make an evaluation/net rate consumer-bookable."
         ],
-        "base_total": 49.5,
+        "base_total": 49.6,
         "bonus": 0.0,
         "cap": 100,
         "cap_adjustment": 0.0,
@@ -2627,7 +2127,8 @@
           }
         ]
       },
-      "deal_score": 49.5
+      "deal_score": 49.6,
+      "exclude_from_best": true
     },
     {
       "id": "hotelbeds-623303-2027-01-01",
@@ -2661,8 +2162,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:53+08:00",
-      "history_observations": 35,
+      "observed_at": "2026-12-13T17:55:13+08:00",
+      "history_observations": 36,
       "historical_median": 413.63,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -2751,7 +2252,382 @@
           }
         ]
       },
-      "deal_score": 49.4
+      "deal_score": 49.4,
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-76449-2027-01-29",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 76449,
+      "name": "Banyan Tree Bintan",
+      "destination": "Bintan",
+      "destination_code": "BIN",
+      "check_in": "2027-01-29",
+      "check_out": "2027-01-31",
+      "nights": 2,
+      "stars": 5,
+      "current_price": 383.39,
+      "total_price": 766.78,
+      "currency": "SGD",
+      "room_name": "RAINFOREST SEAVIEW VILLA",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": false,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-13T17:55:16+08:00",
+      "history_observations": 10,
+      "historical_median": 390.19,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": null,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 49.0,
+        "scale_max": 100,
+        "band": "Low priority",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 2.0,
+            "max_points": 40,
+            "detail": "1.7% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 1.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 49.0,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 49.0,
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-737423-2027-01-29",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 737423,
+      "name": "Angsana Teluk Bahang, Penang",
+      "destination": "Penang",
+      "destination_code": "PEN",
+      "check_in": "2027-01-29",
+      "check_out": "2027-02-01",
+      "nights": 3,
+      "stars": 5,
+      "current_price": 141.4,
+      "total_price": 424.19,
+      "currency": "SGD",
+      "room_name": "Superior Seaview Room",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": false,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-13T17:55:22+08:00",
+      "history_observations": 10,
+      "historical_median": 143.68,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 231.27,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 48.8,
+        "scale_max": 100,
+        "band": "Low priority",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 1.8,
+            "max_points": 40,
+            "detail": "1.6% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 1.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 48.8,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 48.8,
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-623303-2027-01-29",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 623303,
+      "name": "Banyan Tree Kuala Lumpur",
+      "destination": "Kuala Lumpur",
+      "destination_code": "KUL",
+      "check_in": "2027-01-29",
+      "check_out": "2027-01-31",
+      "nights": 2,
+      "stars": 5,
+      "current_price": 269.47,
+      "total_price": 538.94,
+      "currency": "SGD",
+      "room_name": "Banyan Retreat King",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": false,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-13T17:55:16+08:00",
+      "history_observations": 10,
+      "historical_median": 273.82,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": null,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 48.8,
+        "scale_max": 100,
+        "band": "Low priority",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 1.8,
+            "max_points": 40,
+            "detail": "1.6% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 1.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 48.8,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 48.8
     },
     {
       "id": "hotelbeds-74248-2027-01-01",
@@ -2785,8 +2661,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:58+08:00",
-      "history_observations": 35,
+      "observed_at": "2026-12-13T17:55:19+08:00",
+      "history_observations": 36,
       "historical_median": 394.64,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -2909,9 +2785,133 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:58+08:00",
-      "history_observations": 35,
+      "observed_at": "2026-12-13T17:55:19+08:00",
+      "history_observations": 36,
       "historical_median": 180.23,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": null,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 48.2,
+        "scale_max": 100,
+        "band": "Low priority",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 1.2,
+            "max_points": 40,
+            "detail": "1.1% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 1.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 48.2,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 48.2
+    },
+    {
+      "id": "hotelbeds-76449-2027-01-22",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 76449,
+      "name": "Banyan Tree Bintan",
+      "destination": "Bintan",
+      "destination_code": "BIN",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-24",
+      "nights": 2,
+      "stars": 5,
+      "current_price": 384.96,
+      "total_price": 769.93,
+      "currency": "SGD",
+      "room_name": "RAINFOREST SEAVIEW VILLA",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": false,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-13T17:55:16+08:00",
+      "history_observations": 16,
+      "historical_median": 389.19,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": null,
@@ -3033,8 +3033,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:53+08:00",
-      "history_observations": 42,
+      "observed_at": "2026-12-13T17:55:13+08:00",
+      "history_observations": 43,
       "historical_median": 408.03,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -3157,8 +3157,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:53+08:00",
-      "history_observations": 35,
+      "observed_at": "2026-12-13T17:55:13+08:00",
+      "history_observations": 36,
       "historical_median": 473.32,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -3281,8 +3281,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:57+08:00",
-      "history_observations": 42,
+      "observed_at": "2026-12-13T17:55:18+08:00",
+      "history_observations": 43,
       "historical_median": 179.91,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -3405,8 +3405,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:57+08:00",
-      "history_observations": 37,
+      "observed_at": "2026-12-13T17:55:18+08:00",
+      "history_observations": 38,
       "historical_median": 563.09,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -3498,254 +3498,6 @@
       "deal_score": 47.8
     },
     {
-      "id": "hotelbeds-74318-2027-01-16",
-      "category": "hotel",
-      "sub_category": "staycation",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 74318,
-      "name": "Pan Pacific Singapore",
-      "destination": "Singapore",
-      "destination_code": "SIN",
-      "check_in": "2027-01-16",
-      "check_out": "2027-01-17",
-      "nights": 1,
-      "stars": 5,
-      "current_price": 291.36,
-      "total_price": 291.36,
-      "currency": "SGD",
-      "room_name": "Deluxe Room",
-      "board_name": "ROOM ONLY",
-      "breakfast": false,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:50+08:00",
-      "history_observations": 21,
-      "historical_median": 295.35,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 278.83,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 47.5,
-        "scale_max": 100,
-        "band": "Low priority",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 1.5,
-            "max_points": 40,
-            "detail": "1.4% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 0.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 47.5,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 47.5
-    },
-    {
-      "id": "hotelbeds-74318-2026-12-19",
-      "category": "hotel",
-      "sub_category": "staycation",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 74318,
-      "name": "Pan Pacific Singapore",
-      "destination": "Singapore",
-      "destination_code": "SIN",
-      "check_in": "2026-12-19",
-      "check_out": "2026-12-20",
-      "nights": 1,
-      "stars": 5,
-      "current_price": 464.94,
-      "total_price": 464.94,
-      "currency": "SGD",
-      "room_name": "Deluxe Room",
-      "board_name": "ROOM ONLY",
-      "breakfast": false,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:47+08:00",
-      "history_observations": 48,
-      "historical_median": 471.31,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 400.13,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 47.5,
-        "scale_max": 100,
-        "band": "Low priority",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 1.5,
-            "max_points": 40,
-            "detail": "1.4% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 0.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 47.5,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 47.5
-    },
-    {
       "id": "hotelbeds-74318-2027-01-02",
       "category": "hotel",
       "sub_category": "staycation",
@@ -3777,8 +3529,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:49+08:00",
-      "history_observations": 34,
+      "observed_at": "2026-12-13T17:55:08+08:00",
+      "history_observations": 35,
       "historical_median": 371.95,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -3901,8 +3653,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:58+08:00",
-      "history_observations": 28,
+      "observed_at": "2026-12-13T17:55:20+08:00",
+      "history_observations": 29,
       "historical_median": 98.77,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -4025,8 +3777,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:59+08:00",
-      "history_observations": 22,
+      "observed_at": "2026-12-13T17:55:21+08:00",
+      "history_observations": 23,
       "historical_median": 98.77,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -4149,8 +3901,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:59+08:00",
-      "history_observations": 15,
+      "observed_at": "2026-12-13T17:55:21+08:00",
+      "history_observations": 16,
       "historical_median": 98.77,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -4273,8 +4025,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:58+08:00",
-      "history_observations": 16,
+      "observed_at": "2026-12-13T17:55:20+08:00",
+      "history_observations": 17,
       "historical_median": 126.48,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -4397,8 +4149,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:59+08:00",
-      "history_observations": 16,
+      "observed_at": "2026-12-13T17:55:21+08:00",
+      "history_observations": 17,
       "historical_median": 126.48,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -4521,8 +4273,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:59+08:00",
-      "history_observations": 15,
+      "observed_at": "2026-12-13T17:55:21+08:00",
+      "history_observations": 16,
       "historical_median": 129.72,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -4645,9 +4397,9 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:58+08:00",
-      "history_observations": 16,
-      "historical_median": 175.76,
+      "observed_at": "2026-12-13T17:55:19+08:00",
+      "history_observations": 17,
+      "historical_median": 176.4,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 282.8,
@@ -4769,8 +4521,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:57+08:00",
-      "history_observations": 16,
+      "observed_at": "2026-12-13T17:55:18+08:00",
+      "history_observations": 17,
       "historical_median": 177.05,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -4893,8 +4645,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:13:01+08:00",
-      "history_observations": 1,
+      "observed_at": "2026-12-13T17:55:23+08:00",
+      "history_observations": 2,
       "historical_median": 184.85,
       "peer_median": null,
       "reference_source": "current observation only",
@@ -5017,8 +4769,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:57+08:00",
-      "history_observations": 16,
+      "observed_at": "2026-12-13T17:55:18+08:00",
+      "history_observations": 17,
       "historical_median": 193.4,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5141,8 +4893,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:52+08:00",
-      "history_observations": 49,
+      "observed_at": "2026-12-13T17:55:12+08:00",
+      "history_observations": 50,
       "historical_median": 242.29,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5265,8 +5017,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:55+08:00",
-      "history_observations": 9,
+      "observed_at": "2026-12-13T17:55:16+08:00",
+      "history_observations": 10,
       "historical_median": 256.38,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5389,8 +5141,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:57+08:00",
-      "history_observations": 49,
+      "observed_at": "2026-12-13T17:55:18+08:00",
+      "history_observations": 50,
       "historical_median": 269.42,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5513,8 +5265,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:54+08:00",
-      "history_observations": 22,
+      "observed_at": "2026-12-13T17:55:15+08:00",
+      "history_observations": 23,
       "historical_median": 269.47,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5637,8 +5389,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:55+08:00",
-      "history_observations": 15,
+      "observed_at": "2026-12-13T17:55:16+08:00",
+      "history_observations": 16,
       "historical_median": 269.47,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5761,8 +5513,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:56+08:00",
-      "history_observations": 1,
+      "observed_at": "2026-12-13T17:55:17+08:00",
+      "history_observations": 2,
       "historical_median": 303.35,
       "peer_median": null,
       "reference_source": "current observation only",
@@ -5885,8 +5637,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:54+08:00",
-      "history_observations": 28,
+      "observed_at": "2026-12-13T17:55:14+08:00",
+      "history_observations": 29,
       "historical_median": 313.71,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6009,8 +5761,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:56+08:00",
-      "history_observations": 1,
+      "observed_at": "2026-12-13T17:55:17+08:00",
+      "history_observations": 2,
       "historical_median": 329.8,
       "peer_median": null,
       "reference_source": "current observation only",
@@ -6133,8 +5885,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:54+08:00",
-      "history_observations": 28,
+      "observed_at": "2026-12-13T17:55:14+08:00",
+      "history_observations": 29,
       "historical_median": 383.39,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6257,8 +6009,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:54+08:00",
-      "history_observations": 22,
+      "observed_at": "2026-12-13T17:55:15+08:00",
+      "history_observations": 23,
       "historical_median": 391.2,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6350,6 +6102,254 @@
       "deal_score": 47.0
     },
     {
+      "id": "hotelbeds-74318-2027-01-16",
+      "category": "hotel",
+      "sub_category": "staycation",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 74318,
+      "name": "Pan Pacific Singapore",
+      "destination": "Singapore",
+      "destination_code": "SIN",
+      "check_in": "2027-01-16",
+      "check_out": "2027-01-17",
+      "nights": 1,
+      "stars": 5,
+      "current_price": 291.36,
+      "total_price": 291.36,
+      "currency": "SGD",
+      "room_name": "Deluxe Room",
+      "board_name": "ROOM ONLY",
+      "breakfast": false,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-13T17:55:09+08:00",
+      "history_observations": 22,
+      "historical_median": 293.36,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 278.83,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 46.8,
+        "scale_max": 100,
+        "band": "Low priority",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 0.8,
+            "max_points": 40,
+            "detail": "0.7% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 0.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 46.8,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 46.8
+    },
+    {
+      "id": "hotelbeds-74318-2026-12-19",
+      "category": "hotel",
+      "sub_category": "staycation",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 74318,
+      "name": "Pan Pacific Singapore",
+      "destination": "Singapore",
+      "destination_code": "SIN",
+      "check_in": "2026-12-19",
+      "check_out": "2026-12-20",
+      "nights": 1,
+      "stars": 5,
+      "current_price": 464.94,
+      "total_price": 464.94,
+      "currency": "SGD",
+      "room_name": "Deluxe Room",
+      "board_name": "ROOM ONLY",
+      "breakfast": false,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-13T17:55:06+08:00",
+      "history_observations": 49,
+      "historical_median": 468.12,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 400.13,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 46.8,
+        "scale_max": 100,
+        "band": "Low priority",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 0.8,
+            "max_points": 40,
+            "detail": "0.7% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 0.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 46.8,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 46.8
+    },
+    {
       "id": "hotelbeds-74318-2026-12-26",
       "category": "hotel",
       "sub_category": "staycation",
@@ -6381,8 +6381,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:48+08:00",
-      "history_observations": 41,
+      "observed_at": "2026-12-13T17:55:07+08:00",
+      "history_observations": 42,
       "historical_median": 419.38,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6505,8 +6505,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:51+08:00",
-      "history_observations": 7,
+      "observed_at": "2026-12-13T17:55:10+08:00",
+      "history_observations": 8,
       "historical_median": 279.46,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6629,8 +6629,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:50+08:00",
-      "history_observations": 14,
+      "observed_at": "2026-12-13T17:55:10+08:00",
+      "history_observations": 15,
       "historical_median": 290.75,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6753,8 +6753,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:49+08:00",
-      "history_observations": 27,
+      "observed_at": "2026-12-13T17:55:08+08:00",
+      "history_observations": 28,
       "historical_median": 303.76,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6877,8 +6877,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:49+08:00",
-      "history_observations": 27,
+      "observed_at": "2026-12-13T17:55:08+08:00",
+      "history_observations": 28,
       "historical_median": 310.51,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -7001,8 +7001,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:50+08:00",
-      "history_observations": 21,
+      "observed_at": "2026-12-13T17:55:09+08:00",
+      "history_observations": 22,
       "historical_median": 310.51,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -7125,8 +7125,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:48+08:00",
-      "history_observations": 41,
+      "observed_at": "2026-12-13T17:55:07+08:00",
+      "history_observations": 42,
       "historical_median": 321.6,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -7249,8 +7249,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:50+08:00",
-      "history_observations": 14,
+      "observed_at": "2026-12-13T17:55:10+08:00",
+      "history_observations": 15,
       "historical_median": 321.6,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -7373,8 +7373,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:51+08:00",
-      "history_observations": 7,
+      "observed_at": "2026-12-13T17:55:10+08:00",
+      "history_observations": 8,
       "historical_median": 340.08,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -7497,8 +7497,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:49+08:00",
-      "history_observations": 34,
+      "observed_at": "2026-12-13T17:55:08+08:00",
+      "history_observations": 35,
       "historical_median": 369.65,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -7621,8 +7621,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:47+08:00",
-      "history_observations": 48,
+      "observed_at": "2026-12-13T17:55:06+08:00",
+      "history_observations": 49,
       "historical_median": 381.05,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -7745,8 +7745,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:51+08:00",
-      "history_observations": 0,
+      "observed_at": "2026-12-13T17:55:11+08:00",
+      "history_observations": 1,
       "historical_median": 434.7,
       "peer_median": 387.39,
       "reference_source": "same-date peer comparison",
@@ -7838,130 +7838,6 @@
       "deal_score": 46.0
     },
     {
-      "id": "hotelbeds-552121-2026-12-18",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 552121,
-      "name": "137 Pillars Residences Bangkok",
-      "destination": "Bangkok",
-      "destination_code": "BKK",
-      "check_in": "2026-12-18",
-      "check_out": "2026-12-21",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 202.85,
-      "total_price": 608.55,
-      "currency": "SGD",
-      "room_name": "THE PILLARS EXECUTIVE STUDIO RESIDENCES",
-      "board_name": "ROOM ONLY",
-      "breakfast": false,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": false,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:57+08:00",
-      "history_observations": 49,
-      "historical_median": 208.31,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 313.75,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 45.0,
-        "scale_max": 100,
-        "band": "Low priority",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 3.0,
-            "max_points": 40,
-            "detail": "2.6% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 0.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 1.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 45.0,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 45.0
-    },
-    {
       "id": "hotelbeds-74304-2027-01-16",
       "category": "hotel",
       "sub_category": "staycation",
@@ -7993,24 +7869,24 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:50+08:00",
-      "history_observations": 21,
-      "historical_median": 271.07,
+      "observed_at": "2026-12-13T17:55:09+08:00",
+      "history_observations": 22,
+      "historical_median": 268.69,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 278.83,
       "score_breakdown": {
         "model": "hotel_v2",
-        "total": 44.0,
+        "total": 43.0,
         "scale_max": 100,
         "band": "Low priority",
         "components": [
           {
             "key": "price",
             "label": "Price saving",
-            "points": 2.0,
+            "points": 1.0,
             "max_points": 40,
-            "detail": "1.8% below the available reference price"
+            "detail": "0.9% below the available reference price"
           },
           {
             "key": "quality",
@@ -8068,7 +7944,7 @@
           "Hotel attributes include configured suitability assumptions, not verified room amenities.",
           "A high score does not make an evaluation/net rate consumer-bookable."
         ],
-        "base_total": 44.0,
+        "base_total": 43.0,
         "bonus": 0.0,
         "cap": 100,
         "cap_adjustment": 0.0,
@@ -8083,7 +7959,7 @@
           }
         ]
       },
-      "deal_score": 44.0
+      "deal_score": 43.0
     },
     {
       "id": "hotelbeds-74304-2027-01-23",
@@ -8117,24 +7993,24 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:50+08:00",
-      "history_observations": 14,
-      "historical_median": 271.07,
+      "observed_at": "2026-12-13T17:55:10+08:00",
+      "history_observations": 15,
+      "historical_median": 268.69,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 278.52,
       "score_breakdown": {
         "model": "hotel_v2",
-        "total": 44.0,
+        "total": 43.0,
         "scale_max": 100,
         "band": "Low priority",
         "components": [
           {
             "key": "price",
             "label": "Price saving",
-            "points": 2.0,
+            "points": 1.0,
             "max_points": 40,
-            "detail": "1.8% below the available reference price"
+            "detail": "0.9% below the available reference price"
           },
           {
             "key": "quality",
@@ -8192,7 +8068,7 @@
           "Hotel attributes include configured suitability assumptions, not verified room amenities.",
           "A high score does not make an evaluation/net rate consumer-bookable."
         ],
-        "base_total": 44.0,
+        "base_total": 43.0,
         "bonus": 0.0,
         "cap": 100,
         "cap_adjustment": 0.0,
@@ -8207,7 +8083,7 @@
           }
         ]
       },
-      "deal_score": 44.0
+      "deal_score": 43.0
     },
     {
       "id": "hotelbeds-74304-2027-01-02",
@@ -8241,24 +8117,24 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:49+08:00",
-      "history_observations": 34,
-      "historical_median": 348.52,
+      "observed_at": "2026-12-13T17:55:08+08:00",
+      "history_observations": 35,
+      "historical_median": 345.45,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 355.26,
       "score_breakdown": {
         "model": "hotel_v2",
-        "total": 44.0,
+        "total": 43.0,
         "scale_max": 100,
         "band": "Low priority",
         "components": [
           {
             "key": "price",
             "label": "Price saving",
-            "points": 2.0,
+            "points": 1.0,
             "max_points": 40,
-            "detail": "1.8% below the available reference price"
+            "detail": "0.9% below the available reference price"
           },
           {
             "key": "quality",
@@ -8316,7 +8192,7 @@
           "Hotel attributes include configured suitability assumptions, not verified room amenities.",
           "A high score does not make an evaluation/net rate consumer-bookable."
         ],
-        "base_total": 44.0,
+        "base_total": 43.0,
         "bonus": 0.0,
         "cap": 100,
         "cap_adjustment": 0.0,
@@ -8331,7 +8207,7 @@
           }
         ]
       },
-      "deal_score": 44.0
+      "deal_score": 43.0
     },
     {
       "id": "hotelbeds-74304-2026-12-26",
@@ -8365,24 +8241,24 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:48+08:00",
-      "history_observations": 41,
-      "historical_median": 379.26,
+      "observed_at": "2026-12-13T17:55:07+08:00",
+      "history_observations": 42,
+      "historical_median": 375.92,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 347.1,
       "score_breakdown": {
         "model": "hotel_v2",
-        "total": 44.0,
+        "total": 43.0,
         "scale_max": 100,
         "band": "Low priority",
         "components": [
           {
             "key": "price",
             "label": "Price saving",
-            "points": 2.0,
+            "points": 1.0,
             "max_points": 40,
-            "detail": "1.8% below the available reference price"
+            "detail": "0.9% below the available reference price"
           },
           {
             "key": "quality",
@@ -8440,7 +8316,7 @@
           "Hotel attributes include configured suitability assumptions, not verified room amenities.",
           "A high score does not make an evaluation/net rate consumer-bookable."
         ],
-        "base_total": 44.0,
+        "base_total": 43.0,
         "bonus": 0.0,
         "cap": 100,
         "cap_adjustment": 0.0,
@@ -8455,7 +8331,7 @@
           }
         ]
       },
-      "deal_score": 44.0
+      "deal_score": 43.0
     },
     {
       "id": "hotelbeds-74304-2026-12-19",
@@ -8489,24 +8365,24 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:47+08:00",
-      "history_observations": 43,
-      "historical_median": 412.53,
+      "observed_at": "2026-12-13T17:55:06+08:00",
+      "history_observations": 44,
+      "historical_median": 408.9,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 400.13,
       "score_breakdown": {
         "model": "hotel_v2",
-        "total": 44.0,
+        "total": 43.0,
         "scale_max": 100,
         "band": "Low priority",
         "components": [
           {
             "key": "price",
             "label": "Price saving",
-            "points": 2.0,
+            "points": 1.0,
             "max_points": 40,
-            "detail": "1.8% below the available reference price"
+            "detail": "0.9% below the available reference price"
           },
           {
             "key": "quality",
@@ -8564,7 +8440,7 @@
           "Hotel attributes include configured suitability assumptions, not verified room amenities.",
           "A high score does not make an evaluation/net rate consumer-bookable."
         ],
-        "base_total": 44.0,
+        "base_total": 43.0,
         "bonus": 0.0,
         "cap": 100,
         "cap_adjustment": 0.0,
@@ -8579,7 +8455,7 @@
           }
         ]
       },
-      "deal_score": 44.0
+      "deal_score": 43.0
     },
     {
       "id": "hotelbeds-745684-2027-01-16",
@@ -8613,8 +8489,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:50+08:00",
-      "history_observations": 21,
+      "observed_at": "2026-12-13T17:55:09+08:00",
+      "history_observations": 22,
       "historical_median": 148.39,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -8737,8 +8613,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:51+08:00",
-      "history_observations": 7,
+      "observed_at": "2026-12-13T17:55:10+08:00",
+      "history_observations": 8,
       "historical_median": 148.39,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -8861,8 +8737,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:49+08:00",
-      "history_observations": 27,
+      "observed_at": "2026-12-13T17:55:08+08:00",
+      "history_observations": 28,
       "historical_median": 158.42,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -8985,12 +8861,136 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:50+08:00",
-      "history_observations": 14,
+      "observed_at": "2026-12-13T17:55:10+08:00",
+      "history_observations": 15,
       "historical_median": 177.78,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 278.52,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 42.0,
+        "scale_max": 100,
+        "band": "Low priority",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 0.0,
+            "max_points": 40,
+            "detail": "0.0% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 0.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 1.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 42.0,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 42.0
+    },
+    {
+      "id": "hotelbeds-552121-2026-12-18",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 552121,
+      "name": "137 Pillars Residences Bangkok",
+      "destination": "Bangkok",
+      "destination_code": "BKK",
+      "check_in": "2026-12-18",
+      "check_out": "2026-12-21",
+      "nights": 3,
+      "stars": 5,
+      "current_price": 202.85,
+      "total_price": 608.55,
+      "currency": "SGD",
+      "room_name": "THE PILLARS EXECUTIVE STUDIO RESIDENCES",
+      "board_name": "ROOM ONLY",
+      "breakfast": false,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": false,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-13T17:55:18+08:00",
+      "history_observations": 50,
+      "historical_median": 202.85,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 313.75,
       "score_breakdown": {
         "model": "hotel_v2",
         "total": 42.0,
@@ -9109,8 +9109,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:49+08:00",
-      "history_observations": 34,
+      "observed_at": "2026-12-13T17:55:08+08:00",
+      "history_observations": 35,
       "historical_median": 203.59,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -9233,8 +9233,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:13:00+08:00",
-      "history_observations": 9,
+      "observed_at": "2026-12-13T17:55:22+08:00",
+      "history_observations": 10,
       "historical_median": 213.8,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -9357,8 +9357,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:59+08:00",
-      "history_observations": 15,
+      "observed_at": "2026-12-13T17:55:21+08:00",
+      "history_observations": 16,
       "historical_median": 214.13,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -9481,8 +9481,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:59+08:00",
-      "history_observations": 22,
+      "observed_at": "2026-12-13T17:55:21+08:00",
+      "history_observations": 23,
       "historical_median": 224.0,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -9605,9 +9605,9 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:58+08:00",
-      "history_observations": 28,
-      "historical_median": 229.45,
+      "observed_at": "2026-12-13T17:55:20+08:00",
+      "history_observations": 29,
+      "historical_median": 235.62,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": null,
@@ -9729,8 +9729,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:48+08:00",
-      "history_observations": 41,
+      "observed_at": "2026-12-13T17:55:07+08:00",
+      "history_observations": 42,
       "historical_median": 319.72,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -9853,8 +9853,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:51+08:00",
-      "history_observations": 7,
+      "observed_at": "2026-12-13T17:55:10+08:00",
+      "history_observations": 8,
       "historical_median": 322.37,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -9977,9 +9977,9 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:47+08:00",
-      "history_observations": 48,
-      "historical_median": 390.7,
+      "observed_at": "2026-12-13T17:55:06+08:00",
+      "history_observations": 49,
+      "historical_median": 392.85,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 400.13,
@@ -10101,8 +10101,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:57+08:00",
-      "history_observations": 44,
+      "observed_at": "2026-12-13T17:55:18+08:00",
+      "history_observations": 45,
       "historical_median": 424.64,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -10225,8 +10225,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:51+08:00",
-      "history_observations": 0,
+      "observed_at": "2026-12-13T17:55:11+08:00",
+      "history_observations": 1,
       "historical_median": 458.02,
       "peer_median": 387.39,
       "reference_source": "same-date peer comparison",
@@ -10349,8 +10349,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:59+08:00",
-      "history_observations": 22,
+      "observed_at": "2026-12-13T17:55:21+08:00",
+      "history_observations": 23,
       "historical_median": 517.11,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -10473,8 +10473,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:13:00+08:00",
-      "history_observations": 9,
+      "observed_at": "2026-12-13T17:55:22+08:00",
+      "history_observations": 10,
       "historical_median": 517.11,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -10597,8 +10597,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:12:59+08:00",
-      "history_observations": 15,
+      "observed_at": "2026-12-13T17:55:21+08:00",
+      "history_observations": 16,
       "historical_median": 518.9,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -10721,8 +10721,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-12T20:13:01+08:00",
-      "history_observations": 1,
+      "observed_at": "2026-12-13T17:55:23+08:00",
+      "history_observations": 2,
       "historical_median": 527.85,
       "peer_median": 387.14,
       "reference_source": "same-date peer comparison",
