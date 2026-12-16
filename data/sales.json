@@ -1,7 +1,86 @@
 {
-  "updated_at": "2026-12-16T00:29:20+08:00",
+  "updated_at": "2026-12-16T18:08:05+08:00",
   "mode": "live",
   "items": [
+    {
+      "id": "sale-live-67601f96d700",
+      "category": "sale",
+      "subcategory": "sportswear_footwear",
+      "name": "Under Armour Outlet @ IMM",
+      "location": "IMM / Singapore",
+      "description": "Official promotion: Up to 70% discount all year round at Under Armour Outlet at IMM. Official IMM outlet offer; stock and exclusions apply. Verify current exclusions, eligible products, stock and final checkout price before purchase.",
+      "offer_text": "Up to 70% discount all year round at Under Armour Outlet at IMM",
+      "discount_percent": 70,
+      "quality_score": 9.1,
+      "relevance_score": 9.8,
+      "source": "CapitaLand IMM",
+      "source_detail": "Under Armour Outlet IMM",
+      "source_type": "official_promotion_page",
+      "reference_source": "https://www.capitaland.com/sg/malls/imm/en/stores/under-armour-outlet.html",
+      "source_confidence": "verified",
+      "deal_type": "mall_outlet",
+      "access_requirement": "Official IMM outlet offer; stock and exclusions apply",
+      "url": "https://www.capitaland.com/sg/malls/imm/en/stores/under-armour-outlet.html",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "valid_from": null,
+      "valid_until": null,
+      "discount_qualifier": "up_to",
+      "offer_kind": "ongoing_promotion",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 97.8,
+        "scale_max": 100,
+        "band": "Exceptional",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 70% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 13.6,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 9.1/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 14.7,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 9.8/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 10,
+            "max_points": 10,
+            "detail": "Verified official/direct source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 4.5,
+            "max_points": 5,
+            "detail": "Mall / outlet"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 97.8,
+      "observed_at": "2026-12-16T18:08:05+08:00",
+      "exclude_from_best": false,
+      "best_rank": 1
+    },
     {
       "id": "sale-live-4820aa0f68b3",
       "category": "sale",
@@ -77,9 +156,9 @@
         ]
       },
       "deal_score": 97.8,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": false,
-      "best_rank": 1
+      "best_rank": 2
     },
     {
       "id": "sale-live-4d7b1696e4bb",
@@ -156,9 +235,9 @@
         ]
       },
       "deal_score": 94.4,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": false,
-      "best_rank": 4
+      "best_rank": 5
     },
     {
       "id": "sale-live-e7a6195071a0",
@@ -235,9 +314,88 @@
         ]
       },
       "deal_score": 89.7,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": false,
-      "best_rank": 7
+      "best_rank": 8
+    },
+    {
+      "id": "sale-live-628b2e0b00c7",
+      "category": "sale",
+      "subcategory": "electronics",
+      "name": "Challenger Singapore: Christmas Tech Sale – Enjoy Up to 71% Off Laptops, Monitors, Smartphones, Smart Home Devices and More with Extra $90 Vouchers, Weekend Flash Deals and Free Delivery",
+      "location": "Singapore",
+      "description": "Discovery listing advertising up to 71% savings. Listed as valid through 2026-12-27. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "Challenger Singapore: Christmas Tech Sale – Enjoy Up to 71% Off Laptops, Monitors, Smartphones, Smart Home Devices and More with Extra $90 Vouchers, Weekend Flash Deals and Free Delivery",
+      "discount_percent": 71,
+      "quality_score": 8.2,
+      "relevance_score": 9.1,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Computers & Electronics",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/14-27-december-2026-challenger-singapore-christmas-tech-sale-enjoy-up-to-71-off-laptops-monitors-smartphones-smart-home-devices-and-more-with-extra-90-vouchers-weekend-flash-d/",
+      "valid_from": "2026-12-14",
+      "valid_until": "2026-12-27",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 87.9,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 71% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 12.3,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.2/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 13.6,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 9.1/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Discovery source; verify with merchant"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 2.0,
+            "max_points": 5,
+            "detail": "Discovery listing"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 87.9,
+      "observed_at": "2026-12-16T18:08:05+08:00",
+      "exclude_from_best": false,
+      "best_rank": 9
     },
     {
       "id": "sale-live-9ce14d56ca06",
@@ -314,9 +472,8 @@
         ]
       },
       "deal_score": 87.9,
-      "observed_at": "2026-12-16T00:29:20+08:00",
-      "exclude_from_best": false,
-      "best_rank": 8
+      "observed_at": "2026-12-16T18:08:05+08:00",
+      "exclude_from_best": true
     },
     {
       "id": "sale-live-203a28e41512",
@@ -393,9 +550,8 @@
         ]
       },
       "deal_score": 87.9,
-      "observed_at": "2026-12-16T00:29:20+08:00",
-      "exclude_from_best": false,
-      "best_rank": 9
+      "observed_at": "2026-12-16T18:08:05+08:00",
+      "exclude_from_best": true
     },
     {
       "id": "sale-live-ecfb18d29ed5",
@@ -472,7 +628,7 @@
         ]
       },
       "deal_score": 87.9,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -550,7 +706,7 @@
         ]
       },
       "deal_score": 87.9,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -628,7 +784,7 @@
         ]
       },
       "deal_score": 87.6,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -706,7 +862,7 @@
         ]
       },
       "deal_score": 87.6,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -784,7 +940,7 @@
         ]
       },
       "deal_score": 87.5,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -862,7 +1018,7 @@
         ]
       },
       "deal_score": 86.6,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -940,7 +1096,7 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -1018,85 +1174,7 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2026-12-16T00:29:20+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "sale-live-e9e71287635d",
-      "category": "sale",
-      "subcategory": "travel_luggage",
-      "name": "Pororo Park Singapore: Christmas Savers Pass Promotion – Enjoy 1-for-1 Six-Visit Pass at $199 and 20% OFF Selected Savers Passes",
-      "location": "Singapore",
-      "description": "Discovery listing advertising up to 50% savings. Listed as valid through 2026-12-18. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "Pororo Park Singapore: Christmas Savers Pass Promotion – Enjoy 1-for-1 Six-Visit Pass at $199 and 20% OFF Selected Savers Passes",
-      "discount_percent": 50,
-      "quality_score": 7.2,
-      "relevance_score": 8.4,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Sports, Leisure & Travel",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/11-18-december-2026-pororo-park-singapore-christmas-savers-pass-promotion-enjoy-1-for-1-six-visit-pass-at-199-and-20-off-selected-savers-passes/",
-      "valid_from": "2026-12-11",
-      "valid_until": "2026-12-18",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 85.4,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 10.8,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 7.2/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.6,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.4/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 85.4,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -1174,7 +1252,7 @@
         ]
       },
       "deal_score": 62.5,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -1250,7 +1328,7 @@
         ]
       },
       "deal_score": 58.1,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -1328,7 +1406,7 @@
         ]
       },
       "deal_score": 58.1,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -1404,7 +1482,7 @@
         ]
       },
       "deal_score": 54.2,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -1480,7 +1558,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -1556,7 +1634,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     },
     {
@@ -1634,7 +1712,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-16T00:29:20+08:00",
+      "observed_at": "2026-12-16T18:08:05+08:00",
       "exclude_from_best": true
     }
   ]
