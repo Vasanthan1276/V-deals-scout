@@ -49,6 +49,8 @@ jobs:
           SALES_SCAN_MIN_DISCOUNT: "15"
           SALES_SCAN_MAX_ITEMS: "30"
         run: python scripts/main.py
+      - name: Record first sightings and comparable rate changes
+        run: python scripts/discovery.py
 
       - name: Commit refresh health after a failed scan
         if: failure()

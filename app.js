@@ -6,6 +6,13 @@ let payloadStats = {};
 let currentPayload = {};
 let sourceHealth = {};
 let hotelLoadError = false;
+let onlinePayload = null;
+let trackingMissing = false;
+const watch = window.PriceWatch;
+const onlineGroups = {
+  drones: "Drones", smart_home: "Smart home", computing: "Computing & storage",
+  networking: "Networking", photography: "Photography", wearables: "Wearables",
+};
 let pageLoaded = false;
 let stored;
 try {
@@ -18,6 +25,7 @@ let duplicateGroups = new Map();
 
 const categoryLabels = {
   hotel: "Hotel",
+  online: "Online Tech",
   food: "Food",
   sale: "Sale",
   idea: "Idea for us",
@@ -96,6 +104,7 @@ const salesDealTypeOrder = [
 ];
 
 function groupForItem(item) {
+  if (item.category === "online") return item.subcategory;
   if (item.category === "food") {
     return item.food_category || "other_dining";
   }
@@ -109,6 +118,7 @@ function groupForItem(item) {
 
 function groupLabel(item) {
   const group = groupForItem(item);
+  if (item.category === "online") return onlineGroups[group] || "Tech";
 
   if (item.category === "food") {
     return foodGroupLabels[group] || titleCaseToken(group);
@@ -122,6 +132,7 @@ function groupLabel(item) {
 }
 
 function dealTypeForItem(item) {
+  if (item.category === "online") return item.source;
   return (
     item.deal_type ||
     (item.category === "food" &&
@@ -635,7 +646,7 @@ function renderSubfilters() {
     return;
   }
 
-  if (!["food", "sale"].includes(activeFilter)) {
+  if (!["food", "sale", "online"].includes(activeFilter)) {
     panel.hidden = true;
     buttons.innerHTML = "";
     dealButtons.innerHTML = "";
@@ -643,7 +654,7 @@ function renderSubfilters() {
   }
 
   const categoryItems = allDeals.filter(
-    (item) => item.category === activeFilter,
+    (item) => item.category === activeFilter && !item.duplicate_of,
   );
 
   const counts = new Map();
@@ -657,30 +668,31 @@ function renderSubfilters() {
     dealCounts.set(dtype, (dealCounts.get(dtype) || 0) + 1);
   }
 
-  const labels = activeFilter === "food" ? foodGroupLabels : salesGroupLabels;
-  const order = activeFilter === "food" ? foodGroupOrder : salesGroupOrder;
+  const online = activeFilter === "online";
+  const labels = online ? onlineGroups : activeFilter === "food" ? foodGroupLabels : salesGroupLabels;
+  const order = online ? Object.keys(onlineGroups) : activeFilter === "food" ? foodGroupOrder : salesGroupOrder;
   const typeLabels =
     activeFilter === "food" ? foodDealTypeLabels : salesDealTypeLabels;
-  const typeOrder =
+  const typeOrder = online ? [...dealCounts.keys()] :
     activeFilter === "food" ? foodDealTypeOrder : salesDealTypeOrder;
 
-  title.textContent =
+  title.textContent = online ? "Browse Online Tech" :
     activeFilter === "food"
       ? "Browse Food by cuisine / dining category"
       : "Browse Sales by category";
 
-  note.textContent =
+  note.textContent = online ? "Estimated totals include standard shipping when known. Confirm vouchers and stock at checkout." :
     activeFilter === "food"
       ? "Indian is prioritised. Some cuisine tags are inferred from the venue or promotion text."
       : "Categories are based on the promotion listing and product type.";
 
-  dealTitle.textContent =
+  dealTitle.textContent = online ? "Shop by retailer" :
     activeFilter === "food" ? "Filter by deal source" : "Filter by sale source";
 
   const options = [
     {
       key: "all",
-      label: activeFilter === "food" ? "All Food" : "All Sales",
+      label: online ? "All tech" : activeFilter === "food" ? "All Food" : "All Sales",
       count: categoryItems.length,
     },
     ...order
@@ -698,7 +710,7 @@ function renderSubfilters() {
       .filter((key) => dealCounts.get(key))
       .map((key) => ({
         key,
-        label: typeLabels[key] || titleCaseToken(key),
+        label: online ? key : typeLabels[key] || titleCaseToken(key),
         count: dealCounts.get(key),
       })),
   ];
@@ -817,6 +829,8 @@ function filterValues() {
     kind: value("offer-kind"),
     expiry: value("expiry"),
     sort: value("sort"),
+    newOnly: document.getElementById("new-only").checked,
+    dropsOnly: document.getElementById("drops-only").checked,
   };
 }
 function updateStorageNote(failed = false) {
@@ -873,6 +887,7 @@ function offerDetails(item) {
       "Recorded stay",
       `${formatDate(item.check_in)} → ${item.check_out ? formatDate(item.check_out) : "check-out unknown"}`,
     ]);
+  if (item.first_seen) rows.push(["First seen by Scout",formatDateTime(item.first_seen)]);
   if (item.valid_from) rows.push(["Offer starts", formatDate(item.valid_from)]);
   if (item.room_name)
     rows.push([
@@ -909,15 +924,28 @@ function offerDetails(item) {
         ? "Official/direct source observed; eligibility and availability still require verification"
         : titleCaseToken(item.source_confidence),
     ]);
+  const duplicates = allDeals.filter(i => i.duplicate_of === item.id && safeExternalUrl(i.url));
+  const reports = duplicates.map(i =>
+    `<p>Also reported by <a href="${e(safeExternalUrl(i.url))}" target="_blank" rel="noopener noreferrer">${e(i.source || "another source")}</a> · similar campaign grouped here.</p>`
+  ).join("");
   const dup = duplicateGroups.get(Scout.key(item));
   const peers = dup
     ? `<p>Likely duplicate group ${dup.group}; compare the sources. Listings remain separate.</p><ul>${dup.peers.map((p) => `<li>${safeExternalUrl(p.url) ? `<a href="${e(safeExternalUrl(p.url))}" target="_blank" rel="noopener noreferrer">${e(p.name)}</a>` : e(p.name)}</li>`).join("")}</ul>`
     : "";
-  return `<details class="offer-details"><summary>Source, terms & price context</summary><dl>${rows.map(([k, v]) => `<dt>${e(k)}</dt><dd>${e(v)}</dd>`).join("")}</dl>${peers}</details>`;
+  return `<details class="offer-details"><summary>Source, terms & price context</summary><dl>${rows.map(([k, v]) => `<dt>${e(k)}</dt><dd>${e(v)}</dd>`).join("")}</dl>${reports}${peers}</details>`;
 }
 function renderHealth(payload, status) {
-  const categories = ["hotels", "food", "sales"];
-  const times = payload.source_updated_at || {};
+  const categories = ["hotels", "food", "sales", "online"];
+  const times = { ...payload.source_updated_at, online: onlinePayload?.updated_at || "unknown" };
+  const online = onlinePayload ? {
+    ...onlinePayload,
+    message: "Each price belongs to a particular seller and variant. If a refresh fails, the last observation stays dated and alerts pause.",
+    sources: onlinePayload.items.map(i => ({
+      name: i.name, status: i.check_failed ? "Check manually" : i.manual ? "Initial observation" : i.availability,
+      last_attempt: i.last_attempt || i.observed_at, last_success: i.observed_at, results:i.check_failed ? 0 : 1,
+    }))
+  } : {state:"failed", message:"Online Tech data unavailable."};
+  status = {sources: {...status?.sources, online}};
   document.querySelector("#source-health").innerHTML = categories
     .map((c) => {
       const entry = status.sources?.[c] || {};
@@ -940,38 +968,167 @@ function renderHealth(payload, status) {
   document.querySelector("#health-summary").textContent =
     `Source health & refresh times · Singapore (SGT, UTC+8)${issues.length ? " · " + issues.length + " categories need attention" : ""}`;
 }
+function sgd(n) {
+  return Number.isFinite(n) ? "S$" + n.toFixed(2) : "Unknown";
+}
+
+function changeBadges(item, date) {
+  const {fresh, drop, ending} = Scout.changes(item, date);
+  const tags = [];
+  if (fresh) {
+    const seen = Scout.today(new Date(item.first_seen));
+    const label = item.new_dates ? "New dates" : item.category === "online" ? "New to Scout" : "New";
+    tags.push('<span class="flag recent">' + label + ' · ' + escapeHtml(formatDate(seen).replace(/\s\d{4}$/, "")) + '</span>');
+  }
+  if (drop) tags.push('<span class="flag dropped">Price drop · from ' + sgd(item.previous_price) + '</span>');
+  if (ending) tags.push('<span class="flag ending">' + (item.valid_until === date ? 'Ends today' : 'Ends tomorrow') + '</span>');
+  if (!tags.length && item.offer_kind === "ongoing_promotion") tags.push('<span class="flag ongoing">Ongoing</span>');
+  if (item.category === "online" && watch?.isWatched(item)) {
+    tags.push('<span class="flag dropped">' + (watch.isHit(item) ? "Target reached" : "Watching") + '</span>');
+  }
+  if (item.review) tags.push('<span class="flag ending">Check offer · ' + escapeHtml(item.review) + '</span>');
+  return tags.length ? '<div class="change-tags">' + tags.join('') + '</div>' : '';
+}
+
+function productBody(item) {
+  const e = escapeHtml;
+  const status = item.paused_at ? "Monitoring paused · check the retailer" : item.saved_snapshot ? "Saved snapshot · no longer tracked"
+    : item.check_failed ? "Check manually · refresh failed"
+    : item.availability !== "listed" ? "Check availability"
+    : Scout.health({},item.observed_at).stale ? "Check manually · price may be stale" : "";
+  const cost = Number.isFinite(item.delivered);
+  const fee = item.shipping === 0 ? "Free standard shipping" :
+    item.shipping == null ? "Shipping unknown" : sgd(item.shipping) + " delivery";
+  const discount = item.current_price > 0 && item.reference > item.current_price;
+  const sales = discount ? 'Seller reference <s>' + sgd(item.reference) + '</s> · ' +
+    sgd(item.reference-item.current_price) + ' off item price' : "Tracking price · no advertised saving";
+  const seller = item.seller === item.source ? item.source : [item.source,item.seller].filter(Boolean).join(" · ");
+  const label = (status ? "Last observed" : "Estimated") + (cost ? " delivered" : " item price");
+  return `<div class="kind">${e(groupLabel(item))} · ${e(seller)}</div>
+    <h2>${e(item.name)}</h2><div class="location">${e(item.variant)}</div>
+    ${status ? '<p class="warning">'+e(status)+'</p>' : ''}
+    <div class="product-cost">
+      <strong>${sgd(cost ? item.delivered : item.current_price)}</strong>
+      <span>${label}</span>
+      <p>${sgd(item.current_price)} · ${fee}</p>
+    </div>
+    <div class="price-reference">${sales}</div>
+    <p class="hint">${e(item.note)}</p>
+    <p class="card-freshness">${item.manual ? "Initial observation" : "Last observed"} · ${e(formatDateTime(item.observed_at) || "Unknown")}</p>
+    ${watch?.controls(item) || ""}`;
+}
+
+
 function render() {
   if (!pageLoaded) return;
   renderSubfilters();
   const mode = document.getElementById("list-mode").value;
+  const tech = allDeals.filter(i => i.category === "online");
+  const archived = (Array.isArray(onlinePayload?.archive) ? onlinePayload.archive : [])
+    .filter(i => i?.category === "online" && watch?.isWatched(i))
+    .map(i => ({...i, saved_snapshot:true, check_failed:true}));
+  const watching = tech.filter(i => watch?.isWatched(i)).concat(archived);
+  document.getElementById("discount-toggle").hidden = activeFilter !== "online";
+  document.getElementById("discount-toggle").querySelector("span").textContent =
+    tech.filter(i => i.reference > i.current_price && i.current_price > 0 && !i.check_failed).length;
+  document.getElementById("open-watch").textContent = "Tech watchlist · " + watching.length;
+  document.getElementById("watch-alert").innerHTML = watch?.summary(tech) || "";
+  const filter = filterValues();
+  const date = Scout.today();
+  const counts = new Map();
+  for (const i of allDeals) {
+    if (i.duplicate_of || i.review || i.is_demo || savedItems[Scout.key(i)]?.state === "dismissed" ||
+        !Scout.changes(i,date).fresh) continue;
+    counts.set(i.category,(counts.get(i.category)||0)+1);
+    if (!i.exclude_from_best) counts.set("all",(counts.get("all")||0)+1);
+  }
+  document.querySelectorAll(".tab").forEach(tab => {
+    tab.querySelector(".tab-count")?.remove();
+    const n = counts.get(tab.dataset.filter);
+    if (!n) return;
+    const badge = document.createElement("span");
+    badge.textContent = String(n);
+    badge.className = "tab-count";
+    badge.title = n + " new this week";
+    badge.setAttribute("aria-label",badge.title);
+    tab.appendChild(badge);
+  });
   let pool = allDeals;
-  if (mode !== "browse") {
+  if (mode === "watch") pool = watching;
+  else if (mode !== "browse") {
     const liveByKey = new Map(allDeals.map((i) => [Scout.key(i), i]));
     pool = Object.entries(savedItems)
       .filter(([, v]) => v.state === mode)
       .map(([k, v]) => liveByKey.get(k) || { ...v.item, saved_snapshot: true });
-  } else
+  } else {
     pool = pool.filter((i) => savedItems[Scout.key(i)]?.state !== "dismissed");
+  }
   let data = pool.filter((i) =>
     activeFilter === "all"
-      ? mode !== "browse" || (!i.exclude_from_best && !i.is_demo)
+      ? mode !== "browse" || (!i.exclude_from_best && !i.is_demo && !i.review)
       : i.category === activeFilter,
   );
-  if (["food", "sale"].includes(activeFilter)) {
+  if (["food", "sale", "online"].includes(activeFilter)) {
     if (activeSubfilter !== "all")
       data = data.filter((i) => groupForItem(i) === activeSubfilter);
     if (activeDealTypeFilter !== "all")
       data = data.filter((i) => dealTypeForItem(i) === activeDealTypeFilter);
   }
-  data = Scout.filter(data, filterValues());
+  if (activeFilter === "online" && document.getElementById("discounts-only").checked) {
+    data = data.filter(i => i.reference > i.current_price && i.current_price > 0 && !i.check_failed);
+  }
+  data = Scout.filter(data, {...filter, newOnly: false}, date);
+  // Collapse matching reports only when both survived this view's filters.
+  if (mode === "browse") {
+    const ids = new Set(data.map(i => i.id));
+    data = data.filter(i => !i.duplicate_of || !ids.has(i.duplicate_of));
+  }
+  const freshCount = data.filter(i=>Scout.changes(i,date).fresh).length;
+  document.getElementById("new-total").textContent = String(freshCount);
+  if (filter.newOnly) data = data.filter(i=>Scout.changes(i,date).fresh);
+  const notes = [];
+  if (trackingMissing && activeFilter !== "online") notes.push("Some first-seen dates are unavailable. Existing offers are still shown.");
+  if (!onlinePayload && activeFilter === "online") notes.push("Online prices could not load. Refresh to retry.");
+  if (activeFilter === "online" && !watch) notes.push("Watch controls unavailable. Refresh to retry.");
+  if (activeFilter === "online" && onlinePayload) {
+    const failed = tech.filter(i => i.check_failed).length;
+    notes.push("Latest product observation " + formatDateTime(onlinePayload.updated_at) +
+      (failed ? " · " + failed + " need manual checks" : "") +
+      " · New means first tracked by Scout. Seller discounts and observed price drops are shown separately.");
+  }
+  if (activeFilter === "sale" && mode === "browse" && allDeals.some(i=>i.duplicate_of))
+    notes.push("Matching reports are grouped. Additional links appear under Source, terms & price context.");
+  const note = document.getElementById("feed-note");
+  note.textContent = notes.join(" ");
+  note.hidden = !notes.length;
   const root = document.querySelector("#deals");
   root.innerHTML = "";
   document.querySelector("#empty").hidden = data.length > 0;
   updateEmptyMessage();
+  if (!data.length && (mode === "watch" || filter.newOnly || activeFilter === "online")) {
+    document.querySelector("#empty h2").textContent = activeFilter === "online" && !onlinePayload
+      ? "Online prices unavailable." : mode === "watch" && !watching.length
+      ? "Your tech watchlist is empty." : filter.newOnly ? "No new matches this week." : "No matching products.";
+    document.querySelector("#empty p").textContent = mode === "watch" && !watching.length
+      ? "Open Online Tech and select Watch on any product. You can add a target later."
+      : "Try another filter or reset your search.";
+  }
   const hotelCount = allDeals.filter((i) => i.category === "hotel").length;
   document.querySelector("#view-status").textContent =
-    `${data.length} shown · ${mode === "browse" ? (activeFilter === "all" ? "Best is a curated selection, not all results" : "Filtered recommendations") : mode + " items"}${activeFilter === "hotel" ? ` · ${hotelCount} hotel results loaded of ${payloadStats.availability_results ?? hotelCount} scanned` : ""}${hotelLoadError ? " · Full hotel file unavailable; showing the dashboard subset" : ""}`;
+    `${data.length} shown · ${mode === "browse" ? (activeFilter === "all" ? "Best is a curated selection, not all results" : "Filtered recommendations") : (mode === "watch" ? "Tech watchlist" : mode + " items")}${activeFilter === "hotel" ? ` · ${hotelCount} hotel results loaded of ${payloadStats.availability_results ?? hotelCount} scanned` : ""}${hotelLoadError ? " · Full hotel file unavailable; showing the dashboard subset" : ""}`;
+  let previousGroup = -1;
   for (const item of data) {
+    const group = Scout.changes(item,date).group;
+    if (filter.sort === "weekly" && previousGroup !== group) {
+      const heading = document.createElement("h2");
+      heading.className = "weekly-heading";
+      const title = [activeFilter === "online" ? "New to Scout this week" : "New this week", "Price drops this week",
+        activeFilter === "online" ? "Other products" : "Other recommendations"][group];
+      const count = data.filter(i => Scout.changes(i,date).group === group).length;
+      heading.textContent = title + " · " + count;
+      root.appendChild(heading);
+      previousGroup = group;
+    }
     const card = document.createElement("article");
     card.className = "card";
     const id = Scout.key(item),
@@ -980,7 +1137,8 @@ function render() {
       saved = savedItems[id]?.state;
     const action = safeExternalUrl(item.booking_url || item.url);
     const score = Scout.round(item.deal_score || 0);
-    card.innerHTML = `<div class="card-top"><div><div class="kind">${escapeHtml(cardCategoryLabel(item))}</div><h2>${escapeHtml(item.name)}</h2><div class="location">${escapeHtml(item.destination || item.location || "Location not recorded")}</div></div>
+    const online = item.category === "online";
+    card.innerHTML = changeBadges(item, date) + (online ? productBody(item) : `<div class="card-top"><div><div class="kind">${escapeHtml(cardCategoryLabel(item))}</div><h2>${escapeHtml(item.name)}</h2><div class="location">${escapeHtml(item.destination || item.location || "Location not recorded")}</div></div>
       <button type="button" class="score score-button" title="${escapeHtml(scoreHoverText(item))}" aria-label="Explain score ${score} out of 100 for ${escapeHtml(item.name)}"><strong>${score}</strong><span>/100 · ${escapeHtml(scoreCaption(item) === "/100" ? "score" : scoreCaption(item))}</span></button></div>
       <div class="offer-label">${escapeHtml(Scout.kindLabels[Scout.kind(item)] || "Offer lead")}</div>
       ${["expired", "past_stay", "upcoming"].includes(state) ? `<p class="validity warning">${state === "expired" ? "Expired offer" : state === "past_stay" ? "Past stay dates" : "Upcoming offer"} · verify current alternatives</p>` : ""}
@@ -992,11 +1150,11 @@ function render() {
       <div class="desc">${escapeHtml(description(item))}</div>
       ${dataNote(item)}
       <p class="card-freshness">${escapeHtml(item.source || item.provider || "Source unknown")} · ${item.observed_at ? "Observed " + escapeHtml(formatDateTime(item.observed_at)) : "Observation time unknown"}${Scout.health({}, item.observed_at).stale ? " · stale / age unknown" : ""}</p>
-      ${offerDetails(item)}
-      <div class="card-actions">${action ? `<a class="action" href="${escapeHtml(action)}" target="_blank" rel="noopener noreferrer">View source ↗</a>` : '<span class="hint">Consumer booking link not provided</span>'}<button type="button" class="save-button" aria-pressed="${saved === "saved"}">${saved === "saved" ? "Saved ✓" : "Save"}</button><button type="button" class="dismiss-button">${saved === "dismissed" ? "Restore" : "Dismiss"}</button></div>`;
+      ${offerDetails(item)}`) + `
+      <div class="card-actions">${action ? `<a class="action" href="${escapeHtml(action)}" target="_blank" rel="noopener noreferrer">${online ? "View product" : "View source"} ↗</a>` : '<span class="hint">Consumer booking link not provided</span>'}<button type="button" class="save-button" aria-pressed="${saved === "saved"}">${saved === "saved" ? "Saved ✓" : "Save"}</button><button type="button" class="dismiss-button">${saved === "dismissed" ? "Restore" : "Dismiss"}</button></div>`;
     card
       .querySelector(".score-button")
-      .addEventListener("click", () => openScoreDialog(item));
+      ?.addEventListener("click", () => openScoreDialog(item));
     card
       .querySelector(".save-button")
       .addEventListener("click", () =>
@@ -1014,11 +1172,14 @@ function render() {
     [
       allDeals.filter(
         (i) =>
-          !i.exclude_from_best &&
+          !i.exclude_from_best && !i.review && !i.duplicate_of && !i.is_demo &&
           !["expired", "past_stay"].includes(Scout.expiry(i)),
       ).length,
       "Best selection",
       "Balanced across categories · max 14",
+    ],
+    [
+      tech.length, "Online Tech", watching.length + " watched · " + tech.filter(i=>watch?.isHit(i)).length + " targets reached",
     ],
     [
       hotelScanned,
@@ -1031,7 +1192,7 @@ function render() {
       `${payloadStats.indian_food_deals || 0} Indian · cuisine & source filters`,
     ],
     [
-      allDeals.filter((i) => i.category === "sale").length,
+      allDeals.filter((i) => i.category === "sale" && !i.duplicate_of).length,
       "Retail recommendations",
       "Specific offers & ongoing promotions",
     ],
@@ -1080,6 +1241,32 @@ async function load() {
         .filter((i) => !present.has(Scout.key(i)))
         .map((i) => ({ ...i, exclude_from_best: true })),
     );
+    const [timeline, products] = await Promise.all(["discovery", "online-tech"].map(async name => {
+      try {
+        const r = await fetch(`data/${name}.json?v=${Date.now()}`);
+        if (r.ok) return await r.json();
+      } catch { /* Optional feeds cannot hide other categories. */ }
+      return null;
+    }));
+    trackingMissing = !timeline?.items || Array.isArray(timeline.items);
+    if (!trackingMissing) {
+      for (const item of allDeals) {
+        const record = timeline.items[item.category === "idea" ? item.hotel_id : item.id];
+        if (!record || (record.last_seen && item.observed_at &&
+            Date.parse(record.last_seen) !== Date.parse(item.observed_at))) {
+          trackingMissing = true;
+          continue;
+        }
+        for (const key of ["first_seen", "new_dates", "previous_price", "drop_at", "duplicate_of", "review"])
+          item[key] = record[key];
+      }
+    }
+    onlinePayload = Array.isArray(products?.items) && products.items.every(i =>
+      i?.category === "online" && typeof i.id === "string" && typeof i.name === "string" &&
+      i.currency === "SGD" && typeof i.url === "string") ? products : null;
+    for (const i of onlinePayload?.items || []) {
+      allDeals.push({...i, exclude_from_best:true, offer_kind:"online_listing"});
+    }
     duplicateGroups = Scout.duplicates(allDeals);
     try {
       const r = await fetch(`data/scan-status.json?v=${Date.now()}`);
@@ -1088,6 +1275,7 @@ async function load() {
       /* Explicit legacy/unknown health below. */
     }
     const select = document.querySelector("#destination");
+    const previousDestination = select.value;
     select.innerHTML =
       '<option value="">All locations</option>' +
       [
@@ -1098,8 +1286,12 @@ async function load() {
         .sort()
         .map((x) => `<option>${escapeHtml(x)}</option>`)
         .join("");
+    if ([...select.options].some(o => o.value === previousDestination)) select.value = previousDestination;
+    const hashTab = [...document.querySelectorAll(".tab")].find(t => t.dataset.filter === location.hash.slice(1));
+    if (hashTab && activeFilter !== hashTab.dataset.filter) hashTab.click();
     renderUpdated(payload);
     renderHealth(payload, sourceHealth);
+    loadedAt = Date.now();
     pageLoaded = true;
     updateStorageNote(stored.error);
     render();
@@ -1132,7 +1324,8 @@ for (const id of [
   "expiry",
 ])
   document.getElementById(id).addEventListener("input", render);
-document.getElementById("reset-filters").addEventListener("click", () => {
+function resetFilters() {
+  for (const key of ["new-only","drops-only","discounts-only"]) document.getElementById(key).checked = false;
   for (const id of [
     "search",
     "destination",
@@ -1143,10 +1336,29 @@ document.getElementById("reset-filters").addEventListener("click", () => {
   ])
     document.getElementById(id).value = "";
   document.getElementById("expiry").value = "active";
-  document.getElementById("sort").value = "score";
+  document.getElementById("sort").value = "weekly";
   activeSubfilter = "all";
   activeDealTypeFilter = "all";
-  render();
+}
+document.getElementById("reset-filters").addEventListener("click", () => { resetFilters(); render(); });
+document.getElementById("open-watch").insertAdjacentHTML("beforebegin",
+  '<label id="discount-toggle" hidden><input type="checkbox" id="discounts-only"> Advertised discounts <span></span></label>');
+for (const key of ["new-only","drops-only","discounts-only"])
+  document.getElementById(key).addEventListener("change", render);
+watch?.bind(document, render);
+let openingWatchlist = false;
+function showWatchlist() {
+  openingWatchlist = true;
+  resetFilters();
+  document.getElementById("list-mode").value = "watch";
+  document.querySelector('[data-filter="online"]').click();
+  openingWatchlist = false;
+}
+document.addEventListener("click", e => {
+  if (e.target.closest("[data-open-watch]")) showWatchlist();
+});
+document.getElementById("list-mode").addEventListener("input", e => {
+  if (e.target.value === "watch") showWatchlist();
 });
 
 document.querySelectorAll(".tab").forEach((button) => {
@@ -1161,6 +1373,12 @@ document.querySelectorAll(".tab").forEach((button) => {
       .forEach((t) => t.setAttribute("aria-pressed", String(t === button)));
 
     activeFilter = button.dataset.filter;
+    // Preserve a shareable tab link without storing personal filters or targets.
+    if (location.protocol === "https:" || location.protocol === "http:") {
+      try { history.replaceState(null, "", "#" + activeFilter); } catch {}
+    }
+    const list = document.getElementById("list-mode");
+    if (list.value === "watch" && !openingWatchlist) list.value = "browse";
 
     activeSubfilter = "all";
     activeDealTypeFilter = "all";
@@ -1169,4 +1387,18 @@ document.querySelectorAll(".tab").forEach((button) => {
   });
 });
 
+window.addEventListener("hashchange", () => {
+  const tab = [...document.querySelectorAll(".tab")].find(t => t.dataset.filter === location.hash.slice(1));
+  if (tab) tab.click();
+});
+// Recheck an open or resumed dashboard without interrupting a target edit.
+let loadedAt = 0;
+function refreshIfIdle() {
+  if (!pageLoaded || document.hidden || Date.now() - loadedAt < 30 * 60 * 1000) return;
+  if (document.querySelector("dialog[open], article details[open], input:focus, select:focus") ||
+      [...document.querySelectorAll("[data-pw-target]")].some(i => i.value !== i.defaultValue)) return;
+  load();
+}
+document.addEventListener("visibilitychange", refreshIfIdle);
+window.setInterval(refreshIfIdle, 5 * 60 * 1000);
 load();
