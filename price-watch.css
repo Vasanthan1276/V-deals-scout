@@ -1,0 +1,141 @@
+/* Shared Online Tech controls for both layouts. */
+.pw,
+.pw-banner {
+  color: #45596b;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.pw {
+  margin-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.pw summary {
+  color: var(--ink);
+}
+.pw form,
+.pw-history > label,
+.pw-axis,
+.pw-banner {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.pw-history > label {
+  padding: 4px 0 8px;
+}
+.pw-history select {
+  width: auto;
+  min-height: 38px;
+}
+.pw-chart {
+  margin-bottom: 12px;
+  padding: 10px;
+  background: #f2f7f8;
+  border-radius: 10px;
+}
+.pw-chart strong {
+  color: #125649;
+}
+.pw-chart svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 8px;
+  fill: #17665d;
+}
+.pw-chart line {
+  stroke: #17665d;
+  stroke-width: 2;
+}
+.pw-chart details {
+  margin-top: 6px;
+  border-top: 1px solid #d9e5e6;
+}
+.pw-chart summary {
+  font-size: inherit;
+  min-height: 32px;
+}
+.pw-chart ul {
+  padding: 0 6px 0 0;
+  margin: 0;
+  max-height: 10rem;
+  overflow-y: auto;
+}
+.pw-chart li {
+  display: flex;
+  justify-content: space-between;
+  line-height: 2;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pw form {
+  align-items: end;
+  justify-content: flex-start;
+}
+.pw form label {
+  flex: 1 0 6.3rem;
+  font-weight: 600;
+}
+.pw form input {
+  display: block;
+  margin-top: 3px;
+  font-size: 1rem;
+  font-weight: 400;
+}
+.pw button,
+.pw-banner button {
+  min-height: 42px;
+  border-radius: 8px;
+  padding: 8px 11px;
+  background: #16554e;
+  color: white;
+  border: 1px solid #16554e;
+  cursor: pointer;
+  font-weight: 650;
+}
+.pw [data-pw-remove],
+.pw-banner button {
+  background: white;
+  color: #16554e;
+  border-color: #91aaa5;
+}
+.pw button:hover,
+.pw-banner button:hover {
+  border-color: #143e42;
+  box-shadow: 0 1px 4px #143e4220;
+}
+.pw-note,
+.pw-error {
+  margin-top: 7px;
+  font-size: 0.75rem;
+}
+.pw-hit,
+.pw-banner {
+  background: #e6f6ee;
+  color: #105642;
+  border: 1px solid #b1dccc;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+.pw-hit {
+  font-weight: 700;
+}
+.pw-error {
+  color: #8a4712;
+}
+.pw-banner {
+  margin: 14px 0;
+  padding: 12px 16px;
+  font-size: 0.84rem;
+  border-radius: 14px;
+  gap: 10px;
+}
+.pw-banner strong {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 0.94rem;
+}
