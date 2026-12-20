@@ -8,6 +8,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from online_sources import fetch_listing
+from online_discovery import discover
 
 ROOT = Path(__file__).resolve().parent
 SGT = ZoneInfo("Asia/Singapore")
@@ -90,7 +91,7 @@ def update_price(item, obs, stamp, manual=False):
         item["history"] = points + [dict(date=day, price=price, shipping=shipping)]
 
 
-def refresh(root=ROOT, fetch=fetch_listing, now=None):
+def refresh(root=ROOT, fetch=fetch_listing, now=None, find=None):
     products = json.loads((root / "config/online-tech.json").read_text(encoding="utf-8"))
     path = root / "data/online-tech.json"
     before = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
@@ -99,10 +100,44 @@ def refresh(root=ROOT, fetch=fetch_listing, now=None):
     old = {i["id"]: i for i in before.get("items", [])}
     stamp = (now or datetime.now(SGT)).astimezone(SGT).isoformat(timespec="seconds")
     items = [observe(p, old.get(p["id"], {}), stamp, fetch) for p in products]
+    # Keep a small additional pool. Pinned products never rotate. Pause a
+    # discovered product only after a week without a confirmed discount.
+    pinned = {p["id"] for p in products}
+    clock = datetime.fromisoformat(stamp)
+    archive = {i["id"]: i for i in before.get("archive", [])
+               if i["id"] not in pinned and
+               clock - datetime.fromisoformat(i["paused_at"]) <= timedelta(days=90)}
+    for ident, previous in old.items():
+        if ident in pinned or not previous.get("discovered"):
+            continue
+        product = {k: previous[k] for k in ("name", "id", "brand", "subcategory", "seller",
+                                             "source", "sku", "variant", "url", "discovered")}
+        item = observe(product, previous, stamp, fetch)
+        if (item["check_failed"] or item["availability"] != "listed" or
+                not item["reference"] or item["reference"] <= item["current_price"]):
+            item["inactive_since"] = previous.get("inactive_since", stamp)
+            if clock - datetime.fromisoformat(item["inactive_since"]) >= timedelta(days=7):
+                archive[ident] = dict(item, paused_at=stamp, check_failed=True)
+                continue
+        items.append(item)
+    if find is not None and len(items) - len(pinned) < 18:
+        known = {i["url"] for i in items}
+        ids = {i["id"] for i in items}
+        for product, observation in find(known):
+            ident = product["id"]
+            if ident in ids or product["url"] in known:
+                continue
+            recovered = archive.pop(ident, {})
+            item = observe(product, recovered, stamp, lambda _: observation)
+            ids.add(ident)
+            known.add(product["url"])
+            items.append(item)
+            if len(items) - len(pinned) >= 18:
+                break
     failures = sum(i["check_failed"] for i in items)
     status = "failed_retained" if failures == len(items) else ("partial" if failures else "success")
     latest = max((i["observed_at"] for i in items if i["observed_at"]), default=None)
-    result = dict(items=items, updated_at=latest, state=status,
+    result = dict(items=items, archive=list(archive.values()), updated_at=latest, state=status,
                   last_attempt=stamp if fetch else before.get("last_attempt"),
                   last_success=stamp if fetch and not failures else before.get("last_success"))
     pending = path.with_suffix(".tmp")
@@ -117,4 +152,4 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--seed", action="store_true", help="Use dated observations without fetching")
     args = parser.parse_args()
-    refresh(fetch=None if args.seed else fetch_listing)
+    refresh(fetch=None if args.seed else fetch_listing, find=None if args.seed else discover)
