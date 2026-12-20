@@ -247,10 +247,36 @@
       }
     return result;
   }
+  function budgetPrice(i) {
+    const price = i.category === "online" ? i.delivered : i.current_price;
+    return i.currency === "SGD" && Number(price) > 0 ? Number(price) : Infinity;
+  }
+
+  // Singapore calendar days, including today. Refresh timestamps never reset a badge.
+  function changes(i, date = today()) {
+    const midnight = Date.parse(date + "T00:00:00+08:00");
+    const inWeek = (stamp) => {
+      const ms = Date.parse(stamp);
+      return ms >= midnight - 6 * 86400000 && ms < midnight + 86400000;
+    };
+    const active = !i.saved_snapshot && !i.review && !i.check_failed &&
+      !["expired", "past_stay"].includes(expiry(i, date)) &&
+      (i.category !== "online" || i.availability === "listed");
+    const fresh = active && inWeek(i.first_seen);
+    const drop = active && inWeek(i.drop_at) && i.previous_price > budgetPrice(i);
+    const ending = active && validDate(i.valid_until) &&
+      [0, 86400000].includes(Date.parse(i.valid_until) - Date.parse(date));
+    return {fresh, drop, ending, group: fresh ? 0 : drop ? 1 : 2};
+  }
+
   function filter(items, f = {}, now) {
+    const date = now || today();
+    const flags = new Map(items.map(i => [i, changes(i, date)]));
     return items
       .filter((i) => {
-        const state = expiry(i, now || today());
+        const state = expiry(i, date);
+        if (f.newOnly && !flags.get(i).fresh) return false;
+        if (f.dropsOnly && !flags.get(i).drop) return false;
         if (
           f.expiry === "expired"
             ? !["expired", "past_stay"].includes(state)
@@ -262,6 +288,7 @@
           ![
             i.name,
             i.hotel_name,
+            i.variant, i.seller, i.sku, i.brand,
             i.description,
             i.destination,
             i.location,
@@ -283,25 +310,18 @@
             (f.to && start > f.to))
         )
           return false;
-        if (
-          f.budget &&
-          (!(Number(i.current_price) > 0) ||
-            i.currency !== "SGD" ||
-            Number(i.current_price) > Number(f.budget))
-        )
-          return false;
+        if (f.budget && budgetPrice(i) > Number(f.budget)) return false;
         return true;
       })
       .sort((a, b) => {
-        if (f.sort === "price")
-          return (
-            (a.currency === "SGD" && Number(a.current_price) > 0
-              ? Number(a.current_price)
-              : Infinity) -
-            (b.currency === "SGD" && Number(b.current_price) > 0
-              ? Number(b.current_price)
-              : Infinity)
-          );
+        if (f.sort === "weekly") {
+          const x = flags.get(a), y = flags.get(b);
+          if (x.group !== y.group) return x.group - y.group;
+          const field = x.fresh ? "first_seen" : x.drop ? "drop_at" : "";
+          if (field && Date.parse(a[field]) !== Date.parse(b[field]))
+            return Date.parse(b[field]) - Date.parse(a[field]);
+        }
+        if (f.sort === "price") return budgetPrice(a) - budgetPrice(b);
         if (f.sort === "expiry")
           return (
             validDate(a.valid_until || a.check_in)
@@ -371,6 +391,7 @@
     round,
     band,
     validDate,
+    changes,
     today,
     expiry,
     discountLabel,
