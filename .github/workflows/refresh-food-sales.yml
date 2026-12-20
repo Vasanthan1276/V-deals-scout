@@ -40,6 +40,8 @@ jobs:
           SALES_SCAN_MAX_ITEMS: "30"
 
         run: python scripts/refresh_food_sales.py
+      - name: Record first sightings and comparable rate changes
+        run: python scripts/discovery.py
 
       - name: Commit refresh health after a failed scan
         if: failure()
@@ -59,7 +61,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add data/food.json data/sales.json data/deals.json data/scan-status.json
+          git add data/discovery.json data/food.json data/sales.json data/deals.json data/scan-status.json
 
           if git diff --cached --quiet; then
             echo "No Food/Sales data changes to commit"
