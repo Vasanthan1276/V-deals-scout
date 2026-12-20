@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#111827" />
     <title>V&V Deals Scout</title>
-    <link rel="stylesheet" href="styles.css?v=20261113-review" />
+    <link rel="stylesheet" href="styles.css?v=20261220-weekly" />
+    <link rel="stylesheet" href="price-watch.css?v=20261220-weekly" />
   </head>
   <body class="legacy-layout">
     <a class="skip-link" href="#deals">Skip to recommendations</a>
@@ -15,8 +16,7 @@
         <a class="layout-link" href="index.html">New dashboard layout →</a>
         <h1>Deals Scout</h1>
         <p class="subtitle">
-          Staycations, regional escapes, dining and sales.
-          Useful leads, with the details to judge them.
+          Staycations, dining, sales and online tech. See what changed in the last seven days.
         </p>
 
         <div class="status-row">
@@ -42,7 +42,11 @@
         <button class="tab" aria-pressed="false" data-filter="sale">
           🛍️ Sales
         </button>
+        <button class="tab" aria-pressed="false" data-filter="online">
+          💻 Online Tech
+        </button>
       </nav>
+      <div id="watch-alert"></div>
 
       <section class="discovery" aria-label="Search and discovery">
         <div class="search-row">
@@ -51,12 +55,13 @@
             <input
               id="search"
               type="search"
-              placeholder="Hotel, restaurant, destination or source"
+              placeholder="Hotel, restaurant, product or seller"
           /></label>
           <label
             >List
             <select id="list-mode">
               <option value="browse">Browse</option>
+              <option value="watch">Tech watchlist</option>
               <option value="saved">Saved</option>
               <option value="dismissed">Dismissed</option>
             </select></label
@@ -64,12 +69,18 @@
           <label
             >Sort
             <select id="sort">
+              <option value="weekly">New this week first</option>
               <option value="score">Highest score</option>
               <option value="fresh">Recently observed</option>
               <option value="expiry">Expiry / stay date</option>
-              <option value="price">SGD nightly rate</option>
+              <option value="price">Price · SGD</option>
             </select></label
           >
+        </div>
+        <div class="quick-filters">
+          <label><input id="new-only" type="checkbox" /> New only <span id="new-total"></span></label>
+          <label><input id="drops-only" type="checkbox" /> Price drops</label>
+          <button id="open-watch" type="button" data-open-watch>Tech watchlist</button>
         </div>
         <details class="filter-details">
           <summary>Destination, dates, budget & offer type</summary>
@@ -83,18 +94,19 @@
             <label>Known start from <input id="date-from" type="date" /></label>
             <label>Known start to <input id="date-to" type="date" /></label>
             <label
-              >Max SGD / hotel night
+              >Max SGD / night or delivery total
               <input
                 id="budget"
                 type="number"
                 min="1"
-                step="1"
+                step="0.01"
                 placeholder="Any"
             /></label>
             <label
               >Offer type
               <select id="offer-kind">
                 <option value="">All types</option>
+                <option value="online_listing">Online products</option>
                 <option value="specific_offer">Specific offers</option>
                 <option value="ongoing_promotion">Ongoing promotions</option>
                 <option value="promotion_lead">Promotion leads</option>
@@ -112,9 +124,7 @@
             >
           </div>
           <p class="hint">
-            Dates match a recorded check-in or offer start, not live
-            availability. Date and budget filters exclude unknown values. Hotel
-            budgets use evaluation/net rates where labelled.
+            Dates match a recorded check-in or promotion start. Budgets use the nightly hotel rate or estimated delivered product price. Filters exclude unknown values.
           </p>
         </details>
         <div class="filter-footer">
@@ -152,6 +162,7 @@
         </div>
       </section>
 
+      <div id="feed-note" role="status" hidden></div>
       <section class="summary" id="summary"></section>
 
       <section id="deals" class="cards" aria-live="polite"></section>
@@ -172,7 +183,8 @@
       </div>
     </footer>
 
-    <script src="scout-core.js?v=20261113-review"></script>
-    <script src="app.js?v=20261113-review"></script>
+    <script src="scout-core.js?v=20261220-weekly"></script>
+    <script src="price-watch.js?v=20261220-weekly"></script>
+    <script src="app.js?v=20261220-weekly"></script>
   </body>
 </html>
