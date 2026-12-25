@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:03:19+08:00",
+  "updated_at": "2026-12-25T10:56:13+08:00",
   "mode": "live",
   "items": [
     {
@@ -77,7 +77,7 @@
         ]
       },
       "deal_score": 97.8,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": false,
       "best_rank": 1
     },
@@ -156,7 +156,7 @@
         ]
       },
       "deal_score": 97.8,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": false,
       "best_rank": 2
     },
@@ -235,7 +235,7 @@
         ]
       },
       "deal_score": 94.4,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -313,9 +313,9 @@
         ]
       },
       "deal_score": 87.9,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": false,
-      "best_rank": 12
+      "best_rank": 11
     },
     {
       "id": "sale-live-9ce14d56ca06",
@@ -392,9 +392,9 @@
         ]
       },
       "deal_score": 87.9,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": false,
-      "best_rank": 13
+      "best_rank": 12
     },
     {
       "id": "sale-live-ecfb18d29ed5",
@@ -471,7 +471,7 @@
         ]
       },
       "deal_score": 87.9,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -549,7 +549,7 @@
         ]
       },
       "deal_score": 87.9,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -627,7 +627,7 @@
         ]
       },
       "deal_score": 87.6,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -705,7 +705,7 @@
         ]
       },
       "deal_score": 87.5,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -783,7 +783,85 @@
         ]
       },
       "deal_score": 87.5,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "sale-live-eace4639f1b9",
+      "category": "sale",
+      "subcategory": "fashion_clearance",
+      "name": "Welcia Singapore: CHURACOS Warabihada Festive Skincare Promotion – Up to 61% Off with Up to 10 FREE Gifts at Northpoint City",
+      "location": "Singapore",
+      "description": "Discovery listing advertising up to 61% savings. Listed as valid through 2026-12-29. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "Welcia Singapore: CHURACOS Warabihada Festive Skincare Promotion – Up to 61% Off with Up to 10 FREE Gifts at Northpoint City",
+      "discount_percent": 61,
+      "quality_score": 8.2,
+      "relevance_score": 8.3,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Happening Now",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/22-29-december-2026-welcia-singapore-churacos-warabihada-festive-skincare-promotion-up-to-61-off-with-up-to-10-free-gifts-at-northpoint-city/",
+      "valid_from": "2026-12-22",
+      "valid_until": "2026-12-29",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 86.8,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 61% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 12.3,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.2/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 12.5,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.3/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Discovery source; verify with merchant"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 2.0,
+            "max_points": 5,
+            "detail": "Discovery listing"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 86.8,
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -861,7 +939,7 @@
         ]
       },
       "deal_score": 86.6,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -939,85 +1017,7 @@
         ]
       },
       "deal_score": 86.2,
-      "observed_at": "2026-12-24T11:03:19+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "sale-live-ec4a827ce8bc",
-      "category": "sale",
-      "subcategory": "electronics",
-      "name": "Gain City 12 Days of Christmas Specials – Enjoy Up to 80% OFF with Daily 10PM Flash Deals in Singapore",
-      "location": "Singapore",
-      "description": "Discovery listing advertising up to 80% savings. Listed as valid through 2026-12-24. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "Gain City 12 Days of Christmas Specials – Enjoy Up to 80% OFF with Daily 10PM Flash Deals in Singapore",
-      "discount_percent": 80,
-      "quality_score": 7.2,
-      "relevance_score": 8.6,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Computers & Electronics",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/13-24-december-2026-gain-city-12-days-of-christmas-specials-enjoy-up-to-80-off-with-daily-10pm-flash-deals-in-singapore/",
-      "valid_from": "2026-12-13",
-      "valid_until": "2026-12-24",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 85.7,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 80% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 10.8,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 7.2/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.9,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.6/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 85.7,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -1095,7 +1095,7 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -1173,9 +1173,9 @@
         ]
       },
       "deal_score": 84.9,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": false,
-      "best_rank": 14
+      "best_rank": 13
     },
     {
       "id": "sale-live-0dbbf2152ec5",
@@ -1252,7 +1252,7 @@
         ]
       },
       "deal_score": 83.9,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -1330,7 +1330,7 @@
         ]
       },
       "deal_score": 62.5,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -1406,7 +1406,7 @@
         ]
       },
       "deal_score": 58.1,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -1484,7 +1484,7 @@
         ]
       },
       "deal_score": 58.1,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -1560,7 +1560,7 @@
         ]
       },
       "deal_score": 54.2,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -1636,7 +1636,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -1712,7 +1712,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     },
     {
@@ -1790,7 +1790,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-24T11:03:19+08:00",
+      "observed_at": "2026-12-25T10:56:13+08:00",
       "exclude_from_best": true
     }
   ]
