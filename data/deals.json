@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T11:18:31+08:00",
-  "nonhotel_updated_at": "2026-12-30T11:18:31+08:00",
+  "updated_at": "2026-12-31T11:29:43+08:00",
+  "nonhotel_updated_at": "2026-12-31T11:29:43+08:00",
   "refresh_scope": "full",
   "source_updated_at": {
-    "hotels": "2026-12-30T11:18:31+08:00",
-    "food": "2026-12-30T11:18:31+08:00",
-    "sales": "2026-12-30T11:18:31+08:00"
+    "hotels": "2026-12-31T11:29:43+08:00",
+    "food": "2026-12-31T11:29:43+08:00",
+    "sales": "2026-12-31T11:29:43+08:00"
   },
   "demo_mode": false,
   "status": {
@@ -18,11 +18,11 @@
     "hotel_displayed": 20,
     "hotel_results": 94,
     "food_results": 30,
-    "sales_results": 23,
+    "sales_results": 20,
     "food_source_types": 3,
     "sales_source_types": 5,
-    "indian_food_deals": 5,
-    "live_promos": 53,
+    "indian_food_deals": 4,
+    "live_promos": 50,
     "history_ready": 94,
     "peer_comparison": 0,
     "best_deals": 14,
@@ -104,7 +104,7 @@
         ]
       },
       "deal_score": 97.8,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": false,
       "best_rank": 1
     },
@@ -183,175 +183,9 @@
         ]
       },
       "deal_score": 97.8,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": false,
       "best_rank": 2
-    },
-    {
-      "id": "food-multi-94f709b35626",
-      "category": "food",
-      "name": "Seasonal Tastes @ The Westin Singapore",
-      "restaurant_name": "Seasonal Tastes @ The Westin Singapore",
-      "location": "The Westin Singapore",
-      "description": "1-for-1 Buffets & more | DBS Singapore. Source: DBS/POSB Dining. DBS/POSB card required. Verify current dates, blackout periods and booking conditions before dining.",
-      "offer_text": "1-for-1 Buffets & more | DBS Singapore",
-      "valid_from": null,
-      "valid_until": null,
-      "discount_percent": 50,
-      "quality_score": 8.8,
-      "relevance_score": 8.3,
-      "food_category": "hotel_dining",
-      "food_category_inferred": false,
-      "deal_type": "card_deal",
-      "source": "DBS/POSB Dining",
-      "source_detail": "Seasonal Tastes - DBS/POSB",
-      "source_type": "official_promotion_page",
-      "source_confidence": "verified",
-      "access_requirement": "DBS/POSB card required",
-      "reference_source": "https://www.dbs.com.sg/personal/promotion/card-privileges-seasonaltastes",
-      "url": "https://www.dbs.com.sg/personal/promotion/card-privileges-seasonaltastes",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_promotion",
-      "preferred_cuisine": false,
-      "preference_priority": 0,
-      "discount_qualifier": "equivalent",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 94.7,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Equivalent 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 13.2,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.8/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.5,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.3/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 10,
-            "max_points": 10,
-            "detail": "Verified official/direct source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 4.0,
-            "max_points": 5,
-            "detail": "Card-linked deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 94.7,
-      "observed_at": "2026-12-30T11:18:05+08:00",
-      "exclude_from_best": false,
-      "best_rank": 3
-    },
-    {
-      "id": "food-multi-98b758028582",
-      "category": "food",
-      "name": "Atrium Restaurant @ Holiday Inn Singapore Atrium",
-      "restaurant_name": "Atrium Restaurant @ Holiday Inn Singapore Atrium",
-      "location": "Holiday Inn Singapore Atrium",
-      "description": "50% off Buffets & more | DBS Singapore. Source: DBS/POSB Dining. DBS/POSB card required. Verify current dates, blackout periods and booking conditions before dining.",
-      "offer_text": "50% off Buffets & more | DBS Singapore",
-      "valid_from": null,
-      "valid_until": null,
-      "discount_percent": 50,
-      "quality_score": 8.8,
-      "relevance_score": 8.3,
-      "food_category": "hotel_dining",
-      "food_category_inferred": false,
-      "deal_type": "card_deal",
-      "source": "DBS/POSB Dining",
-      "source_detail": "Atrium Restaurant - DBS/POSB",
-      "source_type": "official_promotion_page",
-      "source_confidence": "verified",
-      "access_requirement": "DBS/POSB card required",
-      "reference_source": "https://www.dbs.com.sg/personal/promotion/card-privileges-hisaatrium",
-      "url": "https://www.dbs.com.sg/personal/promotion/card-privileges-hisaatrium",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_promotion",
-      "preferred_cuisine": false,
-      "preference_priority": 0,
-      "discount_qualifier": "advertised",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 94.7,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Advertised 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 13.2,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.8/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.5,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.3/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 10,
-            "max_points": 10,
-            "detail": "Verified official/direct source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 4.0,
-            "max_points": 5,
-            "detail": "Card-linked deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 94.7,
-      "observed_at": "2026-12-30T11:18:05+08:00",
-      "exclude_from_best": false,
-      "best_rank": 4
     },
     {
       "id": "sale-live-4d7b1696e4bb",
@@ -428,254 +262,7 @@
         ]
       },
       "deal_score": 94.4,
-      "observed_at": "2026-12-30T11:18:31+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "food-multi-811b11859166",
-      "category": "food",
-      "name": "Eat your way to deals",
-      "restaurant_name": "Eat your way to deals",
-      "location": "Singapore",
-      "description": "Get 1-for-1, cashback & deals for dine-in or food deliveries with DBS/POSB Cards.. Source: DBS/POSB Dining. DBS/POSB card required. Verify current dates, blackout periods and booking conditions before dining.",
-      "offer_text": "Get 1-for-1, cashback & deals for dine-in or food deliveries with DBS/POSB Cards.",
-      "valid_from": null,
-      "valid_until": null,
-      "discount_percent": 50,
-      "quality_score": 8.8,
-      "relevance_score": 7.8,
-      "food_category": "other_dining",
-      "food_category_inferred": true,
-      "deal_type": "card_deal",
-      "source": "DBS/POSB Dining",
-      "source_detail": "DBS/POSB Dining",
-      "source_type": "official_promotion_page",
-      "source_confidence": "verified",
-      "access_requirement": "DBS/POSB card required",
-      "reference_source": "https://www.dbs.com.sg/personal/promotion/cards-wonderful-dining",
-      "url": "https://www.dbs.com.sg/personal/promotion/cards-wonderful-dining",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_promotion",
-      "preferred_cuisine": false,
-      "preference_priority": 0,
-      "discount_qualifier": "equivalent",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 93.9,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Equivalent 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 13.2,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.8/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 11.7,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 7.8/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 10,
-            "max_points": 10,
-            "detail": "Verified official/direct source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 4.0,
-            "max_points": 5,
-            "detail": "Card-linked deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 93.9,
-      "observed_at": "2026-12-30T11:18:05+08:00",
-      "exclude_from_best": false,
-      "best_rank": 5
-    },
-    {
-      "id": "food-multi-c3eff090619d",
-      "category": "food",
-      "name": "Eat your way to deals",
-      "restaurant_name": "Eat your way to deals",
-      "location": "Singapore",
-      "description": "Irresistible 1-for-1 deals and more : Enjoy all kinds of dining experiences with offers on buffets, hotpots, cafe brunches, and more.. Source: DBS/POSB Dining. DBS/POSB card required. Verify current dates, blackout periods and booking conditions before dining.",
-      "offer_text": "Irresistible 1-for-1 deals and more : Enjoy all kinds of dining experiences with offers on buffets, hotpots, cafe brunches, and more.",
-      "valid_from": null,
-      "valid_until": null,
-      "discount_percent": 50,
-      "quality_score": 8.8,
-      "relevance_score": 7.8,
-      "food_category": "chinese_hotpot",
-      "food_category_inferred": true,
-      "deal_type": "card_deal",
-      "source": "DBS/POSB Dining",
-      "source_detail": "DBS/POSB Dining",
-      "source_type": "official_promotion_page",
-      "source_confidence": "verified",
-      "access_requirement": "DBS/POSB card required",
-      "reference_source": "https://www.dbs.com.sg/personal/promotion/cards-wonderful-dining",
-      "url": "https://www.dbs.com.sg/personal/promotion/cards-wonderful-dining",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_promotion",
-      "preferred_cuisine": false,
-      "preference_priority": 0,
-      "discount_qualifier": "equivalent",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 93.9,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Equivalent 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 13.2,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.8/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 11.7,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 7.8/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 10,
-            "max_points": 10,
-            "detail": "Verified official/direct source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 4.0,
-            "max_points": 5,
-            "detail": "Card-linked deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 93.9,
-      "observed_at": "2026-12-30T11:18:05+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "food-multi-d1a2d59949a7",
-      "category": "food",
-      "name": "From weekend brunches with friends to family dinners that fill you up with joy — every dining moment is worth savouring.",
-      "restaurant_name": "From weekend brunches with friends to family dinners that fill you up with joy — every dining moment is worth savouring.",
-      "location": "Singapore",
-      "description": "With DBS/POSB Cards, enjoy 1-for-1 deals and exclusive offers that make every meal feel a little more wonderful!. Source: DBS/POSB Dining. DBS/POSB card required. Verify current dates, blackout periods and booking conditions before dining.",
-      "offer_text": "With DBS/POSB Cards, enjoy 1-for-1 deals and exclusive offers that make every meal feel a little more wonderful!",
-      "valid_from": null,
-      "valid_until": null,
-      "discount_percent": 50,
-      "quality_score": 8.8,
-      "relevance_score": 7.8,
-      "food_category": "other_dining",
-      "food_category_inferred": true,
-      "deal_type": "card_deal",
-      "source": "DBS/POSB Dining",
-      "source_detail": "DBS/POSB Dining",
-      "source_type": "official_promotion_page",
-      "source_confidence": "verified",
-      "access_requirement": "DBS/POSB card required",
-      "reference_source": "https://www.dbs.com.sg/personal/promotion/cards-wonderful-dining",
-      "url": "https://www.dbs.com.sg/personal/promotion/cards-wonderful-dining",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_promotion",
-      "preferred_cuisine": false,
-      "preference_priority": 0,
-      "discount_qualifier": "equivalent",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 93.9,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Equivalent 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 13.2,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.8/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 11.7,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 7.8/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 10,
-            "max_points": 10,
-            "detail": "Verified official/direct source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 4.0,
-            "max_points": 5,
-            "detail": "Card-linked deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 93.9,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": true
     },
     {
@@ -757,39 +344,40 @@
         ]
       },
       "deal_score": 93.9,
-      "observed_at": "2026-12-30T11:18:05+08:00",
-      "exclude_from_best": true
+      "observed_at": "2026-12-31T11:29:23+08:00",
+      "exclude_from_best": false,
+      "best_rank": 3
     },
     {
-      "id": "food-multi-e59be29b8212",
+      "id": "food-multi-28f5fad6b7b9",
       "category": "food",
-      "name": "Royale @ Mercure Singapore Bugis",
-      "restaurant_name": "Royale @ Mercure Singapore Bugis",
-      "location": "Mercure Singapore Bugis",
-      "description": "1-for-1 Buffets, Afternoon Tea and more | DBS Singapore. Source: DBS/POSB Dining. DBS/POSB card required. Verify current dates, blackout periods and booking conditions before dining.",
-      "offer_text": "1-for-1 Buffets, Afternoon Tea and more | DBS Singapore",
+      "name": "Seasonal Tastes",
+      "restaurant_name": "Seasonal Tastes",
+      "location": "Singapore",
+      "description": "Enjoy 50% off the second diner.. Source: American Express Dining. Eligible American Express card required. Verify current dates, blackout periods and booking conditions before dining.",
+      "offer_text": "Enjoy 50% off the second diner.",
       "valid_from": null,
       "valid_until": null,
       "discount_percent": 50,
       "quality_score": 8.8,
       "relevance_score": 7.8,
-      "food_category": "hotel_dining",
-      "food_category_inferred": false,
+      "food_category": "other_dining",
+      "food_category_inferred": true,
       "deal_type": "card_deal",
-      "source": "DBS/POSB Dining",
-      "source_detail": "Royale - DBS/POSB",
+      "source": "American Express Dining",
+      "source_detail": "American Express Dining",
       "source_type": "official_promotion_page",
       "source_confidence": "verified",
-      "access_requirement": "DBS/POSB card required",
-      "reference_source": "https://www.dbs.com.sg/personal/promotion/card-privileges-royale",
-      "url": "https://www.dbs.com.sg/personal/promotion/card-privileges-royale",
+      "access_requirement": "Eligible American Express card required",
+      "reference_source": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "url": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
       "verification_required": true,
       "is_demo": false,
       "is_live": true,
       "price_type": "advertised_promotion",
       "preferred_cuisine": false,
       "preference_priority": 0,
-      "discount_qualifier": "equivalent",
+      "discount_qualifier": "advertised",
       "offer_kind": "specific_offer",
       "verification_level": "source_observed_terms_unconfirmed",
       "score_breakdown": {
@@ -803,7 +391,7 @@
             "label": "Discount strength",
             "points": 55,
             "max_points": 55,
-            "detail": "Equivalent 50% saving; conditions apply; 50%+ earns the full 55 points"
+            "detail": "Advertised 50% saving; conditions apply; 50%+ earns the full 55 points"
           },
           {
             "key": "quality",
@@ -839,27 +427,32 @@
         ]
       },
       "deal_score": 93.9,
-      "observed_at": "2026-12-30T11:18:05+08:00",
-      "exclude_from_best": true
+      "observed_at": "2026-12-31T11:29:23+08:00",
+      "exclude_from_best": false,
+      "best_rank": 4
     },
     {
-      "id": "food-eatigo-9526739666b0",
+      "id": "food-eatigo-8246ae2aa065",
       "category": "food",
-      "name": "Mosella @ Pan Pacific Orchard Singapore — Lunch",
-      "restaurant_name": "Mosella @ Pan Pacific Orchard Singapore",
+      "name": "Blue Bay Seafood Hotpot蓝湾海鲜火锅@Jalan Besar — Lunch",
+      "restaurant_name": "Blue Bay Seafood Hotpot蓝湾海鲜火锅@Jalan Besar",
       "location": "Singapore",
-      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.8/5. Best observed slot(s): 12:00, 14:00. Verify the live slot and conditions before booking.",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 5.0/5. Best observed slot(s): 12:00, 12:30, 13:00, 13:30. Verify the live slot and conditions before booking.",
       "discount_percent": 50,
-      "quality_score": 9.6,
-      "relevance_score": 8.7,
-      "rating": 4.8,
-      "reservation_count": 9200,
+      "quality_score": 10.0,
+      "relevance_score": 8.2,
+      "rating": 5.0,
+      "reservation_count": 564,
       "meal_period": "lunch",
-      "food_category": "hotel_dining",
+      "food_category": "chinese_hotpot",
       "food_category_inferred": true,
       "best_discount_times": [
         "12:00",
-        "14:00"
+        "12:30",
+        "13:00",
+        "13:30",
+        "14:00",
+        "14:30"
       ],
       "deal_type": "app_deal",
       "source": "Eatigo Singapore",
@@ -880,7 +473,7 @@
       "verification_level": "source_observed_terms_unconfirmed",
       "score_breakdown": {
         "model": "promotion_v4",
-        "total": 93.4,
+        "total": 93.3,
         "scale_max": 100,
         "band": "Exceptional",
         "components": [
@@ -894,16 +487,16 @@
           {
             "key": "quality",
             "label": "Venue / brand quality",
-            "points": 14.4,
+            "points": 15,
             "max_points": 15,
-            "detail": "Scanner quality estimate 9.6/10"
+            "detail": "Scanner quality estimate 10.0/10"
           },
           {
             "key": "relevance",
             "label": "Relevance / usefulness",
-            "points": 13.0,
+            "points": 12.3,
             "max_points": 15,
-            "detail": "Scanner relevance estimate 8.7/10"
+            "detail": "Scanner relevance estimate 8.2/10"
           },
           {
             "key": "confidence",
@@ -924,96 +517,10 @@
           "The score is a ranking aid, not a guarantee of final value or availability."
         ]
       },
-      "deal_score": 93.4,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "deal_score": 93.3,
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": false,
-      "best_rank": 6
-    },
-    {
-      "id": "food-eatigo-34830c52a6d7",
-      "category": "food",
-      "name": "Luce, Frasers House, a Luxury Collection Hotel Singapore — Lunch",
-      "restaurant_name": "Luce, Frasers House, a Luxury Collection Hotel Singapore",
-      "location": "Singapore",
-      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.8/5. Best observed slot(s): 13:30. Verify the live slot and conditions before booking.",
-      "discount_percent": 50,
-      "quality_score": 9.6,
-      "relevance_score": 8.7,
-      "rating": 4.8,
-      "reservation_count": 4800,
-      "meal_period": "lunch",
-      "food_category": "hotel_dining",
-      "food_category_inferred": true,
-      "best_discount_times": [
-        "13:30"
-      ],
-      "deal_type": "app_deal",
-      "source": "Eatigo Singapore",
-      "source_detail": "Eatigo Singapore - Lunch",
-      "source_type": "official_promotion_page",
-      "source_confidence": "app_live",
-      "access_requirement": "Eatigo booking required",
-      "reference_source": "eatigo_live_page",
-      "url": "https://eatigo.com/en/regions/27/themes/15505",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "time_slot_discount",
-      "preferred_cuisine": false,
-      "preference_priority": 0,
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 93.4,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 14.4,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 9.6/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 13.0,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.7/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 8.0,
-            "max_points": 10,
-            "detail": "Live app source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 3.0,
-            "max_points": 5,
-            "detail": "App deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 93.4,
-      "observed_at": "2026-12-30T11:18:05+08:00",
-      "exclude_from_best": false,
-      "best_rank": 7
+      "best_rank": 5
     },
     {
       "id": "food-eatigo-aed3dc7564ba",
@@ -1101,8 +608,9 @@
         ]
       },
       "deal_score": 93.1,
-      "observed_at": "2026-12-30T11:18:05+08:00",
-      "exclude_from_best": true
+      "observed_at": "2026-12-31T11:29:23+08:00",
+      "exclude_from_best": false,
+      "best_rank": 6
     },
     {
       "id": "food-eatigo-160eb6d788fa",
@@ -1110,7 +618,7 @@
       "name": "WIKEDO Self-service Grilled Fish Hot Pot @ Dhoby Ghaut — Dinner",
       "restaurant_name": "WIKEDO Self-service Grilled Fish Hot Pot @ Dhoby Ghaut",
       "location": "Singapore",
-      "description": "Up to 50% off dinner time slots on Eatigo. Rating 4.8/5. Best observed slot(s): 17:30, 18:30, 19:00, 20:00. Verify the live slot and conditions before booking.",
+      "description": "Up to 50% off dinner time slots on Eatigo. Rating 4.8/5. Best observed slot(s): 17:30, 18:30, 20:00, 20:30. Verify the live slot and conditions before booking.",
       "discount_percent": 50,
       "quality_score": 9.6,
       "relevance_score": 8.2,
@@ -1122,10 +630,10 @@
       "best_discount_times": [
         "17:30",
         "18:30",
-        "19:00",
         "20:00",
         "20:30",
-        "21:00"
+        "21:00",
+        "21:30"
       ],
       "deal_type": "app_deal",
       "source": "Eatigo Singapore",
@@ -1191,8 +699,9 @@
         ]
       },
       "deal_score": 92.7,
-      "observed_at": "2026-12-30T11:18:05+08:00",
-      "exclude_from_best": true
+      "observed_at": "2026-12-31T11:29:23+08:00",
+      "exclude_from_best": false,
+      "best_rank": 7
     },
     {
       "id": "food-eatigo-8809dbb1e61a",
@@ -1200,7 +709,7 @@
       "name": "WIKEDO Self-service Grilled Fish Hot Pot @ Dhoby Ghaut — Lunch",
       "restaurant_name": "WIKEDO Self-service Grilled Fish Hot Pot @ Dhoby Ghaut",
       "location": "Singapore",
-      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.8/5. Best observed slot(s): 11:30, 12:30, 13:30, 14:30. Verify the live slot and conditions before booking.",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.8/5. Best observed slot(s): 14:30. Verify the live slot and conditions before booking.",
       "discount_percent": 50,
       "quality_score": 9.6,
       "relevance_score": 8.2,
@@ -1210,9 +719,6 @@
       "food_category": "chinese_hotpot",
       "food_category_inferred": true,
       "best_discount_times": [
-        "11:30",
-        "12:30",
-        "13:30",
         "14:30"
       ],
       "deal_type": "app_deal",
@@ -1279,7 +785,7 @@
         ]
       },
       "deal_score": 92.7,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -1288,7 +794,7 @@
       "name": "J65 @ JEN Singapore Tanglin by Shangri-La — Lunch",
       "restaurant_name": "J65 @ JEN Singapore Tanglin by Shangri-La",
       "location": "Singapore",
-      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 12:00, 13:00, 14:00. Verify the live slot and conditions before booking.",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 13:00, 14:00. Verify the live slot and conditions before booking.",
       "discount_percent": 50,
       "quality_score": 9.0,
       "relevance_score": 8.7,
@@ -1298,7 +804,6 @@
       "food_category": "hotel_dining",
       "food_category_inferred": true,
       "best_discount_times": [
-        "12:00",
         "13:00",
         "14:00"
       ],
@@ -1366,7 +871,7 @@
         ]
       },
       "deal_score": 92.5,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -1455,92 +960,7 @@
         ]
       },
       "deal_score": 92.5,
-      "observed_at": "2026-12-30T11:18:05+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "food-eatigo-a50afb4b3e21",
-      "category": "food",
-      "name": "Ginger @ PARKROYAL on Beach Road — Lunch",
-      "restaurant_name": "Ginger @ PARKROYAL on Beach Road",
-      "location": "Singapore",
-      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.7/5. Best observed slot(s): 13:30. Verify the live slot and conditions before booking.",
-      "discount_percent": 50,
-      "quality_score": 9.4,
-      "relevance_score": 8.2,
-      "rating": 4.7,
-      "reservation_count": 8400,
-      "meal_period": "lunch",
-      "food_category": "hotel_dining",
-      "food_category_inferred": true,
-      "best_discount_times": [
-        "13:30"
-      ],
-      "deal_type": "app_deal",
-      "source": "Eatigo Singapore",
-      "source_detail": "Eatigo Singapore - Lunch",
-      "source_type": "official_promotion_page",
-      "source_confidence": "app_live",
-      "access_requirement": "Eatigo booking required",
-      "reference_source": "eatigo_live_page",
-      "url": "https://eatigo.com/en/regions/27/themes/15505",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "time_slot_discount",
-      "preferred_cuisine": false,
-      "preference_priority": 0,
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 92.4,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 14.1,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 9.4/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.3,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.2/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 8.0,
-            "max_points": 10,
-            "detail": "Live app source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 3.0,
-            "max_points": 5,
-            "detail": "App deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 92.4,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -1549,7 +969,7 @@
       "name": "Q-WA Bar & Yakitori @ Boat Quay — Dinner",
       "restaurant_name": "Q-WA Bar & Yakitori @ Boat Quay",
       "location": "Singapore",
-      "description": "Up to 50% off dinner time slots on Eatigo. Rating 4.6/5. Best observed slot(s): 17:30, 18:00, 18:30, 21:00. Verify the live slot and conditions before booking.",
+      "description": "Up to 50% off dinner time slots on Eatigo. Rating 4.6/5. Best observed slot(s): 17:30, 18:30, 21:00, 21:30. Verify the live slot and conditions before booking.",
       "discount_percent": 50,
       "quality_score": 9.2,
       "relevance_score": 8.2,
@@ -1560,7 +980,6 @@
       "food_category_inferred": true,
       "best_discount_times": [
         "17:30",
-        "18:00",
         "18:30",
         "21:00",
         "21:30"
@@ -1629,7 +1048,94 @@
         ]
       },
       "deal_score": 92.1,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "food-eatigo-0cd76dd18494",
+      "category": "food",
+      "name": "Q-WA Bar & Yakitori @ Boat Quay — Lunch",
+      "restaurant_name": "Q-WA Bar & Yakitori @ Boat Quay",
+      "location": "Singapore",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.6/5. Best observed slot(s): 13:00, 13:30, 14:00. Verify the live slot and conditions before booking.",
+      "discount_percent": 50,
+      "quality_score": 9.2,
+      "relevance_score": 8.2,
+      "rating": 4.6,
+      "reservation_count": 2200,
+      "meal_period": "lunch",
+      "food_category": "japanese",
+      "food_category_inferred": true,
+      "best_discount_times": [
+        "13:00",
+        "13:30",
+        "14:00"
+      ],
+      "deal_type": "app_deal",
+      "source": "Eatigo Singapore",
+      "source_detail": "Eatigo Singapore - Lunch",
+      "source_type": "official_promotion_page",
+      "source_confidence": "app_live",
+      "access_requirement": "Eatigo booking required",
+      "reference_source": "eatigo_live_page",
+      "url": "https://eatigo.com/en/regions/27/themes/15505",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "time_slot_discount",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 92.1,
+        "scale_max": 100,
+        "band": "Exceptional",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 13.8,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 9.2/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 12.3,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.2/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 8.0,
+            "max_points": 10,
+            "detail": "Live app source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 3.0,
+            "max_points": 5,
+            "detail": "App deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 92.1,
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -1714,7 +1220,7 @@
         ]
       },
       "deal_score": 91.8,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -1728,7 +1234,7 @@
       "quality_score": 8.8,
       "relevance_score": 8.4,
       "rating": 4.4,
-      "reservation_count": 17100,
+      "reservation_count": 17200,
       "meal_period": "dinner",
       "food_category": "cafe_casual",
       "food_category_inferred": true,
@@ -1801,7 +1307,7 @@
         ]
       },
       "deal_score": 91.8,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -1815,7 +1321,7 @@
       "quality_score": 8.8,
       "relevance_score": 8.4,
       "rating": 4.4,
-      "reservation_count": 17100,
+      "reservation_count": 17200,
       "meal_period": "lunch",
       "food_category": "cafe_casual",
       "food_category_inferred": true,
@@ -1887,7 +1393,7 @@
         ]
       },
       "deal_score": 91.8,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -1896,7 +1402,7 @@
       "name": "Seorae Korean Charcoal BBQ @ NEX — Lunch",
       "restaurant_name": "Seorae Korean Charcoal BBQ @ NEX",
       "location": "Singapore",
-      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 11:30, 12:00, 12:30. Verify the live slot and conditions before booking.",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.5/5. Best observed slot(s): 11:30, 12:00, 14:00. Verify the live slot and conditions before booking.",
       "discount_percent": 50,
       "quality_score": 9.0,
       "relevance_score": 8.2,
@@ -1908,7 +1414,7 @@
       "best_discount_times": [
         "11:30",
         "12:00",
-        "12:30"
+        "14:00"
       ],
       "deal_type": "app_deal",
       "source": "Eatigo Singapore",
@@ -1974,7 +1480,7 @@
         ]
       },
       "deal_score": 91.8,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -1988,7 +1494,7 @@
       "quality_score": 8.6,
       "relevance_score": 8.4,
       "rating": 4.3,
-      "reservation_count": 52100,
+      "reservation_count": 52200,
       "meal_period": "dinner",
       "food_category": "hotel_dining",
       "food_category_inferred": true,
@@ -2061,180 +1567,7 @@
         ]
       },
       "deal_score": 91.5,
-      "observed_at": "2026-12-30T11:18:05+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "food-eatigo-b340e99a70ec",
-      "category": "food",
-      "name": "The Orchard Cafe @ Orchard Hotel — Dinner",
-      "restaurant_name": "The Orchard Cafe @ Orchard Hotel",
-      "location": "Singapore",
-      "description": "Up to 50% off dinner time slots on Eatigo. Rating 4.3/5. Best observed slot(s): 18:30, 19:00, 19:30, 20:00. Verify the live slot and conditions before booking.",
-      "discount_percent": 50,
-      "quality_score": 8.6,
-      "relevance_score": 8.4,
-      "rating": 4.3,
-      "reservation_count": 23400,
-      "meal_period": "dinner",
-      "food_category": "cafe_casual",
-      "food_category_inferred": true,
-      "best_discount_times": [
-        "18:30",
-        "19:00",
-        "19:30",
-        "20:00"
-      ],
-      "deal_type": "app_deal",
-      "source": "Eatigo Singapore",
-      "source_detail": "Eatigo Singapore - Dinner",
-      "source_type": "official_promotion_page",
-      "source_confidence": "app_live",
-      "access_requirement": "Eatigo booking required",
-      "reference_source": "eatigo_live_page",
-      "url": "https://eatigo.com/en/regions/27/themes/15504",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "time_slot_discount",
-      "preferred_cuisine": false,
-      "preference_priority": 0,
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 91.5,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 12.9,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.6/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.6,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.4/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 8.0,
-            "max_points": 10,
-            "detail": "Live app source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 3.0,
-            "max_points": 5,
-            "detail": "App deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 91.5,
-      "observed_at": "2026-12-30T11:18:05+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "food-eatigo-713b10ccfe75",
-      "category": "food",
-      "name": "Princess Terrace @ Copthorne Kings Hotel — Dinner",
-      "restaurant_name": "Princess Terrace @ Copthorne Kings Hotel",
-      "location": "Singapore",
-      "description": "Up to 50% off dinner time slots on Eatigo. Rating 4.3/5. Best observed slot(s): 20:30. Verify the live slot and conditions before booking.",
-      "discount_percent": 50,
-      "quality_score": 8.6,
-      "relevance_score": 8.4,
-      "rating": 4.3,
-      "reservation_count": 11700,
-      "meal_period": "dinner",
-      "food_category": "hotel_dining",
-      "food_category_inferred": true,
-      "best_discount_times": [
-        "20:30"
-      ],
-      "deal_type": "app_deal",
-      "source": "Eatigo Singapore",
-      "source_detail": "Eatigo Singapore - Dinner",
-      "source_type": "official_promotion_page",
-      "source_confidence": "app_live",
-      "access_requirement": "Eatigo booking required",
-      "reference_source": "eatigo_live_page",
-      "url": "https://eatigo.com/en/regions/27/themes/15504",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "time_slot_discount",
-      "preferred_cuisine": false,
-      "preference_priority": 0,
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 91.5,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 12.9,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.6/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.6,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.4/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 8.0,
-            "max_points": 10,
-            "detail": "Live app source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 3.0,
-            "max_points": 5,
-            "detail": "App deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 91.5,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -2248,7 +1581,7 @@
       "quality_score": 8.6,
       "relevance_score": 8.4,
       "rating": 4.3,
-      "reservation_count": 52100,
+      "reservation_count": 52200,
       "meal_period": "lunch",
       "food_category": "hotel_dining",
       "food_category_inferred": true,
@@ -2320,27 +1653,287 @@
         ]
       },
       "deal_score": 91.5,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
-      "id": "hotelbeds-552121-2027-01-29",
+      "id": "food-eatigo-68cec427d533",
+      "category": "food",
+      "name": "The Orchard Cafe @ Orchard Hotel — Lunch",
+      "restaurant_name": "The Orchard Cafe @ Orchard Hotel",
+      "location": "Singapore",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.3/5. Best observed slot(s): 12:00, 12:30, 13:00. Verify the live slot and conditions before booking.",
+      "discount_percent": 50,
+      "quality_score": 8.6,
+      "relevance_score": 8.4,
+      "rating": 4.3,
+      "reservation_count": 23400,
+      "meal_period": "lunch",
+      "food_category": "cafe_casual",
+      "food_category_inferred": true,
+      "best_discount_times": [
+        "12:00",
+        "12:30",
+        "13:00"
+      ],
+      "deal_type": "app_deal",
+      "source": "Eatigo Singapore",
+      "source_detail": "Eatigo Singapore - Lunch",
+      "source_type": "official_promotion_page",
+      "source_confidence": "app_live",
+      "access_requirement": "Eatigo booking required",
+      "reference_source": "eatigo_live_page",
+      "url": "https://eatigo.com/en/regions/27/themes/15505",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "time_slot_discount",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 91.5,
+        "scale_max": 100,
+        "band": "Exceptional",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 12.9,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.6/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 12.6,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.4/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 8.0,
+            "max_points": 10,
+            "detail": "Live app source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 3.0,
+            "max_points": 5,
+            "detail": "App deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 91.5,
+      "observed_at": "2026-12-31T11:29:23+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "food-eatigo-c7244c0a31c0",
+      "category": "food",
+      "name": "Spices Cafe @ Concorde Hotel — Lunch",
+      "restaurant_name": "Spices Cafe @ Concorde Hotel",
+      "location": "Singapore",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.3/5. Best observed slot(s): 13:30. Verify the live slot and conditions before booking.",
+      "discount_percent": 50,
+      "quality_score": 8.6,
+      "relevance_score": 8.4,
+      "rating": 4.3,
+      "reservation_count": 8800,
+      "meal_period": "lunch",
+      "food_category": "cafe_casual",
+      "food_category_inferred": true,
+      "best_discount_times": [
+        "13:30"
+      ],
+      "deal_type": "app_deal",
+      "source": "Eatigo Singapore",
+      "source_detail": "Eatigo Singapore - Lunch",
+      "source_type": "official_promotion_page",
+      "source_confidence": "app_live",
+      "access_requirement": "Eatigo booking required",
+      "reference_source": "eatigo_live_page",
+      "url": "https://eatigo.com/en/regions/27/themes/15505",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "time_slot_discount",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 91.5,
+        "scale_max": 100,
+        "band": "Exceptional",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 12.9,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.6/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 12.6,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.4/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 8.0,
+            "max_points": 10,
+            "detail": "Live app source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 3.0,
+            "max_points": 5,
+            "detail": "App deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 91.5,
+      "observed_at": "2026-12-31T11:29:23+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "food-eatigo-bf74e79d9199",
+      "category": "food",
+      "name": "The Landmark Restaurant @ Village Hotel Bugis — Lunch",
+      "restaurant_name": "The Landmark Restaurant @ Village Hotel Bugis",
+      "location": "Singapore",
+      "description": "Up to 50% off lunch time slots on Eatigo. Rating 4.2/5. Best observed slot(s): 12:00, 12:30, 13:00, 13:30. Verify the live slot and conditions before booking.",
+      "discount_percent": 50,
+      "quality_score": 8.4,
+      "relevance_score": 8.4,
+      "rating": 4.2,
+      "reservation_count": 3600,
+      "meal_period": "lunch",
+      "food_category": "hotel_dining",
+      "food_category_inferred": true,
+      "best_discount_times": [
+        "12:00",
+        "12:30",
+        "13:00",
+        "13:30"
+      ],
+      "deal_type": "app_deal",
+      "source": "Eatigo Singapore",
+      "source_detail": "Eatigo Singapore - Lunch",
+      "source_type": "official_promotion_page",
+      "source_confidence": "app_live",
+      "access_requirement": "Eatigo booking required",
+      "reference_source": "eatigo_live_page",
+      "url": "https://eatigo.com/en/regions/27/themes/15505",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "time_slot_discount",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 91.2,
+        "scale_max": 100,
+        "band": "Exceptional",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 12.6,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.4/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 12.6,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.4/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 8.0,
+            "max_points": 10,
+            "detail": "Live app source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 3.0,
+            "max_points": 5,
+            "detail": "App deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 91.2,
+      "observed_at": "2026-12-31T11:29:23+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-637617-2027-01-15",
       "category": "hotel",
       "sub_category": "regional",
       "provider": "hotelbeds",
       "provider_environment": "evaluation",
-      "hotelbeds_code": 552121,
-      "name": "137 Pillars Residences Bangkok",
+      "hotelbeds_code": 637617,
+      "name": "137 Pillars Suites Bangkok",
       "destination": "Bangkok",
       "destination_code": "BKK",
-      "check_in": "2027-01-29",
-      "check_out": "2027-02-01",
+      "check_in": "2027-01-15",
+      "check_out": "2027-01-18",
       "nights": 3,
       "stars": 5,
-      "current_price": 121.45,
-      "total_price": 364.35,
+      "current_price": 305.1,
+      "total_price": 915.3,
       "currency": "SGD",
-      "room_name": "THE PILLARS EXECUTIVE STUDIO RESIDENCES",
+      "room_name": "Ayutthaya Suite",
       "board_name": "BED AND BREAKFAST",
       "breakfast": true,
       "lounge": false,
@@ -2355,12 +1948,12 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:45+08:00",
-      "history_observations": 27,
-      "historical_median": 213.8,
+      "observed_at": "2026-12-31T11:29:03+08:00",
+      "history_observations": 41,
+      "historical_median": 470.77,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
-      "peer_median": 195.03,
+      "peer_median": 226.47,
       "score_breakdown": {
         "model": "hotel_v2",
         "total": 91.0,
@@ -2372,7 +1965,7 @@
             "label": "Price saving",
             "points": 40.0,
             "max_points": 40,
-            "detail": "43.2% below the available reference price"
+            "detail": "35.2% below the available reference price"
           },
           {
             "key": "quality",
@@ -2450,640 +2043,13 @@
       "best_rank": 8
     },
     {
-      "id": "hotelbeds-552121-2027-01-08",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 552121,
-      "name": "137 Pillars Residences Bangkok",
-      "destination": "Bangkok",
-      "destination_code": "BKK",
-      "check_in": "2027-01-08",
-      "check_out": "2027-01-11",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 147.84,
-      "total_price": 443.52,
-      "currency": "SGD",
-      "room_name": "THE PILLARS ONE BEDROOM RESIDENCES",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:43+08:00",
-      "history_observations": 46,
-      "historical_median": 282.4,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 208.22,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 91.0,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 40.0,
-            "max_points": 40,
-            "detail": "47.6% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 91.0,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 91.0,
-      "exclude_from_best": false,
-      "best_rank": 9
-    },
-    {
-      "id": "hotelbeds-552121-2027-01-15",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 552121,
-      "name": "137 Pillars Residences Bangkok",
-      "destination": "Bangkok",
-      "destination_code": "BKK",
-      "check_in": "2027-01-15",
-      "check_out": "2027-01-18",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 147.84,
-      "total_price": 443.52,
-      "currency": "SGD",
-      "room_name": "THE PILLARS ONE BEDROOM RESIDENCES",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:44+08:00",
-      "history_observations": 40,
-      "historical_median": 249.84,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 226.47,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 91.0,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 40.0,
-            "max_points": 40,
-            "detail": "40.8% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 91.0,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 91.0,
-      "exclude_from_best": false,
-      "best_rank": 10
-    },
-    {
-      "id": "hotelbeds-552121-2027-02-05",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 552121,
-      "name": "137 Pillars Residences Bangkok",
-      "destination": "Bangkok",
-      "destination_code": "BKK",
-      "check_in": "2027-02-05",
-      "check_out": "2027-02-08",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 153.13,
-      "total_price": 459.39,
-      "currency": "SGD",
-      "room_name": "THE PILLARS EXECUTIVE STUDIO RESIDENCES",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:46+08:00",
-      "history_observations": 19,
-      "historical_median": 246.44,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 233.03,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 91.0,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 40.0,
-            "max_points": 40,
-            "detail": "37.9% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 91.0,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 91.0,
-      "exclude_from_best": true
-    },
-    {
-      "id": "hotelbeds-637617-2027-01-22",
-      "category": "hotel",
+      "id": "idea-hotelbeds-637617-2027-01-15",
+      "category": "idea",
       "sub_category": "regional",
       "provider": "hotelbeds",
       "provider_environment": "evaluation",
       "hotelbeds_code": 637617,
-      "name": "137 Pillars Suites Bangkok",
-      "destination": "Bangkok",
-      "destination_code": "BKK",
-      "check_in": "2027-01-22",
-      "check_out": "2027-01-25",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 268.6,
-      "total_price": 805.8,
-      "currency": "SGD",
-      "room_name": "Sukhothai Suite",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:45+08:00",
-      "history_observations": 33,
-      "historical_median": 518.9,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 208.22,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 91.0,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 40.0,
-            "max_points": 40,
-            "detail": "48.2% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 91.0,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 91.0,
-      "exclude_from_best": true
-    },
-    {
-      "id": "hotelbeds-637617-2027-01-29",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 637617,
-      "name": "137 Pillars Suites Bangkok",
-      "destination": "Bangkok",
-      "destination_code": "BKK",
-      "check_in": "2027-01-29",
-      "check_out": "2027-02-01",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 268.6,
-      "total_price": 805.8,
-      "currency": "SGD",
-      "room_name": "Sukhothai Suite",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:45+08:00",
-      "history_observations": 27,
-      "historical_median": 517.11,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 195.03,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 91.0,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 40.0,
-            "max_points": 40,
-            "detail": "48.1% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 91.0,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 91.0,
-      "exclude_from_best": true
-    },
-    {
-      "id": "hotelbeds-637617-2027-01-15",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 637617,
-      "name": "137 Pillars Suites Bangkok",
+      "name": "Bangkok · 137 Pillars Suites Bangkok",
       "destination": "Bangkok",
       "destination_code": "BKK",
       "check_in": "2027-01-15",
@@ -3108,9 +2074,9 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:44+08:00",
-      "history_observations": 40,
-      "historical_median": 576.78,
+      "observed_at": "2026-12-31T11:29:03+08:00",
+      "history_observations": 41,
+      "historical_median": 470.77,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 226.47,
@@ -3125,7 +2091,7 @@
             "label": "Price saving",
             "points": 40.0,
             "max_points": 40,
-            "detail": "47.1% below the available reference price"
+            "detail": "35.2% below the available reference price"
           },
           {
             "key": "quality",
@@ -3199,344 +2165,15 @@
         ]
       },
       "deal_score": 91.0,
-      "exclude_from_best": true
-    },
-    {
-      "id": "hotelbeds-637617-2027-02-05",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 637617,
-      "name": "137 Pillars Suites Bangkok",
-      "destination": "Bangkok",
-      "destination_code": "BKK",
-      "check_in": "2027-02-05",
-      "check_out": "2027-02-08",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 312.92,
-      "total_price": 938.76,
-      "currency": "SGD",
-      "room_name": "Sukhothai Suite",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:46+08:00",
-      "history_observations": 19,
-      "historical_median": 527.85,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 233.03,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 91.0,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 40.0,
-            "max_points": 40,
-            "detail": "40.7% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 91.0,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 91.0,
-      "exclude_from_best": true
-    },
-    {
-      "id": "idea-hotelbeds-552121-2027-01-29",
-      "category": "idea",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 552121,
-      "name": "Bangkok · 137 Pillars Residences Bangkok",
-      "destination": "Bangkok",
-      "destination_code": "BKK",
-      "check_in": "2027-01-29",
-      "check_out": "2027-02-01",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 121.45,
-      "total_price": 364.35,
-      "currency": "SGD",
-      "room_name": "THE PILLARS EXECUTIVE STUDIO RESIDENCES",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:45+08:00",
-      "history_observations": 27,
-      "historical_median": 213.8,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 195.03,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 91.0,
-        "scale_max": 100,
-        "band": "Exceptional",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 40.0,
-            "max_points": 40,
-            "detail": "43.2% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 91.0,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 91.0,
-      "hotel_id": "hotelbeds-552121-2027-01-29",
-      "hotel_name": "137 Pillars Residences Bangkok",
+      "hotel_id": "hotelbeds-637617-2027-01-15",
+      "hotel_name": "137 Pillars Suites Bangkok",
       "offer_kind": "inspiration",
       "description": "3-night hotel idea; transport and other costs excluded.",
-      "estimated_cost": 364.35,
+      "estimated_cost": 915.3,
       "cost_scope": "Hotel stay only; transport, meals and other costs excluded. Taxes/fees not confirmed.",
       "why": "Highest-scoring hotel in this group. An idea to research; availability and consumer pricing require verification.",
       "exclude_from_best": false,
-      "best_rank": 11
-    },
-    {
-      "id": "sale-live-9ce14d56ca06",
-      "category": "sale",
-      "subcategory": "electronics",
-      "name": "BEST Denki Singapore 12.12 Mega Deals – Enjoy Up to 70% Off Plus Extra 12% Off Selected Products Online Exclusive Promotion",
-      "location": "Singapore",
-      "description": "Discovery listing advertising up to 70% savings. Listed from 2026-12-04 onwards. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "BEST Denki Singapore 12.12 Mega Deals – Enjoy Up to 70% Off Plus Extra 12% Off Selected Products Online Exclusive Promotion",
-      "discount_percent": 70,
-      "quality_score": 8.2,
-      "relevance_score": 9.1,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Computers & Electronics",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/4-december-2026-onwards-best-denki-singapore-12-12-mega-deals-enjoy-up-to-70-off-plus-extra-12-off-selected-products-online-exclusive-promotion/",
-      "valid_from": "2026-12-04",
-      "valid_until": null,
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "promotion_lead",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 87.9,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 70% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 12.3,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.2/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 13.6,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 9.1/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 87.9,
-      "observed_at": "2026-12-30T11:18:31+08:00",
-      "exclude_from_best": false,
-      "best_rank": 12
+      "best_rank": 9
     },
     {
       "id": "sale-live-ecfb18d29ed5",
@@ -3613,212 +2250,9 @@
         ]
       },
       "deal_score": 87.9,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": false,
-      "best_rank": 13
-    },
-    {
-      "id": "sale-live-a1973c554c6f",
-      "category": "sale",
-      "subcategory": "electronics",
-      "name": "COURTS Ang Mo Kio Roadshow: Up to 65% Off LG TVs and Tefal Home Appliances, Plus $400 Climate Vouchers, Cashback and Exclusive Deals",
-      "location": "Singapore",
-      "description": "Discovery listing advertising up to 65% savings. Listed as valid through 2026-12-31. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
-      "offer_text": "COURTS Ang Mo Kio Roadshow: Up to 65% Off LG TVs and Tefal Home Appliances, Plus $400 Climate Vouchers, Cashback and Exclusive Deals",
-      "discount_percent": 65,
-      "quality_score": 8.2,
-      "relevance_score": 9.1,
-      "source": "EverydayOnSales Singapore",
-      "source_detail": "EverydayOnSales - Computers & Electronics",
-      "source_type": "promotion_aggregator",
-      "reference_source": "everydayonsales_live_page",
-      "url": "https://sg.everydayonsales.com/1-31-december-2026-courts-ang-mo-kio-roadshow-up-to-65-off-lg-tvs-and-tefal-home-appliances-plus-400-climate-vouchers-cashback-and-exclusive-deals/",
-      "valid_from": "2026-12-01",
-      "valid_until": "2026-12-31",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "deal_type": "discovery",
-      "source_confidence": "discovered",
-      "access_requirement": "Verify directly with retailer",
-      "discount_qualifier": "up_to",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 87.9,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 55,
-            "max_points": 55,
-            "detail": "Up to 65% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 12.3,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.2/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 13.6,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 9.1/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Discovery source; verify with merchant"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 2.0,
-            "max_points": 5,
-            "detail": "Discovery listing"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 87.9,
-      "observed_at": "2026-12-30T11:18:31+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "hotelbeds-637617-2027-02-12",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 637617,
-      "name": "137 Pillars Suites Bangkok",
-      "destination": "Bangkok",
-      "destination_code": "BKK",
-      "check_in": "2027-02-12",
-      "check_out": "2027-02-15",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 268.6,
-      "total_price": 805.8,
-      "currency": "SGD",
-      "room_name": "Sukhothai Suite",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:47+08:00",
-      "history_observations": 12,
-      "historical_median": 395.84,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 195.03,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 87.7,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 36.7,
-            "max_points": 40,
-            "detail": "32.1% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 87.7,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 87.7,
-      "exclude_from_best": true
+      "best_rank": 10
     },
     {
       "id": "sale-live-d3721a9a0dab",
@@ -3895,133 +2329,9 @@
         ]
       },
       "deal_score": 87.6,
-      "observed_at": "2026-12-30T11:18:31+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "hotelbeds-552121-2027-02-12",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 552121,
-      "name": "137 Pillars Residences Bangkok",
-      "destination": "Bangkok",
-      "destination_code": "BKK",
-      "check_in": "2027-02-12",
-      "check_out": "2027-02-15",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 121.45,
-      "total_price": 364.35,
-      "currency": "SGD",
-      "room_name": "THE PILLARS EXECUTIVE STUDIO RESIDENCES",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:47+08:00",
-      "history_observations": 12,
-      "historical_median": 178.44,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 195.03,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 87.5,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 36.5,
-            "max_points": 40,
-            "detail": "31.9% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 87.5,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 87.5,
-      "exclude_from_best": true
+      "observed_at": "2026-12-31T11:29:43+08:00",
+      "exclude_from_best": false,
+      "best_rank": 11
     },
     {
       "id": "sale-live-51da99298b8b",
@@ -4098,7 +2408,7 @@
         ]
       },
       "deal_score": 87.5,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": true
     },
     {
@@ -4176,7 +2486,384 @@
         ]
       },
       "deal_score": 87.5,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-637617-2027-01-22",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 637617,
+      "name": "137 Pillars Suites Bangkok",
+      "destination": "Bangkok",
+      "destination_code": "BKK",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-25",
+      "nights": 3,
+      "stars": 5,
+      "current_price": 268.6,
+      "total_price": 805.8,
+      "currency": "SGD",
+      "room_name": "Sukhothai Suite",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-31T11:29:04+08:00",
+      "history_observations": 34,
+      "historical_median": 393.75,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 208.22,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 87.3,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 36.3,
+            "max_points": 40,
+            "detail": "31.8% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 87.3,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 87.3,
+      "exclude_from_best": false,
+      "best_rank": 12
+    },
+    {
+      "id": "hotelbeds-637617-2027-01-29",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 637617,
+      "name": "137 Pillars Suites Bangkok",
+      "destination": "Bangkok",
+      "destination_code": "BKK",
+      "check_in": "2027-01-29",
+      "check_out": "2027-02-01",
+      "nights": 3,
+      "stars": 5,
+      "current_price": 268.6,
+      "total_price": 805.8,
+      "currency": "SGD",
+      "room_name": "Sukhothai Suite",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-31T11:29:04+08:00",
+      "history_observations": 28,
+      "historical_median": 392.86,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 195.03,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 87.1,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 36.1,
+            "max_points": 40,
+            "detail": "31.6% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 87.1,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 87.1,
+      "exclude_from_best": false,
+      "best_rank": 13
+    },
+    {
+      "id": "hotelbeds-552121-2027-01-08",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 552121,
+      "name": "137 Pillars Residences Bangkok",
+      "destination": "Bangkok",
+      "destination_code": "BKK",
+      "check_in": "2027-01-08",
+      "check_out": "2027-01-11",
+      "nights": 3,
+      "stars": 5,
+      "current_price": 147.84,
+      "total_price": 443.52,
+      "currency": "SGD",
+      "room_name": "THE PILLARS ONE BEDROOM RESIDENCES",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-31T11:29:02+08:00",
+      "history_observations": 47,
+      "historical_median": 215.12,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 208.22,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 86.7,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 35.7,
+            "max_points": 40,
+            "detail": "31.3% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 86.7,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 86.7,
       "exclude_from_best": true
     },
     {
@@ -4254,132 +2941,7 @@
         ]
       },
       "deal_score": 86.6,
-      "observed_at": "2026-12-30T11:18:31+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "hotelbeds-552121-2027-01-22",
-      "category": "hotel",
-      "sub_category": "regional",
-      "provider": "hotelbeds",
-      "provider_environment": "evaluation",
-      "hotelbeds_code": 552121,
-      "name": "137 Pillars Residences Bangkok",
-      "destination": "Bangkok",
-      "destination_code": "BKK",
-      "check_in": "2027-01-22",
-      "check_out": "2027-01-25",
-      "nights": 3,
-      "stars": 5,
-      "current_price": 147.84,
-      "total_price": 443.52,
-      "currency": "SGD",
-      "room_name": "THE PILLARS ONE BEDROOM RESIDENCES",
-      "board_name": "BED AND BREAKFAST",
-      "breakfast": true,
-      "lounge": false,
-      "bathtub": false,
-      "quiet_relaxing": true,
-      "couples_friendly": true,
-      "good_location": true,
-      "flexible_cancellation": true,
-      "convenient_date": true,
-      "booking_url": "",
-      "source": "Hotelbeds Evaluation API",
-      "price_type": "Hotelbeds evaluation/net rate",
-      "is_demo": false,
-      "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:45+08:00",
-      "history_observations": 33,
-      "historical_median": 214.13,
-      "reference_source": "observed price history",
-      "score_basis": "observed_history",
-      "peer_median": 208.22,
-      "score_breakdown": {
-        "model": "hotel_v2",
-        "total": 86.4,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "price",
-            "label": "Price saving",
-            "points": 35.4,
-            "max_points": 40,
-            "detail": "31.0% below the available reference price"
-          },
-          {
-            "key": "quality",
-            "label": "Hotel quality",
-            "points": 15,
-            "max_points": 15,
-            "detail": "5.0-star quality input"
-          },
-          {
-            "key": "room",
-            "label": "Room suitability",
-            "points": 6.0,
-            "max_points": 10,
-            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
-          },
-          {
-            "key": "extras",
-            "label": "Included extras",
-            "points": 5.0,
-            "max_points": 10,
-            "detail": "Breakfast and lounge attributes"
-          },
-          {
-            "key": "getaway",
-            "label": "Getaway fit",
-            "points": 10.0,
-            "max_points": 10,
-            "detail": "Suitability as a couple getaway"
-          },
-          {
-            "key": "location",
-            "label": "Location",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the hotel location"
-          },
-          {
-            "key": "cancellation",
-            "label": "Cancellation flexibility",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Flexibility of cancellation terms"
-          },
-          {
-            "key": "date",
-            "label": "Date convenience",
-            "points": 5.0,
-            "max_points": 5,
-            "detail": "Convenience of the stay dates"
-          }
-        ],
-        "notes": [
-          "Base components + peer bonus + cap adjustment = final score.",
-          "Peer scores are capped at 84; current-observation-only scores at 69.",
-          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
-          "A high score does not make an evaluation/net rate consumer-bookable."
-        ],
-        "base_total": 86.4,
-        "bonus": 0.0,
-        "cap": 100,
-        "cap_adjustment": 0.0,
-        "adjustments": [
-          {
-            "label": "Same-date peer bonus",
-            "points": 0.0
-          },
-          {
-            "label": "Score cap (100)",
-            "points": 0.0
-          }
-        ]
-      },
-      "deal_score": 86.4,
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": true
     },
     {
@@ -4457,7 +3019,7 @@
         ]
       },
       "deal_score": 86.2,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": true
     },
     {
@@ -4535,7 +3097,7 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": true
     },
     {
@@ -4613,7 +3175,210 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-552121-2027-01-15",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 552121,
+      "name": "137 Pillars Residences Bangkok",
+      "destination": "Bangkok",
+      "destination_code": "BKK",
+      "check_in": "2027-01-15",
+      "check_out": "2027-01-18",
+      "nights": 3,
+      "stars": 5,
+      "current_price": 147.84,
+      "total_price": 443.52,
+      "currency": "SGD",
+      "room_name": "THE PILLARS ONE BEDROOM RESIDENCES",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-31T11:29:03+08:00",
+      "history_observations": 41,
+      "historical_median": 211.76,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 226.47,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 85.5,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 34.5,
+            "max_points": 40,
+            "detail": "30.2% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 85.5,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 85.5,
+      "exclude_from_best": true
+    },
+    {
+      "id": "sale-live-21a22fef0264",
+      "category": "sale",
+      "subcategory": "outlet_clearance",
+      "name": "Dunkin’ Donuts Singapore Buy 1 Sunny Egg Get 2nd at 50% Off Promotion at 16 Selected Outlets",
+      "location": "Singapore",
+      "description": "Discovery listing advertising up to 50% savings. Listed from 2026-12-16 onwards. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "Dunkin’ Donuts Singapore Buy 1 Sunny Egg Get 2nd at 50% Off Promotion at 16 Selected Outlets",
+      "discount_percent": 50,
+      "quality_score": 7.6,
+      "relevance_score": 8.0,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Happening Now",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/16-december-2026-onwards-dunkin-donuts-singapore-buy-1-sunny-egg-get-2nd-at-50-off-promotion-at-16-selected-outlets/",
+      "valid_from": "2026-12-16",
+      "valid_until": null,
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
+      "discount_qualifier": "up_to",
+      "offer_kind": "promotion_lead",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 85.4,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 55,
+            "max_points": 55,
+            "detail": "Up to 50% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 11.4,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 7.6/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 12.0,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.0/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Discovery source; verify with merchant"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 2.0,
+            "max_points": 5,
+            "detail": "Discovery listing"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 85.4,
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": true
     },
     {
@@ -4691,7 +3456,7 @@
         ]
       },
       "deal_score": 84.9,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": false,
       "best_rank": 14
     },
@@ -4770,7 +3535,257 @@
         ]
       },
       "deal_score": 83.9,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-552121-2027-01-29",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 552121,
+      "name": "137 Pillars Residences Bangkok",
+      "destination": "Bangkok",
+      "destination_code": "BKK",
+      "check_in": "2027-01-29",
+      "check_out": "2027-02-01",
+      "nights": 3,
+      "stars": 5,
+      "current_price": 121.45,
+      "total_price": 364.35,
+      "currency": "SGD",
+      "room_name": "THE PILLARS EXECUTIVE STUDIO RESIDENCES",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-31T11:29:04+08:00",
+      "history_observations": 28,
+      "historical_median": 167.62,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 195.03,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 82.5,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 31.5,
+            "max_points": 40,
+            "detail": "27.5% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 82.5,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 82.5,
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-637617-2027-02-05",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 637617,
+      "name": "137 Pillars Suites Bangkok",
+      "destination": "Bangkok",
+      "destination_code": "BKK",
+      "check_in": "2027-02-05",
+      "check_out": "2027-02-08",
+      "nights": 3,
+      "stars": 5,
+      "current_price": 312.92,
+      "total_price": 938.76,
+      "currency": "SGD",
+      "room_name": "Sukhothai Suite",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-31T11:29:05+08:00",
+      "history_observations": 20,
+      "historical_median": 420.38,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 233.03,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 80.2,
+        "scale_max": 100,
+        "band": "Strong",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 29.2,
+            "max_points": 40,
+            "detail": "25.6% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 80.2,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 80.2,
       "exclude_from_best": true
     },
     {
@@ -4848,7 +3863,210 @@
         ]
       },
       "deal_score": 79.4,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-552121-2027-02-05",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 552121,
+      "name": "137 Pillars Residences Bangkok",
+      "destination": "Bangkok",
+      "destination_code": "BKK",
+      "check_in": "2027-02-05",
+      "check_out": "2027-02-08",
+      "nights": 3,
+      "stars": 5,
+      "current_price": 153.13,
+      "total_price": 459.39,
+      "currency": "SGD",
+      "room_name": "THE PILLARS EXECUTIVE STUDIO RESIDENCES",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-31T11:29:05+08:00",
+      "history_observations": 20,
+      "historical_median": 199.78,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 233.03,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 77.7,
+        "scale_max": 100,
+        "band": "Worth a look",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 26.7,
+            "max_points": 40,
+            "detail": "23.4% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 77.7,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 77.7,
+      "exclude_from_best": true
+    },
+    {
+      "id": "sale-live-eccf291d7ed3",
+      "category": "sale",
+      "subcategory": "electronics",
+      "name": "Audio House Singapore: Toshiba Christmas Sale – Enjoy Up to 40% Off Home Appliances, Washing Machines, Refrigerators and More",
+      "location": "Singapore",
+      "description": "Discovery listing advertising up to 40% savings. Listed as valid through 2026-12-31. Verify stock, eligible products, membership requirements, and final price with the retailer before purchase.",
+      "offer_text": "Audio House Singapore: Toshiba Christmas Sale – Enjoy Up to 40% Off Home Appliances, Washing Machines, Refrigerators and More",
+      "discount_percent": 40,
+      "quality_score": 7.2,
+      "relevance_score": 8.1,
+      "source": "EverydayOnSales Singapore",
+      "source_detail": "EverydayOnSales - Computers & Electronics",
+      "source_type": "promotion_aggregator",
+      "reference_source": "everydayonsales_live_page",
+      "url": "https://sg.everydayonsales.com/1-31-december-2026-audio-house-singapore-toshiba-christmas-sale-enjoy-up-to-40-off-home-appliances-washing-machines-refrigerators-and-more/",
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-31",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_discount",
+      "deal_type": "discovery",
+      "source_confidence": "discovered",
+      "access_requirement": "Verify directly with retailer",
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 73.9,
+        "scale_max": 100,
+        "band": "Worth a look",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 44.0,
+            "max_points": 55,
+            "detail": "Up to 40% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 10.8,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 7.2/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 12.1,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 8.1/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Discovery source; verify with merchant"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 2.0,
+            "max_points": 5,
+            "detail": "Discovery listing"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 73.9,
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": true
     },
     {
@@ -4930,27 +4148,27 @@
         ]
       },
       "deal_score": 72.3,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
-      "id": "hotelbeds-637617-2027-01-08",
+      "id": "hotelbeds-552121-2027-01-22",
       "category": "hotel",
       "sub_category": "regional",
       "provider": "hotelbeds",
       "provider_environment": "evaluation",
-      "hotelbeds_code": 637617,
-      "name": "137 Pillars Suites Bangkok",
+      "hotelbeds_code": 552121,
+      "name": "137 Pillars Residences Bangkok",
       "destination": "Bangkok",
       "destination_code": "BKK",
-      "check_in": "2027-01-08",
-      "check_out": "2027-01-11",
+      "check_in": "2027-01-22",
+      "check_out": "2027-01-25",
       "nights": 3,
       "stars": 5,
-      "current_price": 268.6,
-      "total_price": 805.8,
+      "current_price": 147.84,
+      "total_price": 443.52,
       "currency": "SGD",
-      "room_name": "Sukhothai Suite",
+      "room_name": "THE PILLARS ONE BEDROOM RESIDENCES",
       "board_name": "BED AND BREAKFAST",
       "breakfast": true,
       "lounge": false,
@@ -4965,24 +4183,24 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:43+08:00",
-      "history_observations": 23,
-      "historical_median": 311.7,
+      "observed_at": "2026-12-31T11:29:04+08:00",
+      "history_observations": 34,
+      "historical_median": 180.99,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 208.22,
       "score_breakdown": {
         "model": "hotel_v2",
-        "total": 66.8,
+        "total": 71.9,
         "scale_max": 100,
-        "band": "Moderate",
+        "band": "Worth a look",
         "components": [
           {
             "key": "price",
             "label": "Price saving",
-            "points": 15.8,
+            "points": 20.9,
             "max_points": 40,
-            "detail": "13.8% below the available reference price"
+            "detail": "18.3% below the available reference price"
           },
           {
             "key": "quality",
@@ -5040,7 +4258,7 @@
           "Hotel attributes include configured suitability assumptions, not verified room amenities.",
           "A high score does not make an evaluation/net rate consumer-bookable."
         ],
-        "base_total": 66.8,
+        "base_total": 71.9,
         "bonus": 0.0,
         "cap": 100,
         "cap_adjustment": 0.0,
@@ -5055,7 +4273,171 @@
           }
         ]
       },
-      "deal_score": 66.8,
+      "deal_score": 71.9,
+      "exclude_from_best": true
+    },
+    {
+      "id": "food-multi-7989f1253f63",
+      "category": "food",
+      "name": "Cook & Brew",
+      "restaurant_name": "Cook & Brew",
+      "location": "Singapore",
+      "description": "Enjoy 30% off à la carte menu.. Source: American Express Dining. Eligible American Express card required. Verify current dates, blackout periods and booking conditions before dining.",
+      "offer_text": "Enjoy 30% off à la carte menu.",
+      "valid_from": null,
+      "valid_until": null,
+      "discount_percent": 30,
+      "quality_score": 8.8,
+      "relevance_score": 7.6,
+      "food_category": "other_dining",
+      "food_category_inferred": true,
+      "deal_type": "card_deal",
+      "source": "American Express Dining",
+      "source_detail": "American Express Dining",
+      "source_type": "official_promotion_page",
+      "source_confidence": "verified",
+      "access_requirement": "Eligible American Express card required",
+      "reference_source": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "url": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_promotion",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "advertised",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 71.6,
+        "scale_max": 100,
+        "band": "Worth a look",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 33.0,
+            "max_points": 55,
+            "detail": "Advertised 30% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 13.2,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.8/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 11.4,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 7.6/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 10,
+            "max_points": 10,
+            "detail": "Verified official/direct source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 4.0,
+            "max_points": 5,
+            "detail": "Card-linked deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 71.6,
+      "observed_at": "2026-12-31T11:29:23+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "food-multi-2eb0dbd90593",
+      "category": "food",
+      "name": "Estate",
+      "restaurant_name": "Estate",
+      "location": "Singapore",
+      "description": "Enjoy up to 25% savings on Estate buffets.. Source: American Express Dining. Eligible American Express card required. Verify current dates, blackout periods and booking conditions before dining.",
+      "offer_text": "Enjoy up to 25% savings on Estate buffets.",
+      "valid_from": null,
+      "valid_until": null,
+      "discount_percent": 25,
+      "quality_score": 8.8,
+      "relevance_score": 7.3,
+      "food_category": "other_dining",
+      "food_category_inferred": true,
+      "deal_type": "card_deal",
+      "source": "American Express Dining",
+      "source_detail": "American Express Dining",
+      "source_type": "official_promotion_page",
+      "source_confidence": "verified",
+      "access_requirement": "Eligible American Express card required",
+      "reference_source": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "url": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_promotion",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "up_to",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 65.6,
+        "scale_max": 100,
+        "band": "Moderate",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 27.5,
+            "max_points": 55,
+            "detail": "Up to 25% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 13.2,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.8/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 10.9,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 7.3/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 10,
+            "max_points": 10,
+            "detail": "Verified official/direct source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 4.0,
+            "max_points": 5,
+            "detail": "Card-linked deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 65.6,
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -5138,7 +4520,7 @@
         ]
       },
       "deal_score": 64.3,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -5221,7 +4603,7 @@
         ]
       },
       "deal_score": 63.0,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -5304,7 +4686,7 @@
         ]
       },
       "deal_score": 63.0,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -5387,7 +4769,7 @@
         ]
       },
       "deal_score": 63.0,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -5465,7 +4847,214 @@
         ]
       },
       "deal_score": 62.5,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "food-multi-d4533198e10d",
+      "category": "food",
+      "name": "Ginger.Lily",
+      "restaurant_name": "Ginger.Lily",
+      "location": "Singapore",
+      "description": "Enjoy 20% off Afternoon Tea, Cakes & A-La Carte Food.. Source: American Express Dining. Eligible American Express card required. Verify current dates, blackout periods and booking conditions before dining.",
+      "offer_text": "Enjoy 20% off Afternoon Tea, Cakes & A-La Carte Food.",
+      "valid_from": null,
+      "valid_until": null,
+      "discount_percent": 20,
+      "quality_score": 8.8,
+      "relevance_score": 7.3,
+      "food_category": "other_dining",
+      "food_category_inferred": true,
+      "deal_type": "card_deal",
+      "source": "American Express Dining",
+      "source_detail": "American Express Dining",
+      "source_type": "official_promotion_page",
+      "source_confidence": "verified",
+      "access_requirement": "Eligible American Express card required",
+      "reference_source": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "url": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_promotion",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "advertised",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 60.1,
+        "scale_max": 100,
+        "band": "Moderate",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 22.0,
+            "max_points": 55,
+            "detail": "Advertised 20% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 13.2,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.8/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 10.9,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 7.3/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 10,
+            "max_points": 10,
+            "detail": "Verified official/direct source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 4.0,
+            "max_points": 5,
+            "detail": "Card-linked deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 60.1,
+      "observed_at": "2026-12-31T11:29:23+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-637617-2027-01-08",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 637617,
+      "name": "137 Pillars Suites Bangkok",
+      "destination": "Bangkok",
+      "destination_code": "BKK",
+      "check_in": "2027-01-08",
+      "check_out": "2027-01-11",
+      "nights": 3,
+      "stars": 5,
+      "current_price": 268.6,
+      "total_price": 805.8,
+      "currency": "SGD",
+      "room_name": "Sukhothai Suite",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-31T11:29:02+08:00",
+      "history_observations": 24,
+      "historical_median": 290.15,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 208.22,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 59.5,
+        "scale_max": 100,
+        "band": "Low priority",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 8.5,
+            "max_points": 40,
+            "detail": "7.4% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 59.5,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 59.5,
       "exclude_from_best": true
     },
     {
@@ -5541,116 +5130,44 @@
         ]
       },
       "deal_score": 58.1,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": true
     },
     {
-      "id": "sale-live-68b71b027931",
-      "category": "sale",
-      "subcategory": "fashion_clearance",
-      "name": "CLUB21.com",
-      "location": "Online / Singapore",
-      "description": "Official promotion: 20% off regular-priced items with CLUB21.com | DBS Singapore. DBS/POSB card required. Verify current exclusions, eligible products, stock and final checkout price before purchase.",
-      "offer_text": "20% off regular-priced items with CLUB21.com | DBS Singapore",
-      "discount_percent": 20,
-      "quality_score": 7.7,
-      "relevance_score": 7.0,
-      "source": "DBS/POSB Shopping",
-      "source_detail": "CLUB21.com - DBS/POSB",
-      "source_type": "official_promotion_page",
-      "reference_source": "https://www.dbs.com.sg/personal/promotion/cards-privileges-ylclub21",
-      "source_confidence": "verified",
-      "deal_type": "card_deal",
-      "access_requirement": "DBS/POSB card required",
-      "url": "https://www.dbs.com.sg/personal/promotion/cards-privileges-ylclub21",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
+      "id": "food-multi-1a9a5c8e1943",
+      "category": "food",
+      "name": "Hotel Indigo Garden",
+      "restaurant_name": "Hotel Indigo Garden",
+      "location": "Singapore",
+      "description": "Enjoy 15% savings on ala carte menu items.. Source: American Express Dining. Eligible American Express card required. Verify current dates, blackout periods and booking conditions before dining.",
+      "offer_text": "Enjoy 15% savings on ala carte menu items.",
       "valid_from": null,
       "valid_until": null,
-      "discount_qualifier": "advertised",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 58.1,
-        "scale_max": 100,
-        "band": "Low priority",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 22.0,
-            "max_points": 55,
-            "detail": "Advertised 20% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 11.6,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 7.7/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 10.5,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 7.0/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 10,
-            "max_points": 10,
-            "detail": "Verified official/direct source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 4.0,
-            "max_points": 5,
-            "detail": "Card-linked deal"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 58.1,
-      "observed_at": "2026-12-30T11:18:31+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "sale-live-6da182c08526",
-      "category": "sale",
-      "subcategory": "outlet_clearance",
-      "name": "Simmons",
-      "location": "IMM / Singapore",
-      "description": "Official promotion: Enjoy 15% savings on Beautyrest Ultimate and Beautyrest Black Collection.. Eligible American Express card required. Verify current exclusions, eligible products, stock and final checkout price before purchase.",
-      "offer_text": "Enjoy 15% savings on Beautyrest Ultimate and Beautyrest Black Collection.",
       "discount_percent": 15,
-      "quality_score": 8.1,
-      "relevance_score": 7.7,
-      "source": "American Express Shopping",
-      "source_detail": "American Express Shopping",
-      "source_type": "official_promotion_page",
-      "reference_source": "https://www.americanexpress.com/en-sg/benefits/promotions/shopping/",
-      "source_confidence": "verified",
+      "quality_score": 8.8,
+      "relevance_score": 7.8,
+      "food_category": "hotel_dining",
+      "food_category_inferred": true,
       "deal_type": "card_deal",
+      "source": "American Express Dining",
+      "source_detail": "American Express Dining",
+      "source_type": "official_promotion_page",
+      "source_confidence": "verified",
       "access_requirement": "Eligible American Express card required",
-      "url": "https://www.americanexpress.com/en-sg/benefits/promotions/shopping/",
+      "reference_source": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "url": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
       "verification_required": true,
       "is_demo": false,
       "is_live": true,
-      "price_type": "advertised_discount",
+      "price_type": "advertised_promotion",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
       "discount_qualifier": "advertised",
       "offer_kind": "specific_offer",
       "verification_level": "source_observed_terms_unconfirmed",
       "score_breakdown": {
         "model": "promotion_v4",
-        "total": 54.2,
+        "total": 55.4,
         "scale_max": 100,
         "band": "Low priority",
         "components": [
@@ -5664,16 +5181,16 @@
           {
             "key": "quality",
             "label": "Venue / brand quality",
-            "points": 12.1,
+            "points": 13.2,
             "max_points": 15,
-            "detail": "Scanner quality estimate 8.1/10"
+            "detail": "Scanner quality estimate 8.8/10"
           },
           {
             "key": "relevance",
             "label": "Relevance / usefulness",
-            "points": 11.6,
+            "points": 11.7,
             "max_points": 15,
-            "detail": "Scanner relevance estimate 7.7/10"
+            "detail": "Scanner relevance estimate 7.8/10"
           },
           {
             "key": "confidence",
@@ -5694,8 +5211,172 @@
           "The score is a ranking aid, not a guarantee of final value or availability."
         ]
       },
-      "deal_score": 54.2,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "deal_score": 55.4,
+      "observed_at": "2026-12-31T11:29:23+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "food-multi-42255fb30e5a",
+      "category": "food",
+      "name": "Baba Chews",
+      "restaurant_name": "Baba Chews",
+      "location": "Singapore",
+      "description": "Enjoy 15% savings on ala carte menu.. Source: American Express Dining. Eligible American Express card required. Verify current dates, blackout periods and booking conditions before dining.",
+      "offer_text": "Enjoy 15% savings on ala carte menu.",
+      "valid_from": null,
+      "valid_until": null,
+      "discount_percent": 15,
+      "quality_score": 8.8,
+      "relevance_score": 7.3,
+      "food_category": "other_dining",
+      "food_category_inferred": true,
+      "deal_type": "card_deal",
+      "source": "American Express Dining",
+      "source_detail": "American Express Dining",
+      "source_type": "official_promotion_page",
+      "source_confidence": "verified",
+      "access_requirement": "Eligible American Express card required",
+      "reference_source": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "url": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_promotion",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "advertised",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 54.6,
+        "scale_max": 100,
+        "band": "Low priority",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 16.5,
+            "max_points": 55,
+            "detail": "Advertised 15% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 13.2,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.8/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 10.9,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 7.3/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 10,
+            "max_points": 10,
+            "detail": "Verified official/direct source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 4.0,
+            "max_points": 5,
+            "detail": "Card-linked deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 54.6,
+      "observed_at": "2026-12-31T11:29:23+08:00",
+      "exclude_from_best": true
+    },
+    {
+      "id": "food-multi-23f1839acd31",
+      "category": "food",
+      "name": "Rooftop 88",
+      "restaurant_name": "Rooftop 88",
+      "location": "Singapore",
+      "description": "Enjoy 15% savings on ala carte menu items.. Source: American Express Dining. Eligible American Express card required. Verify current dates, blackout periods and booking conditions before dining.",
+      "offer_text": "Enjoy 15% savings on ala carte menu items.",
+      "valid_from": null,
+      "valid_until": null,
+      "discount_percent": 15,
+      "quality_score": 8.8,
+      "relevance_score": 7.3,
+      "food_category": "other_dining",
+      "food_category_inferred": true,
+      "deal_type": "card_deal",
+      "source": "American Express Dining",
+      "source_detail": "American Express Dining",
+      "source_type": "official_promotion_page",
+      "source_confidence": "verified",
+      "access_requirement": "Eligible American Express card required",
+      "reference_source": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "url": "https://www.americanexpress.com/en-sg/benefits/promotions/dining/",
+      "verification_required": true,
+      "is_demo": false,
+      "is_live": true,
+      "price_type": "advertised_promotion",
+      "preferred_cuisine": false,
+      "preference_priority": 0,
+      "discount_qualifier": "advertised",
+      "offer_kind": "specific_offer",
+      "verification_level": "source_observed_terms_unconfirmed",
+      "score_breakdown": {
+        "model": "promotion_v4",
+        "total": 54.6,
+        "scale_max": 100,
+        "band": "Low priority",
+        "components": [
+          {
+            "key": "discount",
+            "label": "Discount strength",
+            "points": 16.5,
+            "max_points": 55,
+            "detail": "Advertised 15% saving; conditions apply; 50%+ earns the full 55 points"
+          },
+          {
+            "key": "quality",
+            "label": "Venue / brand quality",
+            "points": 13.2,
+            "max_points": 15,
+            "detail": "Scanner quality estimate 8.8/10"
+          },
+          {
+            "key": "relevance",
+            "label": "Relevance / usefulness",
+            "points": 10.9,
+            "max_points": 15,
+            "detail": "Scanner relevance estimate 7.3/10"
+          },
+          {
+            "key": "confidence",
+            "label": "Source confidence",
+            "points": 10,
+            "max_points": 10,
+            "detail": "Verified official/direct source"
+          },
+          {
+            "key": "convenience",
+            "label": "Convenience / restrictions",
+            "points": 4.0,
+            "max_points": 5,
+            "detail": "Card-linked deal"
+          }
+        ],
+        "notes": [
+          "The score is a ranking aid, not a guarantee of final value or availability."
+        ]
+      },
+      "deal_score": 54.6,
+      "observed_at": "2026-12-31T11:29:23+08:00",
       "exclude_from_best": true
     },
     {
@@ -5730,8 +5411,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:44+08:00",
-      "history_observations": 40,
+      "observed_at": "2026-12-31T11:29:03+08:00",
+      "history_observations": 41,
       "historical_median": 275.56,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -5896,7 +5577,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": true
     },
     {
@@ -5972,168 +5653,132 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2026-12-30T11:18:31+08:00",
+      "observed_at": "2026-12-31T11:29:43+08:00",
       "exclude_from_best": true
     },
     {
-      "id": "sale-live-54914c4a998c",
-      "category": "sale",
-      "subcategory": "fashion_clearance",
-      "name": "ZALORA",
-      "location": "Online / Singapore",
-      "description": "Official promotion: 15% off sitewide and more on Zalora | DBS Singapore. DBS/POSB card and promotion code required. Verify current exclusions, eligible products, stock and final checkout price before purchase.",
-      "offer_text": "15% off sitewide and more on Zalora | DBS Singapore",
-      "discount_percent": 15,
-      "quality_score": 7.7,
-      "relevance_score": 7.0,
-      "source": "DBS/POSB Shopping",
-      "source_detail": "ZALORA - DBS/POSB",
-      "source_type": "official_promotion_page",
-      "reference_source": "https://www.dbs.com.sg/personal/promotion/cards-zalora",
-      "source_confidence": "verified",
-      "deal_type": "card_deal",
-      "access_requirement": "DBS/POSB card and promotion code required",
-      "url": "https://www.dbs.com.sg/personal/promotion/cards-zalora",
-      "verification_required": true,
+      "id": "hotelbeds-552121-2027-02-12",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 552121,
+      "name": "137 Pillars Residences Bangkok",
+      "destination": "Bangkok",
+      "destination_code": "BKK",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-15",
+      "nights": 3,
+      "stars": 5,
+      "current_price": 121.45,
+      "total_price": 364.35,
+      "currency": "SGD",
+      "room_name": "THE PILLARS EXECUTIVE STUDIO RESIDENCES",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "valid_from": null,
-      "valid_until": null,
-      "discount_qualifier": "advertised",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
+      "is_evaluation": true,
+      "observed_at": "2026-12-31T11:29:06+08:00",
+      "history_observations": 13,
+      "historical_median": 121.45,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 195.03,
       "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 52.6,
+        "model": "hotel_v2",
+        "total": 51.0,
         "scale_max": 100,
         "band": "Low priority",
         "components": [
           {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 16.5,
-            "max_points": 55,
-            "detail": "Advertised 15% saving; conditions apply; 50%+ earns the full 55 points"
+            "key": "price",
+            "label": "Price saving",
+            "points": 0.0,
+            "max_points": 40,
+            "detail": "0.0% below the available reference price"
           },
           {
             "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 11.6,
+            "label": "Hotel quality",
+            "points": 15,
             "max_points": 15,
-            "detail": "Scanner quality estimate 7.7/10"
+            "detail": "5.0-star quality input"
           },
           {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 10.5,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 7.0/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 10,
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
             "max_points": 10,
-            "detail": "Verified official/direct source"
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
           },
           {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 4.0,
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
             "max_points": 5,
-            "detail": "Card-linked deal"
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
           }
         ],
         "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 52.6,
-      "observed_at": "2026-12-30T11:18:31+08:00",
-      "exclude_from_best": true
-    },
-    {
-      "id": "food-multi-579ba56aa5c4",
-      "category": "food",
-      "name": "Nalan Restaurant @ Capitol Singapore",
-      "restaurant_name": "Nalan Restaurant @ Capitol Singapore",
-      "location": "Capitol Singapore",
-      "description": "10% off total bill. Source: DBS/POSB Dining. DBS/POSB card required. Verify current dates, blackout periods and booking conditions before dining.",
-      "offer_text": "10% off total bill",
-      "valid_from": null,
-      "valid_until": null,
-      "discount_percent": 10,
-      "quality_score": 8.8,
-      "relevance_score": 9.2,
-      "food_category": "indian",
-      "food_category_inferred": false,
-      "deal_type": "card_deal",
-      "source": "DBS/POSB Dining",
-      "source_detail": "Nalan Restaurant - DBS/POSB",
-      "source_type": "official_promotion_page",
-      "source_confidence": "verified",
-      "access_requirement": "DBS/POSB card required",
-      "reference_source": "https://www.dbs.com.sg/personal/promotion/card-privileges-ylnalan",
-      "url": "https://www.dbs.com.sg/personal/promotion/card-privileges-ylnalan",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_promotion",
-      "preferred_cuisine": true,
-      "preference_priority": 1,
-      "discount_qualifier": "advertised",
-      "offer_kind": "specific_offer",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 52.0,
-        "scale_max": 100,
-        "band": "Low priority",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 11.0,
-            "max_points": 55,
-            "detail": "Advertised 10% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 13.2,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.8/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 13.8,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 9.2/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 10,
-            "max_points": 10,
-            "detail": "Verified official/direct source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 4.0,
-            "max_points": 5,
-            "detail": "Card-linked deal"
-          }
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
         ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability.",
-          "Indian cuisine is prioritised in the Best shortlist, but no extra points are added to the /100 score."
+        "base_total": 51.0,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
         ]
       },
-      "deal_score": 52.0,
-      "observed_at": "2026-12-30T11:18:05+08:00",
+      "deal_score": 51.0,
       "exclude_from_best": true
     },
     {
@@ -6168,8 +5813,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:47+08:00",
-      "history_observations": 5,
+      "observed_at": "2026-12-31T11:29:06+08:00",
+      "history_observations": 6,
       "historical_median": 121.45,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6293,12 +5938,137 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:43+08:00",
-      "history_observations": 46,
+      "observed_at": "2026-12-31T11:29:02+08:00",
+      "history_observations": 47,
       "historical_median": 258.34,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
       "peer_median": 192.87,
+      "score_breakdown": {
+        "model": "hotel_v2",
+        "total": 51.0,
+        "scale_max": 100,
+        "band": "Low priority",
+        "components": [
+          {
+            "key": "price",
+            "label": "Price saving",
+            "points": 0.0,
+            "max_points": 40,
+            "detail": "0.0% below the available reference price"
+          },
+          {
+            "key": "quality",
+            "label": "Hotel quality",
+            "points": 15,
+            "max_points": 15,
+            "detail": "5.0-star quality input"
+          },
+          {
+            "key": "room",
+            "label": "Room suitability",
+            "points": 6.0,
+            "max_points": 10,
+            "detail": "Bathtub, quiet/relaxing and couple-friendly attributes"
+          },
+          {
+            "key": "extras",
+            "label": "Included extras",
+            "points": 5.0,
+            "max_points": 10,
+            "detail": "Breakfast and lounge attributes"
+          },
+          {
+            "key": "getaway",
+            "label": "Getaway fit",
+            "points": 10.0,
+            "max_points": 10,
+            "detail": "Suitability as a couple getaway"
+          },
+          {
+            "key": "location",
+            "label": "Location",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the hotel location"
+          },
+          {
+            "key": "cancellation",
+            "label": "Cancellation flexibility",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Flexibility of cancellation terms"
+          },
+          {
+            "key": "date",
+            "label": "Date convenience",
+            "points": 5.0,
+            "max_points": 5,
+            "detail": "Convenience of the stay dates"
+          }
+        ],
+        "notes": [
+          "Base components + peer bonus + cap adjustment = final score.",
+          "Peer scores are capped at 84; current-observation-only scores at 69.",
+          "Hotel attributes include configured suitability assumptions, not verified room amenities.",
+          "A high score does not make an evaluation/net rate consumer-bookable."
+        ],
+        "base_total": 51.0,
+        "bonus": 0.0,
+        "cap": 100,
+        "cap_adjustment": 0.0,
+        "adjustments": [
+          {
+            "label": "Same-date peer bonus",
+            "points": 0.0
+          },
+          {
+            "label": "Score cap (100)",
+            "points": 0.0
+          }
+        ]
+      },
+      "deal_score": 51.0,
+      "exclude_from_best": true
+    },
+    {
+      "id": "hotelbeds-637617-2027-02-12",
+      "category": "hotel",
+      "sub_category": "regional",
+      "provider": "hotelbeds",
+      "provider_environment": "evaluation",
+      "hotelbeds_code": 637617,
+      "name": "137 Pillars Suites Bangkok",
+      "destination": "Bangkok",
+      "destination_code": "BKK",
+      "check_in": "2027-02-12",
+      "check_out": "2027-02-15",
+      "nights": 3,
+      "stars": 5,
+      "current_price": 268.6,
+      "total_price": 805.8,
+      "currency": "SGD",
+      "room_name": "Sukhothai Suite",
+      "board_name": "BED AND BREAKFAST",
+      "breakfast": true,
+      "lounge": false,
+      "bathtub": false,
+      "quiet_relaxing": true,
+      "couples_friendly": true,
+      "good_location": true,
+      "flexible_cancellation": true,
+      "convenient_date": true,
+      "booking_url": "",
+      "source": "Hotelbeds Evaluation API",
+      "price_type": "Hotelbeds evaluation/net rate",
+      "is_demo": false,
+      "is_evaluation": true,
+      "observed_at": "2026-12-31T11:29:06+08:00",
+      "history_observations": 13,
+      "historical_median": 268.6,
+      "reference_source": "observed price history",
+      "score_basis": "observed_history",
+      "peer_median": 195.03,
       "score_breakdown": {
         "model": "hotel_v2",
         "total": 51.0,
@@ -6418,8 +6188,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:47+08:00",
-      "history_observations": 5,
+      "observed_at": "2026-12-31T11:29:06+08:00",
+      "history_observations": 6,
       "historical_median": 268.6,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6543,8 +6313,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:47+08:00",
-      "history_observations": 5,
+      "observed_at": "2026-12-31T11:29:06+08:00",
+      "history_observations": 6,
       "historical_median": 273.52,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6668,8 +6438,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:45+08:00",
-      "history_observations": 33,
+      "observed_at": "2026-12-31T11:29:04+08:00",
+      "history_observations": 34,
       "historical_median": 280.32,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6793,8 +6563,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:45+08:00",
-      "history_observations": 27,
+      "observed_at": "2026-12-31T11:29:04+08:00",
+      "history_observations": 28,
       "historical_median": 321.15,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
@@ -6918,8 +6688,8 @@
       "price_type": "Hotelbeds evaluation/net rate",
       "is_demo": false,
       "is_evaluation": true,
-      "observed_at": "2026-12-30T11:17:40+08:00",
-      "history_observations": 19,
+      "observed_at": "2026-12-31T11:29:00+08:00",
+      "history_observations": 20,
       "historical_median": 423.44,
       "reference_source": "observed price history",
       "score_basis": "observed_history",
