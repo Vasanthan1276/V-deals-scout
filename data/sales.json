@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:36:01+08:00",
+  "updated_at": "2027-01-02T11:11:09+08:00",
   "mode": "live",
   "items": [
     {
@@ -77,7 +77,7 @@
         ]
       },
       "deal_score": 97.8,
-      "observed_at": "2027-01-01T11:36:01+08:00",
+      "observed_at": "2027-01-02T11:11:09+08:00",
       "exclude_from_best": false,
       "best_rank": 1
     },
@@ -156,7 +156,7 @@
         ]
       },
       "deal_score": 97.8,
-      "observed_at": "2027-01-01T11:36:01+08:00",
+      "observed_at": "2027-01-02T11:11:09+08:00",
       "exclude_from_best": false,
       "best_rank": 2
     },
@@ -235,8 +235,9 @@
         ]
       },
       "deal_score": 94.4,
-      "observed_at": "2027-01-01T11:36:01+08:00",
-      "exclude_from_best": true
+      "observed_at": "2027-01-02T11:11:09+08:00",
+      "exclude_from_best": false,
+      "best_rank": 3
     },
     {
       "id": "sale-live-24b9adb1eece",
@@ -313,9 +314,9 @@
         ]
       },
       "deal_score": 85.7,
-      "observed_at": "2027-01-01T11:36:01+08:00",
+      "observed_at": "2027-01-02T11:11:09+08:00",
       "exclude_from_best": false,
-      "best_rank": 8
+      "best_rank": 9
     },
     {
       "id": "sale-live-21a22fef0264",
@@ -392,86 +393,7 @@
         ]
       },
       "deal_score": 85.4,
-      "observed_at": "2027-01-01T11:36:01+08:00",
-      "exclude_from_best": false,
-      "best_rank": 9
-    },
-    {
-      "id": "sale-live-8012b92db4bf",
-      "category": "sale",
-      "subcategory": "sportswear_footwear",
-      "name": "Nike Singapore Sale",
-      "location": "Online / Singapore",
-      "description": "Official promotion: Selected Nike sale items up to 40% off. Direct brand sale; selected styles, sizes and stock availability apply. Verify current exclusions, eligible products, stock and final checkout price before purchase.",
-      "offer_text": "Selected Nike sale items up to 40% off",
-      "discount_percent": 40,
-      "quality_score": 8.7,
-      "relevance_score": 8.6,
-      "source": "Nike Singapore",
-      "source_detail": "Nike Singapore Sale",
-      "source_type": "official_promotion_page",
-      "reference_source": "https://www.nike.com/sg/w/sale-3yaepz5k5r2z6fvtl",
-      "source_confidence": "verified",
-      "deal_type": "direct_brand",
-      "access_requirement": "Direct brand sale; selected styles, sizes and stock availability apply",
-      "url": "https://www.nike.com/sg/w/sale-3yaepz5k5r2z6fvtl",
-      "verification_required": true,
-      "is_demo": false,
-      "is_live": true,
-      "price_type": "advertised_discount",
-      "valid_from": null,
-      "valid_until": null,
-      "discount_qualifier": "up_to",
-      "offer_kind": "promotion_lead",
-      "verification_level": "source_observed_terms_unconfirmed",
-      "score_breakdown": {
-        "model": "promotion_v4",
-        "total": 84.9,
-        "scale_max": 100,
-        "band": "Strong",
-        "components": [
-          {
-            "key": "discount",
-            "label": "Discount strength",
-            "points": 44.0,
-            "max_points": 55,
-            "detail": "Up to 40% saving; conditions apply; 50%+ earns the full 55 points"
-          },
-          {
-            "key": "quality",
-            "label": "Venue / brand quality",
-            "points": 13.0,
-            "max_points": 15,
-            "detail": "Scanner quality estimate 8.7/10"
-          },
-          {
-            "key": "relevance",
-            "label": "Relevance / usefulness",
-            "points": 12.9,
-            "max_points": 15,
-            "detail": "Scanner relevance estimate 8.6/10"
-          },
-          {
-            "key": "confidence",
-            "label": "Source confidence",
-            "points": 10,
-            "max_points": 10,
-            "detail": "Verified official/direct source"
-          },
-          {
-            "key": "convenience",
-            "label": "Convenience / restrictions",
-            "points": 5,
-            "max_points": 5,
-            "detail": "Direct brand"
-          }
-        ],
-        "notes": [
-          "The score is a ranking aid, not a guarantee of final value or availability."
-        ]
-      },
-      "deal_score": 84.9,
-      "observed_at": "2027-01-01T11:36:01+08:00",
+      "observed_at": "2027-01-02T11:11:09+08:00",
       "exclude_from_best": false,
       "best_rank": 10
     },
@@ -550,7 +472,7 @@
         ]
       },
       "deal_score": 62.5,
-      "observed_at": "2027-01-01T11:36:01+08:00",
+      "observed_at": "2027-01-02T11:11:09+08:00",
       "exclude_from_best": true
     },
     {
@@ -628,7 +550,7 @@
         ]
       },
       "deal_score": 62.5,
-      "observed_at": "2027-01-01T11:36:01+08:00",
+      "observed_at": "2027-01-02T11:11:09+08:00",
       "exclude_from_best": true
     },
     {
@@ -704,7 +626,7 @@
         ]
       },
       "deal_score": 58.1,
-      "observed_at": "2027-01-01T11:36:01+08:00",
+      "observed_at": "2027-01-02T11:11:09+08:00",
       "exclude_from_best": true
     },
     {
@@ -780,7 +702,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2027-01-01T11:36:01+08:00",
+      "observed_at": "2027-01-02T11:11:09+08:00",
       "exclude_from_best": true
     },
     {
@@ -856,7 +778,7 @@
         ]
       },
       "deal_score": 52.6,
-      "observed_at": "2027-01-01T11:36:01+08:00",
+      "observed_at": "2027-01-02T11:11:09+08:00",
       "exclude_from_best": true
     }
   ]
